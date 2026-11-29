@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-11-29T16:46:53+00:00",
-    "n": 18105,
+    "n": 18106,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-11-29T21:50:41+00:00",
+   "at": "2026-11-29T21:52:17+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-11-29",
   "last_run": {
-   "at": "2026-11-29T21:51:13+00:00",
-   "elapsed_s": 32,
-   "llm_calls": 0,
+   "at": "2026-11-29T21:52:54+00:00",
+   "elapsed_s": 37,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 18107,
+   "ALTA": 18108,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -4691,6 +4691,18 @@
    "title": "Поштанская штедионица выплатила всех записанных клиентов Alta в первый день, несмотря на сбои Microsoft",
    "title_src": "Poštanska štedionica: U petak isplaćeni svi zakazani klijenti, poslednji dobio novac oko ponoći",
    "updated": "2026-11-14T08:29:04+00:00"
+  },
+  "https://n1info.rs/region/alta-banka-bitolj-sutra-na-prodaju-na-makedonskoj-berzi": {
+   "first_seen": "2026-11-29T21:52:54+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Alta banka Bitolj выставлена на аукцион на македонской бирже",
+   "title_src": "Alta banka Bitolj sutra na prodaju na Makedonskoj berzi",
+   "updated": "2026-11-29T21:52:54+00:00"
   },
   "https://n1info.rs/region/direktor-agencije-za-bankarstvo-rs-alta-srbija-nikakav-uticaj": {
    "first_seen": "2026-11-02T14:41:52+00:00",
