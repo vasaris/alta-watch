@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-11-29T16:46:53+00:00",
-    "n": 17979,
+    "n": 17980,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-11-29T17:38:20+00:00",
+   "at": "2026-11-29T17:40:25+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-11-29",
   "last_run": {
-   "at": "2026-11-29T17:38:49+00:00",
-   "elapsed_s": 28,
-   "llm_calls": 0,
+   "at": "2026-11-29T17:41:02+00:00",
+   "elapsed_s": 36,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 17981,
+   "ALTA": 17982,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -9832,6 +9832,17 @@
    "title": "Поштанская сбербанк выплатил 229 млн евро вкладчикам Alta банки в банкротстве",
    "title_src": "Poštanska štedionica isplatila 229 miliona evra deponentima Alta banke u stečaju",
    "updated": "2026-11-28T11:32:42+00:00"
+  },
+  "https://www.021.rs/info/biznis-i-ekonomija/462970/od-sutra-prijava-klijenata-alta-banke-za-preuzimanje-sadrzaja-sefova": {
+   "first_seen": "2026-11-29T17:41:02+00:00",
+   "kind": "press",
+   "novelty": 0,
+   "posted": false,
+   "relevance": 6,
+   "status": "dup",
+   "title": "С 30 ноября вкладчики Alta банки могут подать заявки на получение содержимого сейфов",
+   "title_src": "Od sutra prijava klijenata Alta banke za preuzimanje sadržaja sefova",
+   "updated": "2026-11-29T17:41:02+00:00"
   },
   "https://www.021.rs/info/region-i-svet/461036/kompanije-od-danas-ponovo-mogu-da-isplacuju-plate-preko-racuna-u-alta-banci-bitolj": {
    "first_seen": "2026-11-11T16:39:34+00:00",
