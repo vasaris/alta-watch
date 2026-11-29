@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-11-29T16:46:53+00:00",
-    "n": 18097,
+    "n": 18098,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-11-29T21:34:43+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-11-29T21:36:16+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-11-29",
   "last_run": {
-   "at": "2026-11-29T21:35:05+00:00",
-   "elapsed_s": 22,
-   "llm_calls": 0,
+   "at": "2026-11-29T21:38:43+00:00",
+   "elapsed_s": 147,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 18099,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 18100,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -13919,6 +13919,18 @@
    "title": "КК Партизан отклонил спонсорское предложение ALTA banke",
    "title_src": "Crno-beli istakli da su odbili Alta banku: „KK Partizan čeka formiranje nove Vlade i spreman je za razgovore na temu razvoja“",
    "updated": "2026-11-03T15:10:09+00:00"
+  },
+  "https://www.danas.rs/svet/alta-banka-bitolj-sutra-na-prodaju-na-makedonskoj-berzi": {
+   "first_seen": "2026-11-29T21:38:43+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Alta banka Bitolj выставлена на аукцион на македонской бирже",
+   "title_src": "Alta banka Bitolj sutra na prodaju na Makedonskoj berzi",
+   "updated": "2026-11-29T21:38:43+00:00"
   },
   "https://www.danas.rs/svet/alta-banka-rusi": {
    "first_seen": "2026-11-02T11:51:09+00:00",
