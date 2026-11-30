@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-11-30T16:52:07+00:00",
-    "n": 18703,
+    "n": 18704,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-11-30T17:46:33+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-11-30T17:48:19+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-11-30",
   "last_run": {
-   "at": "2026-11-30T17:47:01+00:00",
-   "elapsed_s": 27,
-   "llm_calls": 0,
+   "at": "2026-11-30T17:50:51+00:00",
+   "elapsed_s": 152,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 18705,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 18706,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -14328,6 +14328,18 @@
    "title": "АОД: заёмщики Alta банка должны продолжать платежи по кредитам на счёт NBS",
    "title_src": "Agencija za osigranje depozita objavila kako korisnici kredita Alta banke mogu da izmire svoje obaveze",
    "updated": "2026-11-06T09:01:30+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/aleksic-veselinovic-radoicic-alta-banka": {
+   "first_seen": "2026-11-30T17:50:51+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "непроверенные утверждения",
+   "relevance": 7,
+   "status": "signal",
+   "title": "Лидер оппозиции требует расследования крупных переводов в Alta банку перед банкротством",
+   "title_src": "Aleksić traži da tužilaštvo ispita navodne milionske transfere porodica Veselinovića i Radoičića u Alta banku",
+   "updated": "2026-11-30T17:50:51+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/alta-banka-bankrot-namerno-tragovi": {
    "first_seen": "2026-11-25T18:08:51+00:00",
@@ -54155,12 +54167,6 @@
  "signals": [
   {
    "reason": "непроверенные утверждения",
-   "title": "FT: ECB проверяла Alta banku за отмывание денег; закрытие особенно ударило по русским в Сербии",
-   "ts": "2026-11-02T10:56:18+00:00",
-   "url": "https://www.danas.rs/vesti/ekonomija/ft-ecb-proveravala-srpsku-alta-banku-zbog-sumnje-na-pranje-novca-zatvaranje-pogodilo-ruse-u-srbiji"
-  },
-  {
-   "reason": "непроверенные утверждения",
    "title": "Financial Times: ECB проверяла Alta banku за отмывание денег; закрытие особенно ударило по русским в Сербии",
    "ts": "2026-11-02T10:58:13+00:00",
    "url": "https://beta.rs/content/255176-ft-ecb-proveravala-srpsku-alta-banku-zbog-sumnje-na-pranje-novca-zatvaranje-pogodilo-ruse-u-srbiji"
@@ -54452,6 +54458,12 @@
    "title": "Политик NPS обвиняет бизнесменов в выводе 12,7 млн евро через Alta банку за три дня после выборов",
    "ts": "2026-11-30T13:20:31+00:00",
    "url": "https://nova.rs/vesti/politika/veselinovic-i-radoicic-preko-alte-banke-sklonili-127-miliona-evra"
+  },
+  {
+   "reason": "непроверенные утверждения",
+   "title": "Лидер оппозиции требует расследования крупных переводов в Alta банку перед банкротством",
+   "ts": "2026-11-30T17:48:19+00:00",
+   "url": "https://www.danas.rs/vesti/ekonomija/aleksic-veselinovic-radoicic-alta-banka"
   }
  ]
 }
