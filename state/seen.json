@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-11-30T10:51:01+00:00",
-    "n": 18668,
+    "n": 18669,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-11-30T16:36:30+00:00",
+   "at": "2026-11-30T16:38:20+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-11-30",
   "last_run": {
-   "at": "2026-11-30T16:37:00+00:00",
-   "elapsed_s": 29,
-   "llm_calls": 0,
+   "at": "2026-11-30T16:39:05+00:00",
+   "elapsed_s": 44,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 18670,
+   "ALTA": 18671,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -6578,6 +6578,18 @@
    "title": "Правительство Республики Сербской заняло 22 млн евро у Alta банки; связи с земельной сделкой на Яхорине",
    "title_src": "Dodikova vlada uzela 22 miliona evra od Alta banke: U spornoj prodaji Jahorine pominje se i Zvonko Veselinović",
    "updated": "2026-11-08T17:18:57+00:00"
+  },
+  "https://nova.rs/vesti/svet/ekspoziture-alta-banke-bitolj-ce-biti-otvorene-u-svim-gradovima-u-naredna-dva-dana": {
+   "first_seen": "2026-11-30T16:39:05+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 3,
+   "status": "rejected",
+   "title": "Филиалы Alta банки Битолj откроются в шести городах Северной Македонии 1–2 декабря",
+   "title_src": "Ekspoziture Alta banke Bitolj će biti otvorene u svim gradovima u naredna dva dana",
+   "updated": "2026-11-30T16:39:05+00:00"
   },
   "https://nova.rs/vesti/svet/guverner-narodne-banke-severne-makedonije-za-alta-banku-bitolj-ima-sest-zainteresovanih-kupaca": {
    "first_seen": "2026-11-06T20:34:50+00:00",
