@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-11-30T10:51:01+00:00",
-    "n": 18498,
+    "n": 18499,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-11-30T10:58:16+00:00",
+   "at": "2026-11-30T11:00:59+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-11-30",
   "last_run": {
-   "at": "2026-11-30T10:58:39+00:00",
-   "elapsed_s": 23,
+   "at": "2026-11-30T11:01:26+00:00",
+   "elapsed_s": 27,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 18500,
+   "ALTA": 18501,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -2334,6 +2334,16 @@
    "title": "АОД опубликовала инструкцию для заёмщиков Alta банка по платежам по кредитам",
    "title_src": "Objavljeno uputstvo korisnicima kredita u Alta banci o izmirenju obaveza",
    "updated": "2026-11-06T10:32:52+00:00"
+  },
+  "https://forbes.n1info.rs/vesti/od-danas-prijava-klijenata-alta-banke-za-preuzimanje-zakupljenih-sefova": {
+   "first_seen": "2026-11-30T11:01:26+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://nova.rs/vesti/biznis/od-danas-prijava-klijenata-alta-banke-za-preuzimanje-zakupljenih-sefova",
+   "status": "dup",
+   "title": "Od danas prijava klijenata Alta banke za preuzimanje zakupljenih sefova",
+   "title_src": "Od danas prijava klijenata Alta banke za preuzimanje zakupljenih sefova",
+   "updated": "2026-11-30T11:01:26+00:00"
   },
   "https://forbes.n1info.rs/vesti/postanska-stedionica-spremila-portal-za-zakazivanje-termina-za-isplate-klijentima-alta-banke": {
    "first_seen": "2026-11-10T15:38:46+00:00",
