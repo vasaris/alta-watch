@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-11-30T04:50:42+00:00",
-    "n": 18436,
+    "n": 18437,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-11-30T08:52:15+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-11-30T08:54:41+00:00",
+   "dated": 286,
+   "files": 286,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-11-30",
   "last_run": {
-   "at": "2026-11-30T08:54:30+00:00",
-   "elapsed_s": 135,
-   "llm_calls": 0,
+   "at": "2026-11-30T08:55:20+00:00",
+   "elapsed_s": 38,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 56,
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 18438,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 18439,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -313,11 +313,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "Народный банк Сербии опубликовал Отчёт об инфляции за ноябрь 2026 — NBS опубликовал Отчёт об инфляции за ноябрь 2026 с анализом макроэкономических тенденций и прогнозов монетарной политики — Инфляция в Сербии в октябре 2026 достигла 4,4% в годовом выражении; ожидается, что в большей части 2027 года ",
-   "ts": 1795121845.8078184,
-   "url": "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21908&konverzija=no"
-  },
   {
    "text": "NBS отозвала лицензию Alta Leasing d.o.o. на финансовый лизинг; открывается ликвидация — Отзыв лицензии Alta Leasing — 17 ноября 2026 (решение Исполнительного совета NBS). — Выбран процесс ликвидации вместо банкротства (имущество превышает обязательства).",
    "ts": 1795121858.930069,
@@ -512,6 +507,11 @@
    "text": "С 30 ноября вкладчики Alta банки могут подать заявки на получение содержимого личных сейфов — Начало приёма заявок на получение содержимого сейфов: 30 ноября 2026 года. — Контакты для подачи заявок: электронная почта [email protected], телефон 011/2205-690 (рабочие дни, 9–15 часов).",
    "ts": 1796028641.8912206,
    "url": "https://n1info.rs/vesti/klijenti-alta-banke-od-danas-mogu-da-se-prijave-za-preuzimanje-zakupljenih-sefova"
+  },
+  {
+   "text": "С 30 ноября вкладчики Alta банки могут подать заявки на получение содержимого личных сейфов — Начало приёма заявок: 30 ноября 2026 года. — Способы подачи заявок: электронная почта [email protected], телефон 011/2205-690 (рабочие дни 9–15 часов).",
+   "ts": 1796028918.518259,
+   "url": "https://nova.rs/vesti/biznis/od-danas-prijava-klijenata-alta-banke-za-preuzimanje-zakupljenih-sefova"
   }
  ],
  "retry_items": {},
@@ -5747,6 +5747,26 @@
    "title": "Objavljen broj računa za izmirenje kredita uzetih kod Alta banke",
    "title_src": "Objavljen broj računa za izmirenje kredita uzetih kod Alta banke",
    "updated": "2026-11-06T10:12:50+00:00"
+  },
+  "https://nova.rs/vesti/biznis/od-danas-prijava-klijenata-alta-banke-za-preuzimanje-zakupljenih-sefova": {
+   "first_seen": "2026-11-30T08:55:18+00:00",
+   "hash": "",
+   "kind": "press",
+   "message_id": 372,
+   "novelty": 8,
+   "posted": true,
+   "relevance": 7,
+   "sent_at": "2026-11-30T08:55:18+00:00",
+   "status": "sent",
+   "tags": [
+    "клиенты",
+    "регулятор",
+    "сроки",
+    "активы"
+   ],
+   "title": "С 30 ноября вкладчики Alta банки могут подать заявки на получение содержимого личных сейфов",
+   "title_src": "Od danas prijava klijenata Alta banke za preuzimanje zakupljenih sefova",
+   "updated": "2026-11-30T08:55:18+00:00"
   },
   "https://nova.rs/vesti/biznis/oglasila-se-nbs-objavljeno-kako-ce-biti-zasticeni-korisnici-alta-group-nakon-oduzimanja-dozvole": {
    "first_seen": "2026-11-02T16:24:35+00:00",
