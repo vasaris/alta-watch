@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-11-30T10:51:01+00:00",
-    "n": 18653,
+    "n": 18654,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-11-30T16:06:16+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-11-30T16:08:44+00:00",
+   "dated": 286,
+   "files": 286,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-11-30",
   "last_run": {
-   "at": "2026-11-30T16:08:29+00:00",
-   "elapsed_s": 133,
-   "llm_calls": 0,
+   "at": "2026-11-30T16:09:15+00:00",
+   "elapsed_s": 31,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 56,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 18655,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 18656,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -1820,6 +1820,18 @@
    "title": "AOD объявляет конкурс на независимый аудит финансового состояния Alta банки",
    "title_src": "Agencija za osiguranje depozita traži revizora za proveru finansijskog stanja Alta banke",
    "updated": "2026-11-27T09:52:42+00:00"
+  },
+  "https://beta.rs/content/256860-u-naredna-dva-dana-ekspoziture-alta-banke-bitolj-ce-biti-otvorene-u-svim-gradovima": {
+   "first_seen": "2026-11-30T16:09:15+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 2,
+   "status": "rejected",
+   "title": "Отделения Alta банки Битоль откроются во всех городах в течение двух дней",
+   "title_src": "U naredna dva dana ekspoziture Alta banke Bitolj će biti otvorene u svim gradovima",
+   "updated": "2026-11-30T16:09:15+00:00"
   },
   "https://bizlife.rs/18-banaka-milijarde-na-racunima-ovako-izgleda-domace-bankarsko-trziste": {
    "first_seen": "2026-11-03T09:33:07+00:00",
