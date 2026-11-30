@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-11-30T16:52:07+00:00",
-    "n": 18739,
+    "n": 18740,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-11-30T18:58:28+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-11-30T19:00:51+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-11-30",
   "last_run": {
-   "at": "2026-11-30T18:58:57+00:00",
-   "elapsed_s": 28,
+   "at": "2026-11-30T19:03:15+00:00",
+   "elapsed_s": 144,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 18741,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 18742,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -5917,6 +5917,16 @@
    "title": "Активист требует проверки судей в деле о банкротстве Alta: конфликт интересов и миллиарды в стечае",
    "title_src": "Pokret \"Beograd ostaje\": Ko će odlučivati o stečaju Alta banke",
    "updated": "2026-11-01T22:22:53+00:00"
+  },
+  "https://nova.rs/vesti/biznis/postanska-stedionica-o-tvrdnjama-aleksica-o-prebacivanju-novca-u-alta-banku-ocekujemo-da-dokaze-bez-odlaganja-dostavi-nadleznom-tuzilastvu": {
+   "first_seen": "2026-11-30T19:03:15+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://n1info.rs/biznis/postanska-stedionica-o-tvrdnjama-aleksica-o-prebacivanju-novca-u-alta-banku-ocekujemo-da-dokaze-bez-odlaganja-dostavi-nadleznom-tuzilastvu",
+   "status": "dup",
+   "title": "Poštanska štedionica o tvrdnjama Aleksića o prebacivanju novca u Alta banku: Očekujemo da dokaze bez odlaganja dostavi n",
+   "title_src": "Poštanska štedionica o tvrdnjama Aleksića o prebacivanju novca u Alta banku: Očekujemo da dokaze bez odlaganja dostavi nadležnom tužilaštvu",
+   "updated": "2026-11-30T19:03:15+00:00"
   },
   "https://nova.rs/vesti/biznis/postanska-stedionica-prvog-dana-isplaceni-svi-klijenti-alta-banke-sa-zakazanim-terminima": {
    "first_seen": "2026-11-14T10:23:12+00:00",
