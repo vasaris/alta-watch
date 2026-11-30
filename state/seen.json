@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-11-30T04:50:42+00:00",
-    "n": 18439,
+    "n": 18440,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-11-30T08:58:17+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-11-30T09:00:49+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-11-30",
   "last_run": {
-   "at": "2026-11-30T08:58:48+00:00",
-   "elapsed_s": 30,
+   "at": "2026-11-30T09:03:02+00:00",
+   "elapsed_s": 133,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 18441,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 18442,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -15193,6 +15193,16 @@
    "title": "NPS Бачке Тополе требует ответственности за бюджетные средства, застрявшие в Alta",
    "title_src": "NPS Bačke Topole traži odgovornost zbog novca Opštine zarobljenog u Alta banci",
    "updated": "2026-11-12T22:01:05+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/od-danas-prijava-klijenata-alta-banke-za-preuzimanje-zakupljenih-sefova": {
+   "first_seen": "2026-11-30T09:03:02+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://nova.rs/vesti/biznis/od-danas-prijava-klijenata-alta-banke-za-preuzimanje-zakupljenih-sefova",
+   "status": "dup",
+   "title": "Od danas prijava klijenata Alta banke za preuzimanje zakupljenih sefova",
+   "title_src": "Od danas prijava klijenata Alta banke za preuzimanje zakupljenih sefova",
+   "updated": "2026-11-30T09:03:02+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/oglasilo-se-udruzenje-banaka-srbije-u-vezi-sa-uzimanjem-dozvole-alta-banci": {
    "first_seen": "2026-10-31T11:20:40+00:00",
