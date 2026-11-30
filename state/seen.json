@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-11-30T10:51:01+00:00",
-    "n": 18656,
+    "n": 18657,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-11-30T16:13:21+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-11-30T16:14:18+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-11-30",
   "last_run": {
-   "at": "2026-11-30T16:13:48+00:00",
-   "elapsed_s": 26,
-   "llm_calls": 0,
+   "at": "2026-11-30T16:16:47+00:00",
+   "elapsed_s": 149,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 18658,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 18659,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -4606,6 +4606,18 @@
    "title": "С 16 ноября Alta выдаёт справки вместо оригинальных документов для получения выплат",
    "title_src": "U Alta banku po potvrdu: Šta da rade građani koji nemaju originalnu dokumentaciju o depozitu u banci u stečaju",
    "updated": "2026-11-13T17:29:25+00:00"
+  },
+  "https://n1info.rs/biznis/u-naredna-dva-dana-ekspoziture-alta-banke-bitolj-ce-biti-otvorene-u-svim-gradovima": {
+   "first_seen": "2026-11-30T16:16:47+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 5,
+   "status": "rejected",
+   "title": "Центральный банк Северной Македонии открывает филиалы Alta банки Битолј в шести городах",
+   "title_src": "U naredna dva dana ekspoziture Alta banke Bitolj će biti otvorene u svim gradovima",
+   "updated": "2026-11-30T16:16:47+00:00"
   },
   "https://n1info.rs/biznis/udruzenje-banaka-srbije-slucaj-alta-banke-ne-utice-na-poslovanje-ostalih-banaka-u-srbiji": {
    "first_seen": "2026-10-31T11:20:40+00:00",
