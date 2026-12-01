@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-01T10:54:30+00:00",
-    "n": 19248,
+    "n": 19249,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-01T12:00:56+00:00",
+   "at": "2026-12-01T12:02:17+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-01",
   "last_run": {
-   "at": "2026-12-01T12:01:25+00:00",
-   "elapsed_s": 29,
-   "llm_calls": 0,
+   "at": "2026-12-01T12:02:53+00:00",
+   "elapsed_s": 36,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19250,
+   "ALTA": 19251,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -6544,6 +6544,18 @@
    "title": "Idea Marketi: взыскания и переговоры с поставщиками после ареста владельца",
    "title_src": "Forbs Srbija: Pokrenuta prva izvršenja za naplatu dugovanja Idea marketa",
    "updated": "2026-11-09T10:43:44+00:00"
+  },
+  "https://nova.rs/vesti/politika/miroslav-aleksic-predali-smo-tok-u-dokaze-o-transferu-127-miliona-evra-s-racuna-zvonka-veselinovica-i-milana-radoicica-u-banci-postanska-stedionica-na-racune-u-alta-banci": {
+   "first_seen": "2026-12-01T12:02:53+00:00",
+   "kind": "press",
+   "novelty": 3,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 2,
+   "status": "rejected",
+   "title": "Политик Алексич подал в прокуратуру жалобу о переводе 12,7 млн евро через Alta банк",
+   "title_src": "Miroslav Aleksić: Predali smo TOK-u dokaze o transferu 12,7 miliona evra s računa Zvonka Veselinovića i Milana Radoičića u banci Poštanska štedionica na račune u Alta banci",
+   "updated": "2026-12-01T12:02:53+00:00"
   },
   "https://nova.rs/vesti/politika/parandilovic-nls-alta-banka-bila-perionica-novca-za-vrh-sns-tuzilastvo-da-ispita-odgovornost": {
    "first_seen": "2026-10-31T12:53:06+00:00",
