@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-01T04:53:10+00:00",
-    "n": 19093,
+    "n": 19094,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-01T06:50:54+00:00",
+   "at": "2026-12-01T06:52:18+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-11-30",
   "last_run": {
-   "at": "2026-12-01T06:51:20+00:00",
-   "elapsed_s": 26,
-   "llm_calls": 0,
+   "at": "2026-12-01T06:52:54+00:00",
+   "elapsed_s": 36,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19095,
+   "ALTA": 19096,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -6623,6 +6623,18 @@
    "title": "Правительство Республики Сербской заняло 22 млн евро у Alta банки; связи с земельной сделкой на Яхорине",
    "title_src": "Dodikova vlada uzela 22 miliona evra od Alta banke: U spornoj prodaji Jahorine pominje se i Zvonko Veselinović",
    "updated": "2026-11-08T17:18:57+00:00"
+  },
+  "https://nova.rs/vesti/svet/druga-aukcija-akcija-alta-banke-bitolj-danas-na-makedonskoj-berzi": {
+   "first_seen": "2026-12-01T06:52:54+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 5,
+   "status": "rejected",
+   "title": "Вторая аукция акций Alta banke Bitolj на македонской бирже: цена снижена на 10%",
+   "title_src": "Druga aukcija akcija Alta banke Bitolj danas na Makedonskoj berzi",
+   "updated": "2026-12-01T06:52:54+00:00"
   },
   "https://nova.rs/vesti/svet/ekspoziture-alta-banke-bitolj-ce-biti-otvorene-u-svim-gradovima-u-naredna-dva-dana": {
    "first_seen": "2026-11-30T16:39:05+00:00",
