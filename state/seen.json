@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-01T04:53:10+00:00",
-    "n": 19116,
+    "n": 19117,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-01T07:36:18+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-12-01T07:38:23+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-11-30",
   "last_run": {
-   "at": "2026-12-01T07:36:46+00:00",
-   "elapsed_s": 27,
-   "llm_calls": 0,
+   "at": "2026-12-01T07:40:44+00:00",
+   "elapsed_s": 141,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19118,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 19119,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -10480,6 +10480,17 @@
    "title": "Политик Алексич обвиняет Веселиновича и Радойчича в выводе 12,7 млн евро через Alta банку",
    "title_src": "Aleksić: Veselinović i Radoičić preko Alta banke sklonili 12,7 miliona evra",
    "updated": "2026-11-30T13:26:41+00:00"
+  },
+  "https://www.021.rs/info/srbija/463104/navodi-o-13-miliona-evra-alta-banci-radoicicu-i-veselinovicu-neka-od-pitanja-na-koja-jos-nema-odgovora": {
+   "first_seen": "2026-12-01T07:40:44+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "relevance": 3,
+   "status": "dup",
+   "title": "Вопросы о 13 млн евро, Alta банке и должностных лицах: ответы ещё не получены",
+   "title_src": "Navodi o 13 miliona evra, Alta banci, Radoičiću i Veselinoviću: Neka od pitanja na koja još nema odgovora",
+   "updated": "2026-12-01T07:40:44+00:00"
   },
   "https://www.021.rs/info/vojvodina/460943/pocinje-isplata-osiguranih-depozita-alta-banke-nesiguran-ostatak-novca-rusa-iz-subotice": {
    "first_seen": "2026-11-10T14:53:13+00:00",
