@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-01T10:54:30+00:00",
-    "n": 19293,
+    "n": 19294,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-01T13:30:42+00:00",
+   "at": "2026-12-01T13:32:28+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-01",
   "last_run": {
-   "at": "2026-12-01T13:31:15+00:00",
-   "elapsed_s": 32,
+   "at": "2026-12-01T13:32:59+00:00",
+   "elapsed_s": 30,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -303,39 +303,16 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19295,
+   "ALTA": 19296,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "01.12.2026 12:45",
-    "first": "Муниципалитет Бачка Топола имел 190 млн динаров в Alta banci через ночное размещение (overnight deposit).",
-    "important": false,
-    "kind": "press",
-    "outlet": "Insajder",
-    "tags": [
-     "выплаты",
-     "требования",
-     "регулятор",
-     "активы"
-    ],
-    "title": "Муниципалитет Бачка Топола отложил капитальные проекты из-за 190 млн динаров, застрявших в Alta banci",
-    "title_src": "Rasprava o budžetu Bačke Topole: Kapitalna ulaganja odložena zbog novca zarobljenog u Alta banci",
-    "ts": 1796130104.7194896,
-    "url": "https://insajder.net/prenosimo/rasprava-o-budzetu-backe-topole-kapitalna-ulaganja-odlozena-zbog-novca-zarobljenog-u-alta-banci"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "NBS отозвала лицензию Alta Leasing d.o.o. на финансовый лизинг; открывается ликвидация — Отзыв лицензии Alta Leasing — 17 ноября 2026 (решение Исполнительного совета NBS). — Выбран процесс ликвидации вместо банкротства (имущество превышает обязательства).",
-   "ts": 1795121858.930069,
-   "url": "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21906&konverzija=no"
-  },
   {
    "text": "Расследование Forbes: поиск денег в Alta banci, очередность выплат и сроки стечая",
    "ts": 1795156357.1426022,
@@ -530,6 +507,11 @@
    "text": "С 30 ноября вкладчики Alta банки могут подать заявки на получение содержимого личных сейфов — Начало приёма заявок: 30 ноября 2026 года. — Способы подачи заявок: электронная почта [email protected], телефон 011/2205-690 (рабочие дни 9–15 часов).",
    "ts": 1796028918.518259,
    "url": "https://nova.rs/vesti/biznis/od-danas-prijava-klijenata-alta-banke-za-preuzimanje-zakupljenih-sefova"
+  },
+  {
+   "text": "Муниципалитет Бачка Топола отложил капитальные проекты из-за 190 млн динаров, застрявших в Alta banci",
+   "ts": 1796131977.5100837,
+   "url": "https://insajder.net/prenosimo/rasprava-o-budzetu-backe-topole-kapitalna-ulaganja-odlozena-zbog-novca-zarobljenog-u-alta-banci"
   }
  ],
  "retry_items": {},
@@ -3318,13 +3300,21 @@
   "https://insajder.net/prenosimo/rasprava-o-budzetu-backe-topole-kapitalna-ulaganja-odlozena-zbog-novca-zarobljenog-u-alta-banci": {
    "first_seen": "2026-12-01T13:01:44+00:00",
    "kind": "press",
+   "message_id": 373,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-01T13:32:57+00:00",
+   "status": "sent",
+   "tags": [
+    "выплаты",
+    "требования",
+    "регулятор",
+    "активы"
+   ],
    "title": "Муниципалитет Бачка Топола отложил капитальные проекты из-за 190 млн динаров, застрявших в Alta banci",
    "title_src": "Rasprava o budžetu Bačke Topole: Kapitalna ulaganja odložena zbog novca zarobljenog u Alta banci",
-   "updated": "2026-12-01T13:01:44+00:00"
+   "updated": "2026-12-01T13:32:57+00:00"
   },
   "https://insajder.net/prenosimo/saslusanje-vlasnika-alta-banke-davora-macure-u-jtok-u-danas-u-19-sati-potvrdio-njegov-advokat": {
    "first_seen": "2026-11-03T14:18:04+00:00",
