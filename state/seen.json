@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-01T16:54:54+00:00",
-    "n": 19400,
+    "n": 19401,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-01T17:06:49+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-12-01T17:08:21+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-01",
   "last_run": {
-   "at": "2026-12-01T17:07:18+00:00",
-   "elapsed_s": 29,
-   "llm_calls": 0,
+   "at": "2026-12-01T17:10:48+00:00",
+   "elapsed_s": 146,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,18 +299,35 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19402,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 19403,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
  "pending": {
-  "press": []
+  "press": [
+   {
+    "date": "01.12.2026 17:07",
+    "first": "Арест Давору Мацуре продлен на 30 дней (01.12.2026)",
+    "important": false,
+    "kind": "press",
+    "outlet": "Nova.rs",
+    "tags": [
+     "суд",
+     "активы",
+     "регулятор"
+    ],
+    "title": "Суд продлил арест руководителя Alta banke на 30 дней по делу о хищении 45 млрд динаров",
+    "title_src": "Davoru Macuri produžen pritvor za još 30 dana zbog istrage u \"Alta banci\"",
+    "ts": 1796145048.5023272,
+    "url": "https://nova.rs/vesti/hronika/davoru-macuri-produzen-pritvor-za-jos-30-dana-zbog-istrage-u-alta-banci"
+   }
+  ]
  },
  "recent": [
   {
@@ -6321,6 +6338,17 @@
    "title": "Давор Макура арестован по приказу JTOK; задержание на 48 часов",
    "title_src": "Davoru Macuri određeno zadržavanje po nalogu JTOK, potvrdili njegovi branioci iz advokatske kancelarije Spahović",
    "updated": "2026-11-02T11:42:55+00:00"
+  },
+  "https://nova.rs/vesti/hronika/davoru-macuri-produzen-pritvor-za-jos-30-dana-zbog-istrage-u-alta-banci": {
+   "first_seen": "2026-12-01T17:10:48+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "relevance": 6,
+   "status": "pending",
+   "title": "Суд продлил арест руководителя Alta banke на 30 дней по делу о хищении 45 млрд динаров",
+   "title_src": "Davoru Macuri produžen pritvor za još 30 dana zbog istrage u \"Alta banci\"",
+   "updated": "2026-12-01T17:10:48+00:00"
   },
   "https://nova.rs/vesti/hronika/macura-saslusan-pred-jtok-negirao-krivicu-tuzilastvo-trazi-pritvor": {
    "first_seen": "2026-11-03T23:58:47+00:00",
