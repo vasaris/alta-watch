@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-01T04:53:10+00:00",
-    "n": 19119,
+    "n": 19120,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-01T07:42:22+00:00",
+   "at": "2026-12-01T07:44:29+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-11-30",
   "last_run": {
-   "at": "2026-12-01T07:42:53+00:00",
-   "elapsed_s": 31,
-   "llm_calls": 0,
+   "at": "2026-12-01T07:45:07+00:00",
+   "elapsed_s": 37,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19121,
+   "ALTA": 19122,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -3204,6 +3204,18 @@
    "title": "NBS уточнила процедуру платежей по кредитам Alta банка и Alta Group; предупреждение о мошенничестве",
    "title_src": "NBS uputila obaveštenje o načinu izmirenja kredita Alta banke i upozorila na moguće prevare",
    "updated": "2026-11-06T19:33:16+00:00"
+  },
+  "https://insajder.net/prenosimo/nova-aukcija-za-prodaju-alta-banke-u-bitolju-pocetna-cena-akcija-niza-za-10-odsto": {
+   "first_seen": "2026-12-01T07:45:07+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Вторая аукция акций Alta банки Битолья: цена снижена на 10%, новые торги запланированы",
+   "title_src": "Nova aukcija za prodaju Alta banke u Bitolju, početna cena akcija niža za 10 odsto",
+   "updated": "2026-12-01T07:45:07+00:00"
   },
   "https://insajder.net/prenosimo/oglasio-se-tok-pored-brata-davora-macure-i-direktorke-alta-grupe-uhapsena-jos-jedna-osoba-poznato-sta-im-se-stavlja-na-teret": {
    "first_seen": "2026-11-26T12:07:08+00:00",
