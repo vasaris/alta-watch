@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-01T04:53:10+00:00",
-    "n": 19108,
+    "n": 19109,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-01T07:20:26+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-12-01T07:22:22+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-11-30",
   "last_run": {
-   "at": "2026-12-01T07:20:53+00:00",
-   "elapsed_s": 26,
-   "llm_calls": 0,
+   "at": "2026-12-01T07:24:52+00:00",
+   "elapsed_s": 150,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19110,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 19111,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -14694,6 +14694,18 @@
    "title": "Generali: пенсионные фонды компании не имели депозитов в Alta банке",
    "title_src": "Đenerali: Naši penzijski fondovi nisu polagali depozite u Alta banku",
    "updated": "2026-11-06T10:00:37+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/druga-aukcija-akcija-alta-banke-bitolj-danas-na-makedonskoj-berzi": {
+   "first_seen": "2026-12-01T07:24:52+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Вторая аукция акций Alta banke Bitolj на македонской бирже: цена снижена на 10%",
+   "title_src": "Druga aukcija akcija Alta banke Bitolj danas na Makedonskoj berzi",
+   "updated": "2026-12-01T07:24:52+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/drzavna-preduzeca-alta-banka-stecaj": {
    "first_seen": "2026-11-03T18:43:45+00:00",
