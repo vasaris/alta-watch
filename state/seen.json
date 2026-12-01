@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-01T10:54:30+00:00",
-    "n": 19373,
+    "n": 19374,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-01T16:12:18+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-12-01T16:14:16+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-01",
   "last_run": {
-   "at": "2026-12-01T16:12:46+00:00",
-   "elapsed_s": 27,
-   "llm_calls": 0,
+   "at": "2026-12-01T16:16:35+00:00",
+   "elapsed_s": 138,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19375,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 19376,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -10580,6 +10580,17 @@
    "title": "Уголовная жалоба на перевод 13 млн евро между счётами в Alta banci",
    "title_src": "Krivična prijava zbog prenosa 13 miliona evra sa Veselinovićevog na Radoičićeve račune u Alta banci",
    "updated": "2026-12-01T12:18:50+00:00"
+  },
+  "https://www.021.rs/info/srbija/463169/davoru-macuri-i-dvojici-zaposlenih-u-alta-banci-produzen-pritvor-za-jos-30-dana": {
+   "first_seen": "2026-12-01T16:16:35+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "relevance": 2,
+   "status": "dup",
+   "title": "Давору Мацури и двум сотрудникам Alta banci продлён арест на 30 дней",
+   "title_src": "Davoru Macuri i dvojici zaposlenih u Alta banci produžen pritvor za još 30 dana",
+   "updated": "2026-12-01T16:16:35+00:00"
   },
   "https://www.021.rs/info/vojvodina/460943/pocinje-isplata-osiguranih-depozita-alta-banke-nesiguran-ostatak-novca-rusa-iz-subotice": {
    "first_seen": "2026-11-10T14:53:13+00:00",
