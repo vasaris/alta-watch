@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-02T04:58:32+00:00",
-    "n": 19822,
+    "n": 19823,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-02T07:20:48+00:00",
+   "at": "2026-12-02T07:22:18+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-01",
   "last_run": {
-   "at": "2026-12-02T07:21:13+00:00",
-   "elapsed_s": 25,
-   "llm_calls": 0,
+   "at": "2026-12-02T07:22:52+00:00",
+   "elapsed_s": 34,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19824,
+   "ALTA": 19825,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -4791,6 +4791,18 @@
    "title": "Alta banka Bitolj выставлена на аукцион на македонской бирже",
    "title_src": "Alta banka Bitolj sutra na prodaju na Makedonskoj berzi",
    "updated": "2026-11-29T21:52:54+00:00"
+  },
+  "https://n1info.rs/region/danas-treci-pokusaj-prodaje-alta-banke-bitolj": {
+   "first_seen": "2026-12-02T07:22:52+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Третий аукцион акций Alta banke Bitolj: цена снижена на 10%",
+   "title_src": "Danas treći pokušaj prodaje Alta banke Bitolj",
+   "updated": "2026-12-02T07:22:52+00:00"
   },
   "https://n1info.rs/region/direktor-agencije-za-bankarstvo-rs-alta-srbija-nikakav-uticaj": {
    "first_seen": "2026-11-02T14:41:52+00:00",
