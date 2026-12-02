@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-02T04:58:32+00:00",
-    "n": 19823,
+    "n": 19824,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-02T07:22:18+00:00",
+   "at": "2026-12-02T07:24:20+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-01",
   "last_run": {
-   "at": "2026-12-02T07:22:52+00:00",
-   "elapsed_s": 34,
+   "at": "2026-12-02T07:24:57+00:00",
+   "elapsed_s": 37,
    "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19825,
+   "ALTA": 19826,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -15728,6 +15728,18 @@
    "title": "Хозяйственный суд Белграда открыл банкротство ALTA; банк-выплатчик — Банка Поштанске штедионице",
    "title_src": "Privredni sud pokrenuo stečaj nad Alta bankom: Poštanska štedionica izabrana za isplatu osiguranih depozita",
    "updated": "2026-11-03T11:12:58+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/prodaja-alta-banka-bitolj": {
+   "first_seen": "2026-12-02T07:24:57+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Третий аукцион акций Alta banke Bitolj: цена снижена на 10%, модель «всё или ничего»",
+   "title_src": "Po modelu „sve ili ništa“: Danas treći pokušaj porodaje Alta banke Bitolj",
+   "updated": "2026-12-02T07:24:57+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/prva-cena-propasti-alta-banke-postanska-stedionica-ce-deponentima-alte-isplatiti-ukupno-oko-340-miliona-evra": {
    "first_seen": "2026-11-17T09:46:43+00:00",
