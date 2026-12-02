@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-02T17:01:00+00:00",
-    "n": 20178,
+    "n": 20179,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-02T19:18:21+00:00",
+   "at": "2026-12-02T19:20:27+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-02",
   "last_run": {
-   "at": "2026-12-02T19:18:53+00:00",
-   "elapsed_s": 32,
-   "llm_calls": 0,
+   "at": "2026-12-02T19:21:10+00:00",
+   "elapsed_s": 43,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -303,7 +303,7 @@
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 20180,
+   "ALTA": 20181,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -313,11 +313,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "Решение Привредного суда о ликвидации Alta Leasing d.o.o. Beograd от 20.11.2026 — Решение Привредного суда об открытии ликвидации Alta Leasing d.o.o. — 20.11.2026 — Банк-выплатчик назван: Банка Поштанска штедионица",
-   "ts": 1795188214.6439502,
-   "url": "https://www.aod.rs/uploads/dokumenti/oglas/245_1_oglas.pdf"
-  },
   {
    "text": "Решение суда об открытии ликвидации Alta Leasing d.o.o. Beograd от 20.11.2026 — Решение Привредного суда об открытии ликвидации Alta Leasing d.o.o. Beograd: пос. бр. 7. Л 2/2026 от 20.11.2026 — Счёт для платежей по лизингу: AИК банка № 105-0000003084086-19",
    "ts": 1795188674.0244544,
@@ -512,6 +507,11 @@
    "text": "Суд продлил арест руководителя Alta banke на 30 дней по делу о хищении 45 млрд динаров",
    "ts": 1796146891.0499666,
    "url": "https://nova.rs/vesti/hronika/davoru-macuri-produzen-pritvor-za-jos-30-dana-zbog-istrage-u-alta-banci"
+  },
+  {
+   "text": "Иностранные вкладчики Alta просят NBS помочь открыть счета в других банках — Инициативная группа вкладчиков собрала более 100 подписей и обратилась к NBS 02.12.2026. — Требование: обязать банки принимать заявления на открытие счетов, выносить письменные решения в установленный срок, опубликовать чет",
+   "ts": 1796239268.8679047,
+   "url": "https://www.danas.rs/vesti/ekonomija/poverioci-alta-banke-stranci-nbs"
   }
  ],
  "retry_items": {},
@@ -15791,6 +15791,26 @@
    "title": "Центробанк Северной Македонии повысил лимиты снятия в Alta банке Битоль и открыл отделения в Тетове и Струмице",
    "title_src": "Povećava se limit za podizanje novca u Alta banci Bitolj i otvaraju šalteri u Tetovu i Strumici",
    "updated": "2026-11-08T12:11:08+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/poverioci-alta-banke-stranci-nbs": {
+   "first_seen": "2026-12-02T19:21:08+00:00",
+   "hash": "",
+   "kind": "press",
+   "message_id": 375,
+   "novelty": 8,
+   "posted": true,
+   "relevance": 7,
+   "sent_at": "2026-12-02T19:21:08+00:00",
+   "status": "sent",
+   "tags": [
+    "клиенты",
+    "регулятор",
+    "выплаты",
+    "требования"
+   ],
+   "title": "Иностранные вкладчики Alta просят NBS помочь открыть счета в других банках",
+   "title_src": "Poverioci Alta banke koji su strani državljani traže od NBS da omogući otvaranje računa u drugim bankama",
+   "updated": "2026-12-02T19:21:08+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/privredni-sud-pokrenuo-stecaj-nad-alta-bankom-postanska-stedionica-izabrana-za-isplatu-osiguranih-depozita": {
    "first_seen": "2026-11-03T11:12:58+00:00",
