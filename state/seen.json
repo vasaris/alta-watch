@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-02T17:01:00+00:00",
-    "n": 20188,
+    "n": 20189,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-02T19:38:32+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-12-02T19:40:32+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-02",
   "last_run": {
-   "at": "2026-12-02T19:39:01+00:00",
-   "elapsed_s": 28,
+   "at": "2026-12-02T19:42:46+00:00",
+   "elapsed_s": 134,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 20190,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 20191,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -6040,6 +6040,16 @@
    "title": "Poštanska štedionica: Prvog dana isplaćeni svi klijenti Alta banke sa zakazanim terminima",
    "title_src": "Poštanska štedionica: Prvog dana isplaćeni svi klijenti Alta banke sa zakazanim terminima",
    "updated": "2026-11-14T10:23:12+00:00"
+  },
+  "https://nova.rs/vesti/biznis/poverioci-alta-banke-koji-su-strani-drzavljani-traze-od-nbs-da-omoguci-otvaranje-racuna-u-drugim-bankama": {
+   "first_seen": "2026-12-02T19:42:46+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://www.danas.rs/vesti/ekonomija/poverioci-alta-banke-stranci-nbs",
+   "status": "dup",
+   "title": "Poverioci Alta banke koji su strani državljani traže od NBS da omogući otvaranje računa u drugim bankama",
+   "title_src": "Poverioci Alta banke koji su strani državljani traže od NBS da omogući otvaranje računa u drugim bankama",
+   "updated": "2026-12-02T19:42:46+00:00"
   },
   "https://nova.rs/vesti/biznis/privredni-sud-doneo-reenje-o-steaju-u-alta-banci": {
    "first_seen": "2026-11-03T11:40:42+00:00",
