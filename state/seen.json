@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-02T04:58:32+00:00",
-    "n": 19862,
+    "n": 19863,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-02T08:40:53+00:00",
+   "at": "2026-12-02T08:42:22+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-02",
   "last_run": {
-   "at": "2026-12-02T08:41:13+00:00",
-   "elapsed_s": 20,
-   "llm_calls": 0,
+   "at": "2026-12-02T08:42:47+00:00",
+   "elapsed_s": 25,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19864,
+   "ALTA": 19865,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -14800,6 +14800,18 @@
    "title": "Центральный банк Черногории: из страны в Alta отправлено минимум 2,9 млн евро с начала года",
    "title_src": "Centralna banka CG: Iz Crne Gore ka Alta banci poslato najmanje 2,9 miliona evra od početka godine",
    "updated": "2026-11-04T13:26:56+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/danas-treci-pokusaj-porodaje-alta-banke-bitolj": {
+   "first_seen": "2026-12-02T08:42:47+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Третий аукцион акций Alta banke Bitolj: цена снижена на 10%",
+   "title_src": "Danas treći pokušaj porodaje Alta banke Bitolj",
+   "updated": "2026-12-02T08:42:47+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/davor-macura-alta-banka-nbs-poverljivo-resenje": {
    "first_seen": "2026-11-26T06:46:56+00:00",
