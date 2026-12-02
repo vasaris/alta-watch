@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-02T04:58:32+00:00",
-    "n": 19830,
+    "n": 19831,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-02T07:36:16+00:00",
+   "at": "2026-12-02T07:38:16+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-01",
   "last_run": {
-   "at": "2026-12-02T07:36:38+00:00",
-   "elapsed_s": 22,
-   "llm_calls": 0,
+   "at": "2026-12-02T07:38:54+00:00",
+   "elapsed_s": 37,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19832,
+   "ALTA": 19833,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -5217,6 +5217,18 @@
    "status": "dup",
    "title": "Лидер DS требует ареста главы НБС Табаковић и владельца Alta Macury",
    "updated": "2026-10-31T17:28:57+00:00"
+  },
+  "https://n1info.rs/vesti/miroslav-aleksic-postanska-stedionica-alta-banka": {
+   "first_seen": "2026-12-02T07:38:54+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "reason": "непроверенные утверждения",
+   "relevance": 6,
+   "status": "signal",
+   "title": "Политик обвиняет регуляторов в бездействии при переводе 13 млн евро в Alta банку перед банкротством",
+   "title_src": "Aleksić: Šta je sumnjiva transakcija, ako ne kada dve porodice podignu skoro 13 miliona evra",
+   "updated": "2026-12-02T07:38:54+00:00"
   },
   "https://n1info.rs/vesti/narodna-banka-severna-makedonija-alta-banka-bitolj": {
    "first_seen": "2026-10-31T19:48:48+00:00",
@@ -54424,12 +54436,6 @@
  "signals": [
   {
    "reason": "Telegram-канал",
-   "title": "Banka Poštanska štedionica предусмотрена как банк-выплатчик для вкладчиков Alta",
-   "ts": "2026-11-02T18:10:21+00:00",
-   "url": "https://t.me/volna_srbjia/3315"
-  },
-  {
-   "reason": "Telegram-канал",
    "title": "Poštanska štedionica просит усиленный надзор NBS; рассматривается как банк-выплатчик для вкладчиков ALTA",
    "ts": "2026-11-02T18:16:17+00:00",
    "url": "https://t.me/Serbia/107458"
@@ -54721,6 +54727,12 @@
    "title": "Политик Алексич передал в прокуратуру доказательства о переводе 12,7 млн евро на счета Alta банка",
    "ts": "2026-12-01T12:20:26+00:00",
    "url": "https://n1info.rs/vesti/aleksic-predao-tok-u-prijavu-veselinovic-radoicic"
+  },
+  {
+   "reason": "непроверенные утверждения",
+   "title": "Политик обвиняет регуляторов в бездействии при переводе 13 млн евро в Alta банку перед банкротством",
+   "ts": "2026-12-02T07:38:16+00:00",
+   "url": "https://n1info.rs/vesti/miroslav-aleksic-postanska-stedionica-alta-banka"
   }
  ]
 }
