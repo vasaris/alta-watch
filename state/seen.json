@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-02T04:58:32+00:00",
-    "n": 19924,
+    "n": 19925,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-02T10:46:19+00:00",
+   "at": "2026-12-02T10:48:17+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-02",
   "last_run": {
-   "at": "2026-12-02T10:46:52+00:00",
-   "elapsed_s": 33,
-   "llm_calls": 0,
+   "at": "2026-12-02T10:48:43+00:00",
+   "elapsed_s": 26,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19926,
+   "ALTA": 19927,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -6906,6 +6906,18 @@
    "title": "Статья об искусственном интеллекте",
    "title_src": "Crveni karton za NBS",
    "updated": "2026-12-01T05:08:36+00:00"
+  },
+  "https://novaekonomija.rs/vesti-iz-sveta/danas-treci-pokusaj-porodaje-alta-banke-bitolj": {
+   "first_seen": "2026-12-02T10:48:43+00:00",
+   "kind": "press",
+   "novelty": 0,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 0,
+   "status": "rejected",
+   "title": "Некролог Уоррена Баффета",
+   "title_src": "Danas treći pokušaj porodaje Alta banke Bitolj",
+   "updated": "2026-12-02T10:48:43+00:00"
   },
   "https://novaekonomija.rs/vesti-iz-sveta/iz-crne-gore-ka-alta-banci-poslato-najmanje-29-miliona-evra": {
    "first_seen": "2026-11-04T13:27:01+00:00",
