@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-02T04:58:32+00:00",
-    "n": 19879,
+    "n": 19880,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-02T09:15:49+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-12-02T09:16:22+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-02",
   "last_run": {
-   "at": "2026-12-02T09:16:10+00:00",
-   "elapsed_s": 21,
-   "llm_calls": 0,
+   "at": "2026-12-02T09:18:46+00:00",
+   "elapsed_s": 143,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 19881,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 19882,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -1832,6 +1832,18 @@
    "title": "Отделения Alta банки Битоль откроются во всех городах в течение двух дней",
    "title_src": "U naredna dva dana ekspoziture Alta banke Bitolj će biti otvorene u svim gradovima",
    "updated": "2026-11-30T16:09:15+00:00"
+  },
+  "https://beta.rs/content/256960-aleksic-postanska-stedionica-nije-demantovala-prenos-13-miliona-evra": {
+   "first_seen": "2026-12-02T09:18:46+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 2,
+   "status": "rejected",
+   "title": "Политик Алексич: 13 млн евро переведены в Alta banku перед банкротством, регуляторы не среагировали",
+   "title_src": "Aleksić: Poštanska štedionica nije demantovala prenos 13 miliona evra",
+   "updated": "2026-12-02T09:18:46+00:00"
   },
   "https://bizlife.rs/18-banaka-milijarde-na-racunima-ovako-izgleda-domace-bankarsko-trziste": {
    "first_seen": "2026-11-03T09:33:07+00:00",
