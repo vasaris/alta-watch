@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-03T05:02:30+00:00",
-    "n": 20583,
+    "n": 20584,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-03T08:48:19+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-12-03T08:50:26+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-03",
   "last_run": {
-   "at": "2026-12-03T08:48:44+00:00",
-   "elapsed_s": 25,
+   "at": "2026-12-03T08:52:48+00:00",
+   "elapsed_s": 141,
    "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 20585,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 20586,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -10757,6 +10757,18 @@
    "title": "Критика двойных стандартов при проверке происхождения средств вкладчиков",
    "title_src": "Aleksić: Građani moraju da dokazuju poreklo par stotina evra, a nije sumnjiva transakcija od 13 miliona?",
    "updated": "2026-12-02T08:04:37+00:00"
+  },
+  "https://www.021.rs/info/srbija/463351/soskic-odgovorni-u-nbs-i-drugi-organi-da-objasne-sporne-situacije-sa-alta-bankom-i-postanskom-stedionicom": {
+   "first_seen": "2026-12-03T08:52:48+00:00",
+   "kind": "press",
+   "novelty": 5,
+   "posted": false,
+   "reason": "непроверенные утверждения",
+   "relevance": 6,
+   "status": "signal",
+   "title": "Шошкич требует объяснений от NBS и органов власти по ситуации с Alta и Поштанской штедионицей",
+   "title_src": "Šoškić: Odgovorni u NBS i drugi organi da objasne sporne situacije sa Alta bankom i Poštanskom štedionicom",
+   "updated": "2026-12-03T08:52:48+00:00"
   },
   "https://www.021.rs/info/vojvodina/460943/pocinje-isplata-osiguranih-depozita-alta-banke-nesiguran-ostatak-novca-rusa-iz-subotice": {
    "first_seen": "2026-11-10T14:53:13+00:00",
@@ -54604,12 +54616,6 @@
  "signals": [
   {
    "reason": "непроверенные утверждения",
-   "title": "Миketić обвиняет AOD, NBS и политиков SNS в направлении денег в Alta banku",
-   "ts": "2026-11-02T19:32:14+00:00",
-   "url": "https://nova.rs/vesti/biznis/miketic-izneo-tvrdnje-o-vezama-alta-banke-agencije-za-osiguranje-depozita-i-ljudi-povezanih-sa-sns-om-pominje-sinisu-malog-jorgovanku-tabakovic-i-prodaju-imovine-beobanke"
-  },
-  {
-   "reason": "непроверенные утверждения",
    "title": "Kreni-Promeni требует расследования вывода средств из Alta перед закрытием",
    "ts": "2026-11-02T22:06:13+00:00",
    "url": "https://t.me/Serbia/107466"
@@ -54901,6 +54907,12 @@
    "title": "KRIK: NBS одобрил покупку Jubmes Bank Мацурой в 2019 году, несмотря на нарушения в его обменниках",
    "ts": "2026-12-02T18:04:27+00:00",
    "url": "https://t.me/Serbia/108514"
+  },
+  {
+   "reason": "непроверенные утверждения",
+   "title": "Шошкич требует объяснений от NBS и органов власти по ситуации с Alta и Поштанской штедионицей",
+   "ts": "2026-12-03T08:50:26+00:00",
+   "url": "https://www.021.rs/info/srbija/463351/soskic-odgovorni-u-nbs-i-drugi-organi-da-objasne-sporne-situacije-sa-alta-bankom-i-postanskom-stedionicom"
   }
  ]
 }
