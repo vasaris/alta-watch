@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-03T11:02:35+00:00",
-    "n": 20755,
+    "n": 20756,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-03T14:36:17+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-03T14:38:18+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-03",
   "last_run": {
-   "at": "2026-12-03T14:36:40+00:00",
-   "elapsed_s": 23,
-   "llm_calls": 0,
+   "at": "2026-12-03T14:40:59+00:00",
+   "elapsed_s": 161,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 20757,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 20758,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -15707,6 +15707,18 @@
    "title": "NBS предупреждает о поддельных SMS от «AltaPay» с требованиями погасить кредиты на счета",
    "title_src": "NBS upozorava na SMS prevare: Građane pozivaju da uplate dugove Alta banci na sumnjive račune",
    "updated": "2026-11-04T11:54:59+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/neuspeo-i-cetvrti-pokusaj-prodaje-alta-banke-bitolj-ostaju-jos-dva": {
+   "first_seen": "2026-12-03T14:40:59+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Четвёртая попытка продажи Alta banke Bitolj не удалась; осталось две аукции",
+   "title_src": "Neuspeo i četvrti pokušaj prodaje Alta banke Bitolj, ostaju još dva",
+   "updated": "2026-12-03T14:40:59+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/nova-rs-uhapsen-davor-macura-vlasnik-alta-banke": {
    "first_seen": "2026-11-02T10:33:08+00:00",
