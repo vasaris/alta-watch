@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-03T11:02:35+00:00",
-    "n": 20799,
+    "n": 20800,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-03T16:04:17+00:00",
+   "at": "2026-12-03T16:06:51+00:00",
    "dated": 0,
    "files": 0,
    "pages_ok": 0
   },
   "daily_report_date": "2026-12-03",
   "last_run": {
-   "at": "2026-12-03T16:06:33+00:00",
-   "elapsed_s": 135,
+   "at": "2026-12-03T16:09:13+00:00",
+   "elapsed_s": 142,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -303,38 +303,16 @@
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 20801,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 20802,
+   "AOD новости": 2,
+   "AOD объявления": 2,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "03.12.2026 15:33",
-    "first": "Informatika не раскрывает сумму замороженных/заблокированных средств в Alta",
-    "important": false,
-    "kind": "press",
-    "outlet": "021.rs",
-    "tags": [
-     "выплаты",
-     "активы",
-     "регулятор"
-    ],
-    "title": "Informatika не раскрывает сумму замороженных средств в Alta; жилищным общинам выплачено 216 млн",
-    "title_src": "Informatika ne otkriva koliko je novca zarobljeno u Alta banci, stambenim zajednicama isplaćeno 216 miliona",
-    "ts": 1796312345.256299,
-    "url": "https://www.021.rs/novi-sad/vesti/463378/informatika-ne-otkriva-koliko-je-novca-zarobljeno-u-alta-banci-stambenim-zajednicama-isplaceno-216-miliona"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "Fitch подтвердил позитивный прогноз кредитного рейтинга Сербии; регулятор отметил стабильность сектора несмотря на отзыв лицензии Alta — Рейтинговое агентство Fitch сохранило кредитный рейтинг Сербии на уровне BB+ с позитивным прогнозом на повышение (официальное сообщение NBS от 20.11.2026). — Fitch",
-   "ts": 1795212765.4934416,
-   "url": "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21921"
-  },
   {
    "text": "Расследование: как структура баланса Alta банка указывала на проблемы, которые регулятор пропустил — Структура баланса Alta (38–47% в наличности/средствах NBS при утроении депозитов) — сигнал для внеплановой проверки, который NBS пропустил на трёх уровнях надзора. — Капитал банки вырос на 2,35 млрд ",
    "ts": 1795215904.7328594,
@@ -529,6 +507,11 @@
    "text": "Поштанска штедионица выплатила 76,49% застрахованных средств Alta — 260,08 млн евро — Конкретная сумма выплачено: 260,08 млн евро (76,49% от всех застрахованных средств Alta) — Количество получивших выплату: 19 915 клиентов",
    "ts": 1796291576.3450792,
    "url": "https://insajder.net/prenosimo/postanska-stedionica-isplaceno-vise-od-tri-cetvrtine-osiguranih-sredstava-alta-banke-26008-miliona-evra"
+  },
+  {
+   "text": "Informatika не раскрывает сумму замороженных средств в Alta; жилищным общинам выплачено 216 млн",
+   "ts": 1796314152.0255113,
+   "url": "https://www.021.rs/novi-sad/vesti/463378/informatika-ne-otkriva-koliko-je-novca-zarobljeno-u-alta-banci-stambenim-zajednicama-isplaceno-216-miliona"
   }
  ],
  "retry_items": {},
@@ -10918,13 +10901,20 @@
   "https://www.021.rs/novi-sad/vesti/463378/informatika-ne-otkriva-koliko-je-novca-zarobljeno-u-alta-banci-stambenim-zajednicama-isplaceno-216-miliona": {
    "first_seen": "2026-12-03T15:39:05+00:00",
    "kind": "press",
+   "message_id": 378,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-03T16:09:12+00:00",
+   "status": "sent",
+   "tags": [
+    "выплаты",
+    "активы",
+    "регулятор"
+   ],
    "title": "Informatika не раскрывает сумму замороженных средств в Alta; жилищным общинам выплачено 216 млн",
    "title_src": "Informatika ne otkriva koliko je novca zarobljeno u Alta banci, stambenim zajednicama isplaćeno 216 miliona",
-   "updated": "2026-12-03T15:39:05+00:00"
+   "updated": "2026-12-03T16:09:12+00:00"
   },
   "https://www.aod.rs/clan/stecajlikv/postupci_utoku": {
    "first_seen": "2026-11-04T08:15:56+00:00",
