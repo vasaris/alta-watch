@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-03T05:02:30+00:00",
-    "n": 20530,
+    "n": 20531,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-03T07:02:19+00:00",
+   "at": "2026-12-03T07:04:19+00:00",
    "dated": 286,
    "files": 286,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-02",
   "last_run": {
-   "at": "2026-12-03T07:02:52+00:00",
-   "elapsed_s": 33,
-   "llm_calls": 0,
+   "at": "2026-12-03T07:04:57+00:00",
+   "elapsed_s": 38,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 20532,
+   "ALTA": 20533,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -6742,6 +6742,18 @@
    "title": "Центральный банк Северной Македонии: крупных трансфертов между ALTA Битола и Сербией/Россией не выявлено",
    "title_src": "Centralna banka Severne Makedonije se oglasila o ALTA banci i transferima sa Srbijom i Rusijom",
    "updated": "2026-11-05T15:09:01+00:00"
+  },
+  "https://nova.rs/vesti/svet/danas-cetvrti-pokusaj-prodaje-alta-banke-bitolj-na-makedonskoj-berzi": {
+   "first_seen": "2026-12-03T07:04:57+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Четвёртый аукцион акций Alta banke Bitolj на македонской бирже",
+   "title_src": "Danas četvrti pokušaj prodaje Alta banke Bitolj na Makedonskoj berzi",
+   "updated": "2026-12-03T07:04:57+00:00"
   },
   "https://nova.rs/vesti/svet/dodikova-vlada-uzela-22-miliona-evra-od-alta-banke-u-spornoj-prodaji-jahorine-pominje-se-i-zvonko-veselinovic": {
    "first_seen": "2026-11-08T17:18:57+00:00",
