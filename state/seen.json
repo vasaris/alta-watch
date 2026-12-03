@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-03T05:02:30+00:00",
-    "n": 20613,
+    "n": 20614,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-03T09:49:12+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-03T09:50:31+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-03",
   "last_run": {
-   "at": "2026-12-03T09:49:35+00:00",
-   "elapsed_s": 23,
-   "llm_calls": 0,
+   "at": "2026-12-03T09:52:57+00:00",
+   "elapsed_s": 146,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 20615,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 20616,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -313,11 +313,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "Налоговая служба Сербии опубликовала инструкции для клиентов Alta banka по уплате налогов",
-   "ts": 1795199828.4703484,
-   "url": "https://insajder.net/prenosimo/poreska-uprava-objavila-obavestenje-za-obveznike-koji-su-u-alta-banci-imali-racune"
-  },
   {
    "text": "Fitch подтвердил позитивный прогноз кредитного рейтинга Сербии; регулятор отметил стабильность сектора несмотря на отзыв лицензии Alta — Рейтинговое агентство Fitch сохранило кредитный рейтинг Сербии на уровне BB+ с позитивным прогнозом на повышение (официальное сообщение NBS от 20.11.2026). — Fitch",
    "ts": 1795212765.4934416,
@@ -512,6 +507,11 @@
    "text": "Российские граждане не могут открыть счета в других банках после закрытия Alta — Российские граждане-вкладчики Alta не могут открыть счета в других сербских банках — Инициативная группа вкладчиков обратилась к NBS с требованием обязать банки принимать заявления на открытие счетов для иностранцев",
    "ts": 1796244306.7424352,
    "url": "https://www.021.rs/info/biznis-i-ekonomija/463312/ruski-drzavljani-koji-su-imali-racune-u-alta-banci-ne-mogu-da-ih-otvore-u-drugim-bankama-traze-reakciju-nbs"
+  },
+  {
+   "text": "Поштанска штедионица выплатила 76,49% застрахованных средств Alta — 260,08 млн евро — Конкретная сумма выплачено: 260,08 млн евро (76,49% от всех застрахованных средств Alta) — Количество получивших выплату: 19 915 клиентов",
+   "ts": 1796291576.3450792,
+   "url": "https://insajder.net/prenosimo/postanska-stedionica-isplaceno-vise-od-tri-cetvrtine-osiguranih-sredstava-alta-banke-26008-miliona-evra"
   }
  ],
  "retry_items": {},
@@ -3286,6 +3286,26 @@
    "title": "Банка Поштанска штедионица выплатила 42,71% застрахованных депозитов Alta в динарах и 40,86% в евро",
    "title_src": "Poštanska štedionica: Isplaćeno više od 40 odsto osiguranih depozita Alta banke u dinarima i evrima",
    "updated": "2026-11-21T09:46:49+00:00"
+  },
+  "https://insajder.net/prenosimo/postanska-stedionica-isplaceno-vise-od-tri-cetvrtine-osiguranih-sredstava-alta-banke-26008-miliona-evra": {
+   "first_seen": "2026-12-03T09:52:56+00:00",
+   "hash": "",
+   "kind": "press",
+   "message_id": 377,
+   "novelty": 9,
+   "posted": true,
+   "relevance": 9,
+   "sent_at": "2026-12-03T09:52:56+00:00",
+   "status": "sent",
+   "tags": [
+    "выплаты",
+    "клиенты",
+    "регулятор",
+    "сроки"
+   ],
+   "title": "Поштанска штедионица выплатила 76,49% застрахованных средств Alta — 260,08 млн евро",
+   "title_src": "Poštanska štedionica: Isplaćeno više od tri četvrtine osiguranih sredstava Alta banke- 260,08 miliona evra",
+   "updated": "2026-12-03T09:52:56+00:00"
   },
   "https://insajder.net/prenosimo/povecava-se-limit-za-podizanje-novca-u-alta-banci-bitolj-i-otvaraju-salteri-u-tetovu-i-strumici": {
    "first_seen": "2026-11-08T12:41:41+00:00",
