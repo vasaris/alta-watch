@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-03T05:02:30+00:00",
-    "n": 20523,
+    "n": 20524,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-03T06:49:45+00:00",
-   "dated": 286,
-   "files": 286,
-   "pages_ok": 2
+   "at": "2026-12-03T06:50:29+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-02",
   "last_run": {
-   "at": "2026-12-03T06:50:12+00:00",
-   "elapsed_s": 26,
-   "llm_calls": 0,
+   "at": "2026-12-03T06:53:01+00:00",
+   "elapsed_s": 152,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 20525,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 20526,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -4803,6 +4803,18 @@
    "title": "Alta banka Bitolj выставлена на аукцион на македонской бирже",
    "title_src": "Alta banka Bitolj sutra na prodaju na Makedonskoj berzi",
    "updated": "2026-11-29T21:52:54+00:00"
+  },
+  "https://n1info.rs/region/cetvrti-pokusaj-prodaje-alta-banke-bitolj": {
+   "first_seen": "2026-12-03T06:53:01+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 5,
+   "status": "rejected",
+   "title": "Четвёртый аукцион акций Alta banke Bitolj на македонской бирже",
+   "title_src": "Četvrti pokušaj prodaje Alta banke Bitolj na Makedonskoj berzi",
+   "updated": "2026-12-03T06:53:01+00:00"
   },
   "https://n1info.rs/region/danas-treci-pokusaj-prodaje-alta-banke-bitolj": {
    "first_seen": "2026-12-02T07:22:52+00:00",
