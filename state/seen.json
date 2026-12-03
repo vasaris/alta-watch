@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-03T11:02:35+00:00",
-    "n": 20772,
+    "n": 20773,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-03T15:10:27+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-03T15:12:17+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-03",
   "last_run": {
-   "at": "2026-12-03T15:11:10+00:00",
-   "elapsed_s": 42,
-   "llm_calls": 0,
+   "at": "2026-12-03T15:14:38+00:00",
+   "elapsed_s": 141,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 20774,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 20775,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -3216,6 +3216,18 @@
    "title": "NBS уточнила процедуру платежей по кредитам Alta банка и Alta Group; предупреждение о мошенничестве",
    "title_src": "NBS uputila obaveštenje o načinu izmirenja kredita Alta banke i upozorila na moguće prevare",
    "updated": "2026-11-06T19:33:16+00:00"
+  },
+  "https://insajder.net/prenosimo/neuspesna-i-cetvrta-aukcija-za-prodaju-alta-banke-bitolj-nova-zakazana-za-sutra": {
+   "first_seen": "2026-12-03T15:14:38+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 3,
+   "status": "rejected",
+   "title": "Четвёртый торг по продаже Alta banke Bitolj не состоялся, новый назначен на 7 декабря",
+   "title_src": "Neuspešna i četvrta aukcija za prodaju Alta banke Bitolj, nova zakazana za sutra",
+   "updated": "2026-12-03T15:14:38+00:00"
   },
   "https://insajder.net/prenosimo/nova-aukcija-za-prodaju-alta-banke-u-bitolju-pocetna-cena-akcija-niza-za-10-odsto": {
    "first_seen": "2026-12-01T07:45:07+00:00",
