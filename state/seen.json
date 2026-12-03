@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-03T11:02:35+00:00",
-    "n": 20819,
+    "n": 20820,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-03T16:44:17+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-03T16:46:16+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-03",
   "last_run": {
-   "at": "2026-12-03T16:44:41+00:00",
-   "elapsed_s": 23,
-   "llm_calls": 0,
+   "at": "2026-12-03T16:48:39+00:00",
+   "elapsed_s": 143,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 56,
+   "aod": 0,
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 20821,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 20822,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -10392,6 +10392,18 @@
    "title": "Четвёртая попытка продажи Alta banke Bitolj не удалась",
    "title_src": "Neuspeo i četvrti pokušaj prodaje Alta banke Bitolj",
    "updated": "2026-12-03T16:43:16+00:00"
+  },
+  "https://www.021.rs/info/region-i-svet/463419/neuspeo-i-cetvrti-pokusaj-prodaje-alta-banke-bitolj-ostaju-jos-dva": {
+   "first_seen": "2026-12-03T16:48:39+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 2,
+   "status": "rejected",
+   "title": "Четвёртая попытка продажи Alta banke Bitolj не удалась; остаются два варианта",
+   "title_src": "Neuspeo i četvrti pokušaj prodaje Alta banke Bitolj: Ostaju još dva",
+   "updated": "2026-12-03T16:48:39+00:00"
   },
   "https://www.021.rs/info/srbija/459863/alta-banka-se-zahvalila-klijentima-nakon-oduzimanje-dozvole-za-rad": {
    "attempts": 6,
