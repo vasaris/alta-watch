@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-04T17:10:00+00:00",
-    "n": 21612,
+    "n": 21613,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-04T19:28:16+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-04T19:30:40+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-04",
   "last_run": {
-   "at": "2026-12-04T19:28:37+00:00",
-   "elapsed_s": 21,
+   "at": "2026-12-04T19:33:02+00:00",
+   "elapsed_s": 142,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -299,43 +299,20 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 21614,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 21615,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "04.12.2026 18:55",
-    "first": "Парламентский комитет по финансам под председательством Дейана Шошкича рассмотрит вопрос об ответственности NBS и гувернёра Табаковић.",
-    "important": false,
-    "kind": "press",
-    "outlet": "RTS",
-    "tags": [
-     "регулятор",
-     "суд",
-     "банки",
-     "активы"
-    ],
-    "title": "Парламентский комитет рассмотрит ответственность NBS и гувернёра Табаковић за дело Alta banka",
-    "title_src": "Случај Алта банке пред скупштинским одбором – од супервизора до одговорности гувернерке",
-    "ts": 1796410727.488453,
-    "url": "https://www.rts.rs/vesti/ekonomija/6099640/nbs-alta-banka-odbor.html"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "Расследование: как структура баланса Alta банка указывала на проблемы, которые регулятор пропустил — Структура баланса Alta (38–47% в наличности/средствах NBS при утроении депозитов) — сигнал для внеплановой проверки, который NBS пропустил на трёх уровнях надзора. — Капитал банки вырос на 2,35 млрд ",
-   "ts": 1795215904.7328594,
-   "url": "https://radar.nova.rs/ekonomija/alta-banka-uzroci-i-posledice-propasti"
-  },
   {
    "text": "NBS отозвала лицензию у Alta Leasing; начинается ликвидация; клиенты должны продолжать платежи — Решение NBS об отзыве лицензии у Alta Leasing: 17.11.2026 — Решение Привредного суда об открытии ликвидации Alta Leasing: 20.11.2026, пос. бр. 7. Л 2/2026",
    "ts": 1795251681.8127787,
@@ -530,6 +507,11 @@
    "text": "Informatika не раскрывает сумму замороженных средств в Alta; жилищным общинам выплачено 216 млн",
    "ts": 1796314152.0255113,
    "url": "https://www.021.rs/novi-sad/vesti/463378/informatika-ne-otkriva-koliko-je-novca-zarobljeno-u-alta-banci-stambenim-zajednicama-isplaceno-216-miliona"
+  },
+  {
+   "text": "Парламентский комитет рассмотрит ответственность NBS и гувернёра Табаковић за дело Alta banka",
+   "ts": 1796412780.8211608,
+   "url": "https://www.rts.rs/vesti/ekonomija/6099640/nbs-alta-banka-odbor.html"
   }
  ],
  "retry_items": {},
@@ -54872,13 +54854,21 @@
   "https://www.rts.rs/vesti/ekonomija/6099640/nbs-alta-banka-odbor.html": {
    "first_seen": "2026-12-04T18:58:47+00:00",
    "kind": "press",
+   "message_id": 379,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-04T19:33:00+00:00",
+   "status": "sent",
+   "tags": [
+    "регулятор",
+    "суд",
+    "банки",
+    "активы"
+   ],
    "title": "Парламентский комитет рассмотрит ответственность NBS и гувернёра Табаковић за дело Alta banka",
    "title_src": "Случај Алта банке пред скупштинским одбором – од супервизора до одговорности гувернерке",
-   "updated": "2026-12-04T18:58:47+00:00"
+   "updated": "2026-12-04T19:33:00+00:00"
   },
   "https://www.rts.rs/vesti/region/6074056/makedonija-srbija-alta-banka-guverner.html": {
    "first_seen": "2026-11-01T18:13:27+00:00",
