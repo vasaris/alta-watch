@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-04T05:06:38+00:00",
-    "n": 21329,
+    "n": 21330,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-04T09:58:47+00:00",
+   "at": "2026-12-04T10:00:48+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-04",
   "last_run": {
-   "at": "2026-12-04T09:59:14+00:00",
-   "elapsed_s": 27,
+   "at": "2026-12-04T10:01:13+00:00",
+   "elapsed_s": 24,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -300,10 +300,10 @@
   "sources": {
    "alta": 0,
    "aod": 56,
-   "nbs": 34
+   "nbs": 35
   },
   "src_fail": {
-   "ALTA": 21331,
+   "ALTA": 21332,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -38518,6 +38518,14 @@
    "status": "rejected",
    "title": "Кретање економске и спољнотрговинске активности",
    "updated": "2026-11-30T14:16:21+00:00"
+  },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21938": {
+   "first_seen": "2026-12-04T10:01:03+00:00",
+   "posted": false,
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Упозоравамо грађане на актуелне пирамидалне интернет преваре",
+   "updated": "2026-12-04T10:01:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2194&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
