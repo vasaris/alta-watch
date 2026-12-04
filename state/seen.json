@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-04T05:06:38+00:00",
-    "n": 21331,
+    "n": 21332,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-04T10:02:16+00:00",
+   "at": "2026-12-04T10:04:16+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-04",
   "last_run": {
-   "at": "2026-12-04T10:02:43+00:00",
-   "elapsed_s": 27,
+   "at": "2026-12-04T10:04:45+00:00",
+   "elapsed_s": 29,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 21333,
+   "ALTA": 21334,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -6740,6 +6740,16 @@
    "title": "Политик Алексич подал в прокуратуру жалобу о переводе 12,7 млн евро через Alta банк",
    "title_src": "Miroslav Aleksić: Predali smo TOK-u dokaze o transferu 12,7 miliona evra s računa Zvonka Veselinovića i Milana Radoičića u banci Poštanska štedionica na račune u Alta banci",
    "updated": "2026-12-01T12:02:53+00:00"
+  },
+  "https://nova.rs/vesti/politika/odbor-skupstine-srbije-za-finansije-u-utorak-o-kreditu-fondu-abu-dabija-eps-u-alta-banci-telekomu": {
+   "first_seen": "2026-12-04T10:04:45+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://insajder.net/prenosimo/odbor-skupstine-srbije-za-finansije-u-utorak-o-kreditu-fondu-abu-dabija-eps-u-alta-banci-i-telekomu",
+   "status": "dup",
+   "title": "Odbor Skupštine Srbije za finansije u utorak o kreditu Fondu Abu Dabija, EPS-u, Alta banci, Telekomu",
+   "title_src": "Odbor Skupštine Srbije za finansije u utorak o kreditu Fondu Abu Dabija, EPS-u, Alta banci, Telekomu",
+   "updated": "2026-12-04T10:04:45+00:00"
   },
   "https://nova.rs/vesti/politika/parandilovic-nls-alta-banka-bila-perionica-novca-za-vrh-sns-tuzilastvo-da-ispita-odgovornost": {
    "first_seen": "2026-10-31T12:53:06+00:00",
