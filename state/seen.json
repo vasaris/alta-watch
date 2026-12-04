@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-04T11:08:43+00:00",
-    "n": 21522,
+    "n": 21523,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-04T16:26:57+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-04T16:28:18+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-04",
   "last_run": {
-   "at": "2026-12-04T16:27:24+00:00",
-   "elapsed_s": 26,
-   "llm_calls": 0,
+   "at": "2026-12-04T16:30:50+00:00",
+   "elapsed_s": 152,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 21524,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 21525,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -2577,6 +2577,18 @@
    "title": "АОД продлила срок подачи заявок на конкурс управляющего по банкротству ALTA до 20 ноября",
    "title_src": "Agencija za osiguranje depozita: Prijave ne konkurs za poverenika u postupku stečaja nad Alta bankom do 20. novembra",
    "updated": "2026-11-17T17:05:01+00:00"
+  },
+  "https://insajder.net/prenosimo/agencija-za-osiguranje-depozita-trazi-konsultate-za-izradu-poreskog-bilansa-i-studije-o-transferima-alta-banke": {
+   "first_seen": "2026-12-04T16:30:50+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "reason": "low_relevance",
+   "relevance": 3,
+   "status": "rejected",
+   "title": "AOD ищет консультантов для налогового баланса и анализа трансфертных цен Alta банки",
+   "title_src": "AOD traži konsultante za izradu poreskog bilansa i studije o transfernim cenama Alta banke u stečaju",
+   "updated": "2026-12-04T16:30:50+00:00"
   },
   "https://insajder.net/prenosimo/alta-banka-potvrdila-pokretanje-stecaja-obustavljen-platni-promet-isplata-osiguranih-depozita-od-ponedeljka": {
    "first_seen": "2026-10-31T14:11:00+00:00",
