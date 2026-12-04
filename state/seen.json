@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-04T05:06:38+00:00",
-    "n": 21319,
+    "n": 21320,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-04T09:38:24+00:00",
+   "at": "2026-12-04T09:40:27+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-04",
   "last_run": {
-   "at": "2026-12-04T09:38:52+00:00",
-   "elapsed_s": 27,
-   "llm_calls": 0,
+   "at": "2026-12-04T09:41:12+00:00",
+   "elapsed_s": 44,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 34
   },
   "src_fail": {
-   "ALTA": 21321,
+   "ALTA": 21322,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -5983,6 +5983,17 @@
    "title": "С 30 ноября вкладчики Alta банки могут подать заявки на получение содержимого личных сейфов",
    "title_src": "Od danas prijava klijenata Alta banke za preuzimanje zakupljenih sefova",
    "updated": "2026-11-30T08:55:18+00:00"
+  },
+  "https://nova.rs/vesti/biznis/odbor-skupstine-srbije-za-finansije-u-utorak-o-kreditu-fondu-abu-dabija-eps-u-alta-banci-telekomu": {
+   "first_seen": "2026-12-04T09:41:12+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "relevance": 2,
+   "status": "dup",
+   "title": "Парламентский комитет обсудит кредит Abu Dhabi, EPS, Alta банк и Телеком",
+   "title_src": "Odbor Skupštine Srbije za finansije u utorak o kreditu Fondu Abu Dabija, EPS-u, Alta banci, Telekomu",
+   "updated": "2026-12-04T09:41:12+00:00"
   },
   "https://nova.rs/vesti/biznis/oglasila-se-nbs-objavljeno-kako-ce-biti-zasticeni-korisnici-alta-group-nakon-oduzimanja-dozvole": {
    "first_seen": "2026-11-02T16:24:35+00:00",
