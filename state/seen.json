@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-04T05:06:38+00:00",
-    "n": 21330,
+    "n": 21331,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-04T10:00:48+00:00",
+   "at": "2026-12-04T10:02:16+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-04",
   "last_run": {
-   "at": "2026-12-04T10:01:13+00:00",
-   "elapsed_s": 24,
+   "at": "2026-12-04T10:02:43+00:00",
+   "elapsed_s": 27,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 21332,
+   "ALTA": 21333,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -3240,6 +3240,16 @@
    "title": "Вторая аукция акций Alta банки Битолья: цена снижена на 10%, новые торги запланированы",
    "title_src": "Nova aukcija za prodaju Alta banke u Bitolju, početna cena akcija niža za 10 odsto",
    "updated": "2026-12-01T07:45:07+00:00"
+  },
+  "https://insajder.net/prenosimo/odbor-skupstine-srbije-za-finansije-u-utorak-o-kreditu-fondu-abu-dabija-eps-u-alta-banci-i-telekomu": {
+   "first_seen": "2026-12-04T10:02:43+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://nova.rs/vesti/biznis/odbor-skupstine-srbije-za-finansije-u-utorak-o-kreditu-fondu-abu-dabija-eps-u-alta-banci-telekomu",
+   "status": "dup",
+   "title": "Odbor Skupštine Srbije za finansije u utorak o kreditu Fondu Abu Dabija, EPS-u, Alta banci i Telekomu",
+   "title_src": "Odbor Skupštine Srbije za finansije u utorak o kreditu Fondu Abu Dabija, EPS-u, Alta banci i Telekomu",
+   "updated": "2026-12-04T10:02:43+00:00"
   },
   "https://insajder.net/prenosimo/oglasio-se-tok-pored-brata-davora-macure-i-direktorke-alta-grupe-uhapsena-jos-jedna-osoba-poznato-sta-im-se-stavlja-na-teret": {
    "first_seen": "2026-11-26T12:07:08+00:00",
