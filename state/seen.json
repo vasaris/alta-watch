@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-05T05:13:57+00:00",
-    "n": 22074,
+    "n": 22075,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-05T10:54:22+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-05T10:56:18+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-05",
   "last_run": {
-   "at": "2026-12-05T10:54:48+00:00",
-   "elapsed_s": 25,
-   "llm_calls": 0,
+   "at": "2026-12-05T10:58:38+00:00",
+   "elapsed_s": 140,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 22076,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 22077,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -7405,6 +7405,18 @@
    "title": "Poštanska štedionica: Prvog dana isplaćeni svi klijenti Alta banke sa zakazanim terminima",
    "title_src": "Poštanska štedionica: Prvog dana isplaćeni svi klijenti Alta banke sa zakazanim terminima",
    "updated": "2026-11-14T10:26:52+00:00"
+  },
+  "https://novaekonomija.rs/vesti-iz-zemlje/radar-rok-za-objekte-ekspa-pomeren-na-23-decembar-radnika-na-gradilistu-manje-za-petinu": {
+   "first_seen": "2026-12-05T10:58:38+00:00",
+   "kind": "press",
+   "novelty": 0,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 0,
+   "status": "rejected",
+   "title": "Туризм в Сербии: статистика октября 2026",
+   "title_src": "Radar: Rok za objekte Ekspa pomeren na 23. decembar, radnika na gradilištu manje za petinu",
+   "updated": "2026-12-05T10:58:38+00:00"
   },
   "https://novaekonomija.rs/vesti-iz-zemlje/sta-gasenje-alta-banke-znaci-za-klijente-depoziti-tekuci-i-stedni-racuni-do-50-000-evra-bezbedni-kredite-preuzima-aod": {
    "first_seen": "2026-10-31T11:17:01+00:00",
