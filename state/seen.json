@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-05T05:13:57+00:00",
-    "n": 21985,
+    "n": 21986,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-05T07:56:19+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-05T07:58:19+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
-  "daily_report_date": "2026-12-04",
+  "daily_report_date": "2026-12-05",
   "last_run": {
-   "at": "2026-12-05T07:56:37+00:00",
-   "elapsed_s": 17,
-   "llm_calls": 0,
+   "at": "2026-12-05T08:00:48+00:00",
+   "elapsed_s": 149,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 21987,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 21988,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -10961,6 +10961,18 @@
    "title": "Шошкич требует объяснений от NBS и органов власти по ситуации с Alta и Поштанской штедионицей",
    "title_src": "Šoškić: Odgovorni u NBS i drugi organi da objasne sporne situacije sa Alta bankom i Poštanskom štedionicom",
    "updated": "2026-12-03T08:52:48+00:00"
+  },
+  "https://www.021.rs/info/srbija/463556/vista-rika-tuzila-dve-firme-davora-macure-trazi-odstetu-od-20-miliona-evra": {
+   "first_seen": "2026-12-05T08:00:48+00:00",
+   "kind": "press",
+   "novelty": 0,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 0,
+   "status": "rejected",
+   "title": "Vista Rika подала иск к двум компаниям Давора Мацуре на 20 млн евро",
+   "title_src": "Vista Rika tužila dve firme Davora Macure: Traži odštetu od 20 miliona evra",
+   "updated": "2026-12-05T08:00:48+00:00"
   },
   "https://www.021.rs/info/vojvodina/460943/pocinje-isplata-osiguranih-depozita-alta-banke-nesiguran-ostatak-novca-rusa-iz-subotice": {
    "first_seen": "2026-11-10T14:53:13+00:00",
