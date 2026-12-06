@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-06T11:20:45+00:00",
-    "n": 22819,
+    "n": 22820,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-06T11:44:21+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-06T11:46:52+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-06T11:46:39+00:00",
-   "elapsed_s": 137,
-   "llm_calls": 0,
+   "at": "2026-12-06T11:47:25+00:00",
+   "elapsed_s": 32,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 22821,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 22822,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -313,11 +313,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "NBS отозвала лицензию у Alta Leasing; начинается ликвидация; клиенты должны продолжать платежи — Решение NBS об отзыве лицензии у Alta Leasing: 17.11.2026 — Решение Привредного суда об открытии ликвидации Alta Leasing: 20.11.2026, пос. бр. 7. Л 2/2026",
-   "ts": 1795251681.8127787,
-   "url": "https://nova.rs/vesti/biznis/pokrenuta-likvidacija-alta-lizinga-nbs-oduzela-dozvolu-zbog-alta-banke-oglasila-se-agencija-za-osiguranje-depozita"
-  },
   {
    "text": "Банка Поштанска штедионица выплатила 42,71% застрахованных депозитов Alta банки — Конкретный процент выплаты застрахованных депозитов: 42,71% — Выплаты уже начались и идут через Банка Поштанска штедионица",
    "ts": 1795253475.362334,
@@ -512,6 +507,11 @@
    "text": "Парламентский комитет рассмотрит ответственность NBS и гувернёра Табаковић за дело Alta banka",
    "ts": 1796412780.8211608,
    "url": "https://www.rts.rs/vesti/ekonomija/6099640/nbs-alta-banka-odbor.html"
+  },
+  {
+   "text": "Банка Поштанска штедионица выплатила свыше 80% застрахованных депозитов Alta банка — Конкретные суммы выплат: 1 469 876 065,42 динара и 175 275 700,37 евро на 6 декабря — Процент выплат: 83,48% в динарах, 78,51% в евро",
+   "ts": 1796557643.7455747,
+   "url": "https://insajder.net/prenosimo/banka-postanska-stedionica-isplatila-vise-od-80-odsto-osiguranih-depozita-alta-banke"
   }
  ],
  "retry_items": {},
@@ -2688,6 +2688,25 @@
    "title": "Поштанская штедионица выплатила более 7% средств вкладчикам Alta за два дня",
    "title_src": "Banka Poštanska štedionica: Isplaćeno više od sedam odsto sredstava klijentima Alta banke",
    "updated": "2026-11-14T19:33:30+00:00"
+  },
+  "https://insajder.net/prenosimo/banka-postanska-stedionica-isplatila-vise-od-80-odsto-osiguranih-depozita-alta-banke": {
+   "first_seen": "2026-12-06T11:47:23+00:00",
+   "hash": "",
+   "kind": "press",
+   "message_id": 380,
+   "novelty": 10,
+   "posted": true,
+   "relevance": 9,
+   "sent_at": "2026-12-06T11:47:23+00:00",
+   "status": "sent",
+   "tags": [
+    "выплаты",
+    "сроки",
+    "клиенты"
+   ],
+   "title": "Банка Поштанска штедионица выплатила свыше 80% застрахованных депозитов Alta банка",
+   "title_src": "Banka Poštanska štedionica isplatila više od 80 odsto osiguranih depozita Alta banke",
+   "updated": "2026-12-06T11:47:23+00:00"
   },
   "https://insajder.net/prenosimo/banka-postanska-stedionica-isplatila-vise-od-polovine-osiguranih-depozita-alta-banke": {
    "first_seen": "2026-11-25T08:12:55+00:00",
