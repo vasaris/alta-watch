@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-06T17:23:09+00:00",
-    "n": 23112,
+    "n": 23113,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-06T21:40:24+00:00",
+   "at": "2026-12-06T21:42:24+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-06T21:40:51+00:00",
-   "elapsed_s": 27,
-   "llm_calls": 0,
+   "at": "2026-12-06T21:43:00+00:00",
+   "elapsed_s": 36,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 23114,
+   "ALTA": 23115,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -5223,6 +5223,18 @@
    "title": "Financial Times: Alta banka под международным контролем из-за подозрений в отмывании денег; русские хранили там сбережен",
    "title_src": "FT: Alta banka pod međunarodnom lupom zbog sumnji na pranje novca, Rusi tu čuvali svu ušteđevinu",
    "updated": "2026-11-02T08:10:45+00:00"
+  },
+  "https://n1info.rs/vesti/gosti-utiska-treba-istraziti-odgovornost-guvernerke-u-slucaju-alta-banke-postoje-razlozi-da-se-predlozi-njeno-razresenje": {
+   "first_seen": "2026-12-06T21:43:00+00:00",
+   "kind": "press",
+   "novelty": 5,
+   "posted": false,
+   "reason": "непроверенные утверждения",
+   "relevance": 6,
+   "status": "signal",
+   "title": "Политики и банкиры требуют расследования ответственности главы NBS в деле Alta банка",
+   "title_src": "Gosti \"Utiska\": Treba istražiti odgovornost guvernerke u slučaju Alta banke, postoje razlozi da se predloži njeno razrešenje",
+   "updated": "2026-12-06T21:43:00+00:00"
   },
   "https://n1info.rs/vesti/informatika-novi-sad-nas-racun-u-alta-banci-nije-vise-aktivan-uplate-na-novi-broj": {
    "first_seen": "2026-11-02T07:58:37+00:00",
@@ -55001,12 +55013,6 @@
  "signals": [
   {
    "reason": "непроверенные утверждения",
-   "title": "Банкиры Forbes: Alta не обязана была идти в банкротство, NBS должна объяснить свои действия",
-   "ts": "2026-11-03T05:58:40+00:00",
-   "url": "https://forbes.n1info.rs/biznis/alta-banka-nije-morala-da-ide-u-stecaj-nbs-da-objasni-zasto-je-to-uradila-sagovornici-forbes-objasnjavaju-zasto-je-tesko-izneti-45-milijardi-dinara"
-  },
-  {
-   "reason": "непроверенные утверждения",
    "title": "Intesa Invest потеряла доход от вкладов в Alta банке; основной капитал инвесторов не под угрозой",
    "ts": "2026-11-03T06:15:00+00:00",
    "url": "https://n1info.rs/biznis/intesa-invest-ulagala-novac-u-alta-banku-investitori-ostaju-bez-zarade-mozda-samo-privremeno"
@@ -55298,6 +55304,12 @@
    "title": "Фонд Vista Rica и Alta банка — «две звенья одной цепи финансовых злоупотреблений»",
    "ts": "2026-12-03T19:30:38+00:00",
    "url": "https://n1info.rs/biznis/predmet-vista-rica-jos-u-fioci-tok-posmatrati-u-paketu-sa-alta-bankom"
+  },
+  {
+   "reason": "непроверенные утверждения",
+   "title": "Политики и банкиры требуют расследования ответственности главы NBS в деле Alta банка",
+   "ts": "2026-12-06T21:42:24+00:00",
+   "url": "https://n1info.rs/vesti/gosti-utiska-treba-istraziti-odgovornost-guvernerke-u-slucaju-alta-banke-postoje-razlozi-da-se-predlozi-njeno-razresenje"
   }
  ]
 }
