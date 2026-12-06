@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-06T17:23:09+00:00",
-    "n": 23117,
+    "n": 23118,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-06T21:50:29+00:00",
+   "at": "2026-12-06T21:52:57+00:00",
    "dated": 0,
    "files": 0,
    "pages_ok": 0
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-06T21:52:44+00:00",
-   "elapsed_s": 135,
-   "llm_calls": 0,
+   "at": "2026-12-06T21:55:19+00:00",
+   "elapsed_s": 141,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,9 +303,9 @@
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 23119,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23120,
+   "AOD новости": 2,
+   "AOD объявления": 2,
    "NBS": 0
   }
  },
@@ -15497,6 +15497,17 @@
    "title": "Закрытие Alta банка особенно ударило по русским предпринимателям в Сербии",
    "title_src": "Gašenje Alta banke posebno pogodilo Ruse u Srbiji: Kako će naplatiti depozite i nastaviti poslovanje?",
    "updated": "2026-11-07T09:33:47+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/gosti-utiska-nedelje-slucaj-alta-banke-otvara-pitanje-razresenja-jorgovanke-tabakovic": {
+   "first_seen": "2026-12-06T21:55:19+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "relevance": 3,
+   "status": "dup",
+   "title": "Обсуждение в прессе: дело Alta банка и вопрос об отставке главы NBS Таbaković",
+   "title_src": "Gosti Utiska nedelje: Slučaj Alta banke otvara pitanje razrešenja Jorgovanke Tabaković",
+   "updated": "2026-12-06T21:55:19+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/grad-leskovac-kod-alta-banke-deponovano-78-miliona-dinara-preduzeti-koraci-za-povracaj": {
    "first_seen": "2026-11-07T16:06:24+00:00",
