@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-06T05:19:58+00:00",
-    "n": 22756,
+    "n": 22757,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-06T09:40:29+00:00",
+   "at": "2026-12-06T09:42:24+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-06T09:41:00+00:00",
-   "elapsed_s": 31,
-   "llm_calls": 0,
+   "at": "2026-12-06T09:42:48+00:00",
+   "elapsed_s": 24,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 22758,
+   "ALTA": 22759,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -1844,6 +1844,18 @@
    "title": "Политик Алексич: 13 млн евро переведены в Alta banku перед банкротством, регуляторы не среагировали",
    "title_src": "Aleksić: Poštanska štedionica nije demantovala prenos 13 miliona evra",
    "updated": "2026-12-02T09:18:46+00:00"
+  },
+  "https://beta.rs/content/257196-ekspo-2027-rok-za-zavrsetak-objekata-pomeren-manje-radnika-na-gradilistu": {
+   "first_seen": "2026-12-06T09:42:48+00:00",
+   "kind": "press",
+   "novelty": 0,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 1,
+   "status": "rejected",
+   "title": "Expo 2027: сроки сдачи объектов перенесены, на стройке меньше рабочих",
+   "title_src": "Ekspo 2027: Rok za završetak objekata pomeren, manje radnika na gradilištu",
+   "updated": "2026-12-06T09:42:48+00:00"
   },
   "https://bizlife.rs/18-banaka-milijarde-na-racunima-ovako-izgleda-domace-bankarsko-trziste": {
    "first_seen": "2026-11-03T09:33:07+00:00",
