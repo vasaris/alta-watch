@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-06T05:19:58+00:00",
-    "n": 22746,
+    "n": 22747,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-06T09:20:25+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-06T09:22:18+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-06T09:20:53+00:00",
-   "elapsed_s": 27,
-   "llm_calls": 0,
+   "at": "2026-12-06T09:24:50+00:00",
+   "elapsed_s": 151,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 22748,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 22749,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -16240,6 +16240,18 @@
    "title": "Поштанская сбербанка выплатила вкладчикам ALTA 32,84 млн евро и 1,98 млрд динаров; всего выплатит ~340 млн евро",
    "title_src": "Prva cena propasti Alta banke: Poštanska štedionica će deponentima Alte isplatiti ukupno oko 340 miliona evra",
    "updated": "2026-11-17T09:46:43+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/rok-za-objekte-ekspa-pomeren-na-23-decembar-radnika-na-gradilistu-manje-za-petinu": {
+   "first_seen": "2026-12-06T09:24:50+00:00",
+   "kind": "press",
+   "novelty": 0,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 1,
+   "status": "rejected",
+   "title": "Задержка сроков Экспо-2027 из-за гарантий банка Alta",
+   "title_src": "Rok za objekte Ekspa pomeren na 23. decembar, radnika na gradilištu manje za petinu",
+   "updated": "2026-12-06T09:24:50+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/saslusanje-davora-macure-zakazano-za-danas-u-19-casova": {
    "first_seen": "2026-11-03T13:54:40+00:00",
