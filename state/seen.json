@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-06T17:23:09+00:00",
-    "n": 23128,
+    "n": 23129,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-06T22:12:52+00:00",
+   "at": "2026-12-06T22:14:14+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-06T22:13:14+00:00",
-   "elapsed_s": 22,
-   "llm_calls": 0,
+   "at": "2026-12-06T22:14:47+00:00",
+   "elapsed_s": 32,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 23130,
+   "ALTA": 23131,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -5720,6 +5720,17 @@
    "title": "Blokirani računi kompanije Alta Group Davora Macure",
    "title_src": "Blokirani računi kompanije Alta Group Davora Macure",
    "updated": "2026-11-18T10:13:06+00:00"
+  },
+  "https://nova.rs/vesti/biznis/culibrk-u-utisku-nedelje-javnost-treba-da-zna-ko-je-sve-od-ljudi-bliskih-bivsem-rezimu-od-26-do-30-oktobra-podizao-novac-iz-alta-banke-i-iznosio-ga-napolje": {
+   "first_seen": "2026-12-06T22:14:47+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "relevance": 6,
+   "status": "dup",
+   "title": "Политики и банкиры требуют расследования действий регулятора при банкротстве Alta банка",
+   "title_src": "Ćulibrk u \"Utisku nedelje\": Javnost treba da zna ko je sve od ljudi bliskih bivšem režimu od 26. do 30. oktobra podizao novac iz Alta banke i iznosio ga napolje",
+   "updated": "2026-12-06T22:14:47+00:00"
   },
   "https://nova.rs/vesti/biznis/deponenti-alta-banke-ce-biti-isplaceni-preko-banke-postanska-stedionica": {
    "first_seen": "2026-11-03T17:48:50+00:00",
