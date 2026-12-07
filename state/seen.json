@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23471,
+    "n": 23472,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T09:42:21+00:00",
+   "at": "2026-12-07T09:44:27+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T09:43:17+00:00",
-   "elapsed_s": 56,
+   "at": "2026-12-07T09:45:35+00:00",
+   "elapsed_s": 67,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23473,
+   "ALTA": 23474,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -19698,16 +19698,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1237&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Србија нема проблем са отплатом спољног јавног дуга",
+   "updated": "2026-12-07T09:45:22+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1238&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор Народне банке Србије разматрао актуелна монетарна кретања",
+   "updated": "2026-12-07T09:45:21+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12385&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19720,9 +19722,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1239&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Врховни суд Србије утврдио незаконитост одлука Трговинског суда",
+   "updated": "2026-12-07T09:45:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=124&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19734,30 +19737,34 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1240&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 19. априла",
+   "updated": "2026-12-07T09:45:19+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1241&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "«Сим осигурање» без дозволе за рад",
+   "updated": "2026-12-07T09:45:17+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1242&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Осцилације курса одређују понуда и тражња девиза",
+   "updated": "2026-12-07T09:45:16+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1243&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 20. априла",
+   "updated": "2026-12-07T09:45:15+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12430&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19778,9 +19785,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1244&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 26. априла",
+   "updated": "2026-12-07T09:45:14+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12441&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19793,16 +19801,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1245&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Сарадња Народне банке Србије и FMA у области супервизије",
+   "updated": "2026-12-07T09:45:13+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1246&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 28. априла",
+   "updated": "2026-12-07T09:45:11+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12464&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
