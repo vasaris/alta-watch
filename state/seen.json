@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23441,
+    "n": 23442,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T08:40:29+00:00",
+   "at": "2026-12-07T08:42:16+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T08:41:14+00:00",
-   "elapsed_s": 45,
+   "at": "2026-12-07T08:42:49+00:00",
+   "elapsed_s": 33,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23443,
+   "ALTA": 23444,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -24227,9 +24227,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1547&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Трогодишњица успешног пословања DinaCard система",
+   "updated": "2026-12-07T08:42:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15471&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -24258,9 +24259,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1548&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "RSD - нови код за националну валуту",
+   "updated": "2026-12-07T08:42:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15482&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -24889,9 +24891,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15864&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор генералног директора ЗИН-а, Љубише Вулетића на додели награде “Оскар квалитета 2006”, у Привредној комори Србије",
+   "updated": "2026-12-07T08:42:33+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15865&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25341,16 +25344,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1606&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Рекордан износ хартија од вредности Народне банке Србије у портфељу банака",
+   "updated": "2026-12-07T08:42:34+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1607&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Решење у Уставном закону о избору гувернера супротно независности и политичкој неутралности Народне банке Србије",
+   "updated": "2026-12-07T08:42:33+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16074&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25363,9 +25368,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1609&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Даљи пад камата на новчаном тржишту",
+   "updated": "2026-12-07T08:42:35+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16094&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25401,9 +25407,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1612&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Четврта емисија штедних записа Народне банке Србије у 2006. години",
+   "updated": "2026-12-07T08:42:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16121&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25416,9 +25423,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1614&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS и клиринг систему Народне банке Србије у октобру",
+   "updated": "2026-12-07T08:42:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16146&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25431,16 +25439,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1615&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Покренут поступак добровољне ликвидације",
+   "updated": "2026-12-07T08:42:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1617&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Конференција за новинаре гувернера Народне банке Србије Радована Јелашића",
+   "updated": "2026-12-07T08:42:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16190&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
