@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23498,
+    "n": 23499,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T10:38:16+00:00",
+   "at": "2026-12-07T10:40:40+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T10:38:50+00:00",
-   "elapsed_s": 33,
+   "at": "2026-12-07T10:41:41+00:00",
+   "elapsed_s": 61,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23500,
+   "ALTA": 23501,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -54914,9 +54914,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=964&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије о нелегалној купопродаји девиза",
+   "updated": "2026-12-07T10:41:23+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9640&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54945,9 +54946,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=965&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 14. октобра",
+   "updated": "2026-12-07T10:41:22+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9657&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54960,9 +54962,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=966&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нова девизна штедња достигла две милијарде евра",
+   "updated": "2026-12-07T10:41:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9664&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54975,9 +54978,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=967&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 19. октобра 2005. године",
+   "updated": "2026-12-07T10:41:19+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9676&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54990,9 +54994,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=968&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почетак разговора са мисијом Међународног монетарног фонда",
+   "updated": "2026-12-07T10:41:18+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9684&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -55013,9 +55018,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=969&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Трајна и репо продаја хартија од вредности по вишеструкој стопи на аукцијама 21. октобра",
+   "updated": "2026-12-07T10:41:16+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=97&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -55027,9 +55033,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=970&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Рекордан откуп девиза по основу мењачких послова",
+   "updated": "2026-12-07T10:41:15+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9703&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -55042,9 +55049,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=971&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нове мере Монетарног одбора",
+   "updated": "2026-12-07T10:41:14+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9712&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -55057,9 +55065,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=972&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији",
+   "updated": "2026-12-07T10:41:13+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9725&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -55080,9 +55089,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=973&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 26. октобра",
+   "updated": "2026-12-07T10:41:11+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9731&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
