@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23599,
+    "n": 23600,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T14:04:45+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-07T14:06:18+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T14:05:12+00:00",
-   "elapsed_s": 27,
+   "at": "2026-12-07T14:08:44+00:00",
+   "elapsed_s": 145,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23601,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 23602,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -47365,9 +47365,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=475&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Одузете дозволе за рад двема банкама",
+   "updated": "2026-12-07T14:08:28+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4758&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47380,9 +47381,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=476&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "НБЈ - Контрола рада мењачница",
+   "updated": "2026-12-07T14:08:27+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4762&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47411,9 +47413,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=477&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер примио привредну делегацију из Јапана",
+   "updated": "2026-12-07T14:08:32+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4772&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47434,9 +47437,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=478&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Oбвезнице старе девизне штедње",
+   "updated": "2026-12-07T14:08:31+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4781&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47457,9 +47461,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=479&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Проспект за обвезнице",
+   "updated": "2026-12-07T14:08:30+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4792&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47488,9 +47493,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=480&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Друга транша stand by аранжмана планирана за септембар",
+   "updated": "2026-12-07T14:08:29+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4800&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47612,9 +47618,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=484&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Седам банака остало без дозвола за рад",
+   "updated": "2026-12-07T14:08:35+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4841&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47643,9 +47650,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=485&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Исплата друге транше девизне штедње од сутра",
+   "updated": "2026-12-07T14:08:34+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4851&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47674,9 +47682,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=486&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер примио холандску привредну делегацију",
+   "updated": "2026-12-07T14:08:34+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4861&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47697,9 +47706,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=487&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Југославије издала лиценцу за рад HVB банци",
+   "updated": "2026-12-07T14:08:33+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4870&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
