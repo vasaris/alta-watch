@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23553,
+    "n": 23554,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T12:30:40+00:00",
+   "at": "2026-12-07T12:32:16+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T12:31:36+00:00",
-   "elapsed_s": 55,
+   "at": "2026-12-07T12:32:51+00:00",
+   "elapsed_s": 35,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23555,
+   "ALTA": 23556,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -33266,9 +33266,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=199&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Преглед дешавања на светском финансијском тржишту у периоду од 1. до 8. новембра 2004. године",
+   "updated": "2026-12-07T12:32:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=19909&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -33491,9 +33492,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=200&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Први семинар Академије за банкарство и финансије -",
+   "updated": "2026-12-07T12:32:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2000&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -33738,9 +33740,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=201&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 12. новембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:32:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2010&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -34000,9 +34003,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=202&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Успешна акција",
+   "updated": "2026-12-07T12:32:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20209&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -34280,9 +34284,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=203&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер поздравио полазнике првог семинара Академије за банкарство и финансије",
+   "updated": "2026-12-07T12:32:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20302&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -34487,9 +34492,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=204&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 16. новембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:32:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20404&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -34772,9 +34778,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=205&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Делегација Европске централне банке у Народној банци Србије",
+   "updated": "2026-12-07T12:32:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2050&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -35035,9 +35042,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=206&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 19. новембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:32:35+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2060&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -50754,9 +50762,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=648&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Први семинар Академије за банкарство и финансије -",
+   "updated": "2026-12-07T12:32:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=6481": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -50785,9 +50794,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=649&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Успешна акција",
+   "updated": "2026-12-07T12:32:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=6496&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
