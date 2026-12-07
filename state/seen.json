@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23390,
+    "n": 23391,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T06:58:47+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T07:01:23+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T07:01:09+00:00",
-   "elapsed_s": 142,
+   "at": "2026-12-07T07:02:09+00:00",
+   "elapsed_s": 46,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
-   "nbs": 36
+   "aod": 57,
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23392,
-   "AOD новости": 2,
-   "AOD объявления": 2,
+   "ALTA": 23393,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -24469,16 +24469,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15595&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Уводно обраћање на конференцији за новинаре чланица Извршног одбора и Управног одбора Европске централне банке Гертруде ",
+   "updated": "2026-12-07T07:01:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15596&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор гувернера Радована Јелашића на  конференцији за новинаре поводом потписивања Протокола  о сарадњи са ЕЦБ, ЕАР и Де",
+   "updated": "2026-12-07T07:01:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15598&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40421,9 +40423,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2765&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије потписала Меморандум о сарадњи са белгијском Комисијом за банкарство, финансије и осигурање (CBFA)",
+   "updated": "2026-12-07T07:02:00+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=277&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40435,9 +40438,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2778&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Контола образаца УССПО",
+   "updated": "2026-12-07T07:01:59+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=278&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40449,23 +40453,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2781&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Извештај о стању спољног дуга Србије за првих шест месеци 2008. године",
+   "updated": "2026-12-07T07:01:58+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2784&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Сарадња Европске централне банке/Европског система централних банака с Народном банком Србије",
+   "updated": "2026-12-07T07:01:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2787&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа остаје непромењена",
+   "updated": "2026-12-07T07:01:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=279&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40477,16 +40484,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2793&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета и број плаћања у RTGS  и клиринг систему и међубанкарском клирингу за плаћања у девизама Народне банке ",
+   "updated": "2026-12-07T07:01:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2797&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви и кретања на међубанкарском девизном тржишту у августу",
+   "updated": "2026-12-07T07:01:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=28&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40512,9 +40521,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2811&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Рокови за достављање усвојених финансијских извештаја",
+   "updated": "2026-12-07T07:01:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2819&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
