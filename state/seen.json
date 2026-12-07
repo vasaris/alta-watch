@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23453,
+    "n": 23454,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T09:06:17+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-07T09:08:18+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T09:07:03+00:00",
-   "elapsed_s": 46,
+   "at": "2026-12-07T09:10:57+00:00",
+   "elapsed_s": 158,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23455,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 23456,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -21710,9 +21710,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1385&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "ХВБ и Рајфајзен банка обавестиле Народну банку о смањењу камата",
+   "updated": "2026-12-07T09:10:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13858&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -21725,9 +21726,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1386&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "«Морава осигурање» без дозволе за рад",
+   "updated": "2026-12-07T09:10:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13860&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -21740,9 +21742,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1387&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 7. јула",
+   "updated": "2026-12-07T09:10:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13873&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -21771,9 +21774,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1388&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви крајем јуна",
+   "updated": "2026-12-07T09:10:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13880&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -21794,9 +21798,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1389&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије издала пригодни ковани новац поводом 150. годишњице рођења Николе Тесле",
+   "updated": "2026-12-07T09:10:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=139&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -21808,23 +21813,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1390&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 10. јула",
+   "updated": "2026-12-07T09:10:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1391&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Телефонске везе у прекиду",
+   "updated": "2026-12-07T09:10:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1392&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Радован Јелашић у Привредној комори Србије разговарао са привредницима и банкарима о политици девизног курса",
+   "updated": "2026-12-07T09:10:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13920&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -24626,9 +24634,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1562&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Резултати пословања правних лица и предузетника за 2005. годину",
+   "updated": "2026-12-07T09:10:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15622&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -24948,9 +24957,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15856&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор гувернера Радована Јелашића у Америчкој привредној комори на скупу «Дијалог неопходан за економску стабилност и пр",
+   "updated": "2026-12-07T09:10:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15861&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
