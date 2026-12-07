@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23592,
+    "n": 23593,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T13:51:16+00:00",
+   "at": "2026-12-07T13:52:49+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T13:52:35+00:00",
-   "elapsed_s": 78,
+   "at": "2026-12-07T13:53:37+00:00",
+   "elapsed_s": 48,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23594,
+   "ALTA": 23595,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -45709,9 +45709,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=425&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер данас поклања апарат за анестезију",
+   "updated": "2026-12-07T13:53:18+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4252&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45748,9 +45749,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=426&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почиње исплата штедње штедишама Дафимент банке",
+   "updated": "2026-12-07T13:53:17+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4265&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45811,9 +45813,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=428&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Раст цена на мало у августу 0,4 %",
+   "updated": "2026-12-07T13:53:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4281&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45850,9 +45853,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=429&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "НБЈ упутила Савезној скупштини на усвајање Закон о хартијама од вредности",
+   "updated": "2026-12-07T13:53:23+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4290&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45889,9 +45893,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=430&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "На граничним прелазима плаћање путарине искључиво у динарима",
+   "updated": "2026-12-07T13:53:22+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4304&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45920,9 +45925,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=431&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Друга транша кредита ММФ-а очекује се у августу",
+   "updated": "2026-12-07T13:53:21+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4312&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45943,9 +45949,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=432&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Готовина без лимита",
+   "updated": "2026-12-07T13:53:25+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4323&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45974,9 +45981,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=433&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Исплата девизне штедње до 2016. године",
+   "updated": "2026-12-07T13:53:25+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4335&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46043,9 +46051,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=436&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У мају забележен најнижи раст цена на мало у последњих пет година",
+   "updated": "2026-12-07T13:53:26+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4365&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -50070,9 +50079,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=594&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "\"Колинг центар\" за штедише Дафимент банке и Југоскандика",
+   "updated": "2026-12-07T13:53:19+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5941&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
