@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23385,
+    "n": 23386,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T06:48:18+00:00",
+   "at": "2026-12-07T06:50:26+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T06:49:17+00:00",
-   "elapsed_s": 59,
+   "at": "2026-12-07T06:51:10+00:00",
+   "elapsed_s": 44,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23387,
+   "ALTA": 23388,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -40617,9 +40617,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2859&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Курс пао испод 80 динара за евро",
+   "updated": "2026-12-07T06:50:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=286&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40631,9 +40632,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2868&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка  интервенисала нa међубанкарском девизном тржишту",
+   "updated": "2026-12-07T06:50:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=287&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40645,30 +40647,34 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2870&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка није интервенисала на међубанкарском девизном тржишту",
+   "updated": "2026-12-07T06:50:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2875&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У Народној банци Србије одржан пети радни састанак чланица „Глобалног договора“",
+   "updated": "2026-12-07T06:50:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2877&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка интервенисала на међубанкарском девизном тржишту",
+   "updated": "2026-12-07T06:50:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2879&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа остаје на непромењеном нивоу",
+   "updated": "2026-12-07T06:50:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=288&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40680,16 +40686,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2880&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У Народној банци Србије одржан први састанак Управног одбора „Глобалног договора“ у Србији",
+   "updated": "2026-12-07T06:50:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2884&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Позитиван ефекат мера Народне банке Србије на девизно тржиште",
+   "updated": "2026-12-07T06:50:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=289&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40701,9 +40709,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2897&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор гувернера Радована Јелашића",
+   "updated": "2026-12-07T06:50:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2898&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40785,9 +40794,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2917&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви и кретања на међубанкарском девизном тржишту у септембру",
+   "updated": "2026-12-07T06:50:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=292&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
