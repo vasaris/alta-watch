@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23349,
+    "n": 23350,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T05:38:11+00:00",
+   "at": "2026-12-07T05:39:00+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T05:38:45+00:00",
-   "elapsed_s": 34,
+   "at": "2026-12-07T05:39:39+00:00",
+   "elapsed_s": 38,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23351,
+   "ALTA": 23352,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -42864,16 +42864,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3721&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа снижена на 10 одсто",
+   "updated": "2026-12-07T05:39:26+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3727&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета и број плаћања у RTGS и клиринг систему и међубанкарском клирингу за плаћања у девизама у октобру",
+   "updated": "2026-12-07T05:39:27+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=373&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42885,16 +42887,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3730&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Наредна седница Монетарног одбора Народне банке Србије",
+   "updated": "2026-12-07T05:39:25+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3739&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор усвојио измене структуре  девизне обавезне резерве",
+   "updated": "2026-12-07T05:39:24+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=374&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42906,16 +42910,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3743&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви и кретања на међубанкарском девизном тржишту у октобру",
+   "updated": "2026-12-07T05:39:23+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3747&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Резултати нове анкете банака о кретању каматних стопа на кредите становништву",
+   "updated": "2026-12-07T05:39:22+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=375&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42927,9 +42933,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3752&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Окончана принудна управа у Металс банци а.д. Нови Сад",
+   "updated": "2026-12-07T05:39:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=376&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42941,16 +42948,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3763&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизна штедња поново достигла рекордан ниво",
+   "updated": "2026-12-07T05:39:19+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3764&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Одржана Годишња скупштина Глобалног договора Уједињених нација у Србији",
+   "updated": "2026-12-07T05:39:18+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=377&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42962,9 +42971,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3776&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Наредна седница Монетарног одбора Народне банке Србије",
+   "updated": "2026-12-07T05:39:17+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3778&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
