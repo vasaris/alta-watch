@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23552,
+    "n": 23553,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T12:28:21+00:00",
+   "at": "2026-12-07T12:30:40+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T12:29:03+00:00",
-   "elapsed_s": 41,
+   "at": "2026-12-07T12:31:36+00:00",
+   "elapsed_s": 55,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -300,10 +300,10 @@
   "sources": {
    "alta": 0,
    "aod": 57,
-   "nbs": 36
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23554,
+   "ALTA": 23555,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -26850,9 +26850,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=168&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Завршен први семинар о модерном банкарству",
+   "updated": "2026-12-07T12:31:14+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16806&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27065,9 +27066,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=169&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS и клиринг систему Народне банке Србије у новембру",
+   "updated": "2026-12-07T12:31:12+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1690&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -35272,9 +35274,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=207&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стипендисти Програма",
+   "updated": "2026-12-07T12:31:24+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20701&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -35463,9 +35466,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=208&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 24. новембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:31:22+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2080&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -35710,9 +35714,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=209&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У Народној банци Србије конференција о развоју тржишта кредита за пољопривреду",
+   "updated": "2026-12-07T12:31:21+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2090&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -36029,9 +36034,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=210&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Јелашић представио банкарима нове мере Народне банке Србије које се тичу кредита становништву и чекова",
+   "updated": "2026-12-07T12:31:19+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21004&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -36316,9 +36322,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=211&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 26. новембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:31:18+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21104&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -36585,9 +36592,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=212&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Постепено увођење функције чека као инструмента плаћања",
+   "updated": "2026-12-07T12:31:16+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21200&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -36892,9 +36900,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=213&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама  29. новембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:31:15+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2130&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54822,9 +54831,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=944&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Подаци и извештаји о бонитету на енглеском језику",
+   "updated": "2026-12-07T12:31:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9443&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
