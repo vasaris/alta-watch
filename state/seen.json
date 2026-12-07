@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23438,
+    "n": 23439,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T08:34:15+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T08:36:45+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T08:36:32+00:00",
-   "elapsed_s": 136,
+   "at": "2026-12-07T08:37:42+00:00",
+   "elapsed_s": 56,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
-   "nbs": 36
+   "aod": 57,
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23440,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23441,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -25997,9 +25997,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1659&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Јелашић на скупу гувернера централних банака из источне и централне Европе у Варшави",
+   "updated": "2026-12-07T08:37:29+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16595&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -26027,9 +26028,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1660&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нова регулатива обавезује банке да континуирано врше процену ризика",
+   "updated": "2026-12-07T08:37:28+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16600&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -26082,9 +26084,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1662&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Рекордан раст девизне штедње у 2006. години",
+   "updated": "2026-12-07T08:37:27+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16622&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -26256,9 +26259,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1673&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Инфлација у 2006. години 6,6 одсто",
+   "updated": "2026-12-07T08:37:23+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16731&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -26279,9 +26283,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1674&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Преузимање тренутно важеће курсне листе Народне банке Србије омогућено преко веб-сервисa",
+   "updated": "2026-12-07T08:37:21+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16740&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -26310,9 +26315,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1675&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У оптицају нови ковани новац апоена од 2 динара",
+   "updated": "2026-12-07T08:37:24+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16751&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -26325,9 +26331,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1676&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Конференција за новинаре гувернера Народне банке Србије Радована Јелашића",
+   "updated": "2026-12-07T08:37:25+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16761&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -26618,9 +26625,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1692&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије благовремено обавестила о замени ваноптицајних новчаница",
+   "updated": "2026-12-07T08:37:18+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16921&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -26649,9 +26657,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1693&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS и клиринг систему Народне банке Србије у децембру",
+   "updated": "2026-12-07T08:37:17+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16932&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -26672,9 +26681,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1695&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Центар за заштиту корисника финансијских услуга почео са радом",
+   "updated": "2026-12-07T08:37:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16953&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
