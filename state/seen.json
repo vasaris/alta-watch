@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23395,
+    "n": 23396,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T07:08:27+00:00",
+   "at": "2026-12-07T07:11:26+00:00",
    "dated": 0,
    "files": 0,
    "pages_ok": 0
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T07:11:13+00:00",
-   "elapsed_s": 166,
+   "at": "2026-12-07T07:14:00+00:00",
+   "elapsed_s": 154,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,9 +303,9 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23397,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23398,
+   "AOD новости": 2,
+   "AOD объявления": 2,
    "NBS": 0
   }
  },
@@ -39926,9 +39926,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2588&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Обавештење за овлашћене мењаче који имају закључен уговор о обављању мењачких послова са Народном банком Србије",
+   "updated": "2026-12-07T07:13:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=259&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -39940,9 +39941,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2592&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа остаје на непромењеном нивоу",
+   "updated": "2026-12-07T07:13:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=26&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -39961,16 +39963,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2605&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Исплата обвезница серије А 2008 почиње 31. маја",
+   "updated": "2026-12-07T07:13:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2609&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Резултати пословања привредних друштава и предузетника у 2007. години и нови скоринг привредних друштава",
+   "updated": "2026-12-07T07:13:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=261&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -39982,16 +39986,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2614&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије домаћин Регионалног семинара у области осигурања",
+   "updated": "2026-12-07T07:13:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2616&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије потписала Меморандум о сарадњи с Народном банком Републике Македоније",
+   "updated": "2026-12-07T07:13:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=262&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40003,23 +40009,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2621&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор повећао референтну каматну стопу на ниво од 15,75 одсто",
+   "updated": "2026-12-07T07:13:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2623&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нови скоринг привредних друштава",
+   "updated": "2026-12-07T07:13:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2629&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета и број плаћања у RTGS  и клиринг систему и међубанкарском клирингу за плаћања у девизама Народне банке ",
+   "updated": "2026-12-07T07:13:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=263&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40031,9 +40040,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2637&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Завршена обрада финансијских извештаја за 2007. годину",
+   "updated": "2026-12-07T07:13:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2638&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
