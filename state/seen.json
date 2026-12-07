@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23525,
+    "n": 23526,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T11:34:18+00:00",
+   "at": "2026-12-07T11:36:16+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T11:34:44+00:00",
-   "elapsed_s": 26,
+   "at": "2026-12-07T11:37:00+00:00",
+   "elapsed_s": 44,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -300,10 +300,10 @@
   "sources": {
    "alta": 0,
    "aod": 57,
-   "nbs": 36
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23527,
+   "ALTA": 23528,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -17918,9 +17918,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=110&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 31. маја",
+   "updated": "2026-12-07T11:36:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1100&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18077,9 +18078,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=111&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Мере Народне банке Србије за смањивање инфлације",
+   "updated": "2026-12-07T11:36:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1110&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18204,9 +18206,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=112&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор кориговао допуну Одлуке о обавезној резерви банака",
+   "updated": "2026-12-07T11:36:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11200&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18323,9 +18326,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=113&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS и клиринг систему НБС у мају",
+   "updated": "2026-12-07T11:36:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1130&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18490,9 +18494,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=114&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 3. јуна",
+   "updated": "2026-12-07T11:36:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1140&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18649,9 +18654,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=115&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије постала чланица Групе банкарских супервизора централне и источне Европе",
+   "updated": "2026-12-07T11:36:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1150&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18792,9 +18798,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=116&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви на дан 31. маја 2005",
+   "updated": "2026-12-07T11:36:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11617&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18903,9 +18910,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=117&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 7. јуна",
+   "updated": "2026-12-07T11:36:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1170&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19062,9 +19070,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=118&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "\"Дијамант осигурање\" а.д.о. покренуло поступак ликвидације",
+   "updated": "2026-12-07T11:36:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1180&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19221,9 +19230,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=119&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 8. јуна",
+   "updated": "2026-12-07T11:36:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1190&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
