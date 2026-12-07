@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23480,
+    "n": 23481,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T10:00:50+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T10:04:03+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T10:03:37+00:00",
-   "elapsed_s": 166,
-   "llm_calls": 0,
+   "at": "2026-12-07T10:05:01+00:00",
+   "elapsed_s": 58,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23482,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23483,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -7483,6 +7483,18 @@
    "title": "Poštanska štedionica: Prvog dana isplaćeni svi klijenti Alta banke sa zakazanim terminima",
    "title_src": "Poštanska štedionica: Prvog dana isplaćeni svi klijenti Alta banke sa zakazanim terminima",
    "updated": "2026-11-14T10:26:52+00:00"
+  },
+  "https://novaekonomija.rs/vesti-iz-zemlje/predsednik-saveta-guvernera-nije-za-smenu-tabakovic-za-stecaj-alta-banke-kaze-da-je-prirodan": {
+   "first_seen": "2026-12-07T10:05:01+00:00",
+   "kind": "press",
+   "novelty": 0,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 0,
+   "status": "rejected",
+   "title": "Интервью о политике и утечках писем",
+   "title_src": "Predsednik Saveta guvernera nije za smenu Tabaković, za stečaj Alta banke kaže da je „prirodan“",
+   "updated": "2026-12-07T10:05:01+00:00"
   },
   "https://novaekonomija.rs/vesti-iz-zemlje/radar-rok-za-objekte-ekspa-pomeren-na-23-decembar-radnika-na-gradilistu-manje-za-petinu": {
    "first_seen": "2026-12-05T10:58:38+00:00",
@@ -18609,9 +18621,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1154&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Новчаница од 5.000 динара издања Народне банке Југославије од 1. марта није више средство плаћања",
+   "updated": "2026-12-07T10:04:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11541&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18687,16 +18700,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1163&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности по вишеструкој репо стопи на аукцијама 1. марта",
+   "updated": "2026-12-07T10:04:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1164&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS и клиринг систему Народне банке Србије у фебруару",
+   "updated": "2026-12-07T10:04:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11645&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18709,16 +18724,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1165&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности по вишеструкој репо стопи на аукцијама 3. марта",
+   "updated": "2026-12-07T10:04:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1166&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Новчаница од 5.000 динара издања Народне банке Србије средство плаћања",
+   "updated": "2026-12-07T10:04:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11662&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18739,23 +18756,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1167&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцијама 6. марта",
+   "updated": "2026-12-07T10:04:35+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1168&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Успешно реализована прва транша кредита италијанске владе",
+   "updated": "2026-12-07T10:04:30+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1169&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Раст кредита банака становништву",
+   "updated": "2026-12-07T10:04:29+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11693&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -24639,16 +24659,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1555&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Последњи дан за предају финансијских извештаја за 2005.",
+   "updated": "2026-12-07T10:04:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1556&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Завршен пријем годишњих финансијских извештаја за 2005.",
+   "updated": "2026-12-07T10:04:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1557&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
