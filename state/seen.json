@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23548,
+    "n": 23549,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T12:21:18+00:00",
+   "at": "2026-12-07T12:22:18+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T12:22:02+00:00",
-   "elapsed_s": 43,
+   "at": "2026-12-07T12:23:00+00:00",
+   "elapsed_s": 41,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23550,
+   "ALTA": 23551,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -29165,9 +29165,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=180&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Додатна тумачења Сектора за послове контроле поводом кредита становништву са роком до пет година",
+   "updated": "2026-12-07T12:22:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1800&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29348,9 +29349,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=181&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Измена Одлуке о обиму и начину коришћења у 2004. години финансијских кредита за намене из члана 2. Закона о кредитним од",
+   "updated": "2026-12-07T12:22:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18100&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29523,9 +29525,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=182&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 14. децембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:22:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1820&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29666,9 +29669,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=183&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "ММФ одобрио повлачење девете транше од око 95 милиона долара",
+   "updated": "2026-12-07T12:22:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18304&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29929,9 +29933,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=184&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 17. децембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:22:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18400&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -30144,9 +30149,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=185&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Инструкција Народне банке Србије у погледу прекорачења по текућим рачунима",
+   "updated": "2026-12-07T12:22:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1850&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -30375,9 +30381,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=186&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије одузела дозволу за рад Рај банци",
+   "updated": "2026-12-07T12:22:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18600&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -30600,9 +30607,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=187&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 24. децембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:22:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1870&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -30839,9 +30847,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=188&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 30. децембра по варијабилној вишеструкој каматној стопи",
+   "updated": "2026-12-07T12:22:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1880&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -31070,9 +31079,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=189&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Потписан Споразум о репрограмирању дуга према Finnvera plc, Република Финска, под условима договореним са Париским клубо",
+   "updated": "2026-12-07T12:22:35+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1890&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
