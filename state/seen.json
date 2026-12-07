@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23371,
+    "n": 23372,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T06:21:05+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T06:23:48+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T06:23:35+00:00",
-   "elapsed_s": 150,
+   "at": "2026-12-07T06:24:22+00:00",
+   "elapsed_s": 34,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23373,
-   "AOD новости": 2,
-   "AOD объявления": 2,
+   "ALTA": 23374,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -41657,30 +41657,34 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3233&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почели преговори с ММФ-ом о стенд-бај аранжману",
+   "updated": "2026-12-07T06:24:13+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3234&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Завршен пријем финансијских извештаја за 2008. годину",
+   "updated": "2026-12-07T06:24:12+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3236&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Приступ регистру дужника у принудној наплати",
+   "updated": "2026-12-07T06:24:11+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3237&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви и кретања на међубанкарском девизном тржишту у фебруару",
+   "updated": "2026-12-07T06:24:09+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=324&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41692,23 +41696,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3242&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа остаје на нивоу од 16,5 одсто",
+   "updated": "2026-12-07T06:24:09+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3244&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Обавештење свим банкама",
+   "updated": "2026-12-07T06:24:08+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3246&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Повлачење из оптицаја кованог новца апоена 1, 2 и 5 динара издања Народне банке Југославије и пуштање у оптицај кованица",
+   "updated": "2026-12-07T06:24:07+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=325&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41720,9 +41727,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3254&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Међународни дани Франкофоније у Народној банци Србије – Ниш 2009.",
+   "updated": "2026-12-07T06:24:06+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=326&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41734,16 +41742,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3260&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Закључно саопштење банака учесница на координационом састанку финансијског сектора посвећеном Србији, одржаног на Joint ",
+   "updated": "2026-12-07T06:24:04+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3262&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Сектор за послове трезора припремио нацрте аката",
+   "updated": "2026-12-07T06:24:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3265&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
