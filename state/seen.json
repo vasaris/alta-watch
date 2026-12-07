@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23373,
+    "n": 23374,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T06:24:37+00:00",
+   "at": "2026-12-07T06:26:20+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T06:25:19+00:00",
-   "elapsed_s": 42,
+   "at": "2026-12-07T06:27:04+00:00",
+   "elapsed_s": 43,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23375,
+   "ALTA": 23376,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -41447,9 +41447,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3146&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Позив студентима Економског факултета",
+   "updated": "2026-12-07T06:26:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=315&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41461,23 +41462,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3151&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа задржана на нивоу 16,5 одсто",
+   "updated": "2026-12-07T06:26:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3156&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Куповина ЈАТ-ових карата националном DinaCard картицом преко ЈАТ-овог Call центра",
+   "updated": "2026-12-07T06:26:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3159&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS и клиринг систему и међубанкарском клирингу за плаћања у девизама у јануару 2009.",
+   "updated": "2026-12-07T06:26:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=316&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41489,16 +41493,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3162&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Истраживање TNS Medium Gallup-а о условима под којима се на тржишту нуде финансијске услуге",
+   "updated": "2026-12-07T06:26:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3167&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Апликација за израду финансијских извештаја за друштва за управљање инвестиционим фондовима",
+   "updated": "2026-12-07T06:26:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=317&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41510,16 +41516,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3173&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Информација  о откривеним фалсификатима динара и ефективног страног новца у 2008. години",
+   "updated": "2026-12-07T06:26:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3174&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа остаје непромењена",
+   "updated": "2026-12-07T06:26:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=318&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41531,16 +41539,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3184&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизне резерве Народне банке Србије у јануару",
+   "updated": "2026-12-07T06:26:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3188&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Банке у Србији ликвидне и солвентне",
+   "updated": "2026-12-07T06:26:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3189&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
