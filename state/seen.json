@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23604,
+    "n": 23605,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T14:14:17+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T14:16:52+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T14:16:37+00:00",
-   "elapsed_s": 140,
+   "at": "2026-12-07T14:17:39+00:00",
+   "elapsed_s": 47,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
-   "nbs": 36
+   "aod": 57,
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23606,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23607,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -47757,9 +47757,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=488&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Крајем маја прва средства из stand by аранжмана са ММФ-ом",
+   "updated": "2026-12-07T14:17:26+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4882&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47788,9 +47789,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=489&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Есконтна стопа и даље 1 одсто",
+   "updated": "2026-12-07T14:17:25+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4891&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47819,9 +47821,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=490&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "СРЈ поново члан Светске банке",
+   "updated": "2026-12-07T14:17:24+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4901&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47842,9 +47845,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=491&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер у посети Риму",
+   "updated": "2026-12-07T14:17:23+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4914&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47865,9 +47869,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=492&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "НБЈ: Нема продужења рока за испуњавање услова за рад",
+   "updated": "2026-12-07T14:17:21+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4921&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47904,9 +47909,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=493&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Курс неће пратити цене",
+   "updated": "2026-12-07T14:17:19+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4932&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47983,9 +47989,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=495&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Донаторска конференција за Југославију 29. јуна",
+   "updated": "2026-12-07T14:17:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=496&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48134,9 +48141,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=502&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Од данас штедишама по 110 DEM",
+   "updated": "2026-12-07T14:17:29+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5023&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48165,9 +48173,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=503&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Закон о спречавању прања новца",
+   "updated": "2026-12-07T14:17:28+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5030&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48188,9 +48197,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=504&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер у Вашингтону поводом stand-by аранжмана",
+   "updated": "2026-12-07T14:17:27+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5041&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
