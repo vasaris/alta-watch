@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23580,
+    "n": 23581,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T13:26:25+00:00",
+   "at": "2026-12-07T13:28:22+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T13:27:03+00:00",
-   "elapsed_s": 38,
+   "at": "2026-12-07T13:29:05+00:00",
+   "elapsed_s": 42,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23582,
+   "ALTA": 23583,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -43522,9 +43522,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=347&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 11. јуна по варијабилној вишеструкој каматној стопи",
+   "updated": "2026-12-07T13:28:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3477&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43545,16 +43546,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=348&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Одлуке Народне банке Србије о условима за давање банкама сагласности за обављање делатности брокерско-дилерског друштва ",
+   "updated": "2026-12-07T13:28:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=349&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 15. јуна по фиксној каматној стопи",
+   "updated": "2026-12-07T13:28:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3491&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43583,9 +43586,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=350&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Семинар о хипотекарним кредитима у вили Народне банке Србије у Топчидеру",
+   "updated": "2026-12-07T13:28:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3500&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43630,9 +43634,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=351&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 16. јуна по фиксној каматној стопи",
+   "updated": "2026-12-07T13:28:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3510&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43653,9 +43658,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=352&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 17. јуна по фиксној каматној стопи",
+   "updated": "2026-12-07T13:28:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3520&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43676,9 +43682,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=353&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 18. јуна по фиксној каматној стопи",
+   "updated": "2026-12-07T13:28:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3531&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43691,9 +43698,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=354&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 21. јуна по фиксној каматној стопи",
+   "updated": "2026-12-07T13:28:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3540&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43730,9 +43738,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=355&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Влада Србије и Народна банка Србије не залажу се за двојни курс",
+   "updated": "2026-12-07T13:28:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3552&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43753,9 +43762,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=356&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији  23. јуна по фиксној каматној стопи",
+   "updated": "2026-12-07T13:28:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3563&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
