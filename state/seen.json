@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23446,
+    "n": 23447,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T08:50:51+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T08:53:31+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T08:53:17+00:00",
-   "elapsed_s": 146,
+   "at": "2026-12-07T08:54:16+00:00",
+   "elapsed_s": 44,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23448,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23449,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -22398,9 +22398,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1424&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "На формирање курса ће и убудуће утицати понуда и тражња девиза",
+   "updated": "2026-12-07T08:54:06+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14242&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -22421,16 +22422,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1425&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Неадекватно поступање банака у примени валутне клаузуле",
+   "updated": "2026-12-07T08:54:05+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1426&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Полисе осигурања на страном језику ништаве",
+   "updated": "2026-12-07T08:54:04+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14272&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -22451,9 +22454,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1428&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Трећа емисија штедних записа Народне банке Србије у 2006. години",
+   "updated": "2026-12-07T08:54:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14291&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -22473,9 +22477,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1430&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Курс динара се формира тржишно",
+   "updated": "2026-12-07T08:54:02+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14301&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -22504,9 +22509,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1431&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Од 31. августа исплата треће рате обвезница Републике Србије по основу зајма за привредни развој",
+   "updated": "2026-12-07T08:54:02+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14315&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -22527,9 +22533,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1433&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Упозорење за кориснике кредита у страној валути",
+   "updated": "2026-12-07T08:54:01+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14334&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -22550,9 +22557,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1435&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Меридиан банка није поштовала Одлуку о ефективној каматној стопи",
+   "updated": "2026-12-07T08:54:00+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14350&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -22573,9 +22581,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1436&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Укинута накнада за продају девиза на састанку Међубанкарског девизног тржишта",
+   "updated": "2026-12-07T08:53:59+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14365&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -22604,9 +22613,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1439&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народној банци се јавио велики број грађана са полисама осигурања на страном језику",
+   "updated": "2026-12-07T08:53:58+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14392&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
