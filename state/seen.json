@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23600,
+    "n": 23601,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T14:06:18+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T14:09:00+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T14:08:44+00:00",
-   "elapsed_s": 145,
+   "at": "2026-12-07T14:10:21+00:00",
+   "elapsed_s": 80,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23602,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23603,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -47525,9 +47525,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=481&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Југославије поново чланица БИС-а",
+   "updated": "2026-12-07T14:09:58+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4812&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47556,9 +47557,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=482&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "ММФ одобрио Југославији стенд бај кредит од 249 милиона",
+   "updated": "2026-12-07T14:09:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4820&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47587,9 +47589,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=483&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "За штедише старије од 70 година исплата почиње данас",
+   "updated": "2026-12-07T14:09:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4830&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47948,9 +47951,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=494&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Систем осигурања за нову штедњу",
+   "updated": "2026-12-07T14:10:07+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4940&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47986,16 +47990,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=496&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девет банака потпуно здраво, седам пред затварањем",
+   "updated": "2026-12-07T14:10:06+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=497&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Исплата друге транше девизне штедње у јуну",
+   "updated": "2026-12-07T14:10:05+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4977&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48016,9 +48022,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=498&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Динкић: Прихватићемо словеначки предлог за стару штедњу",
+   "updated": "2026-12-07T14:10:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4987&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48039,9 +48046,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=499&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Stand by одложен за 8. јуни због буџета Црне Горе",
+   "updated": "2026-12-07T14:10:02+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4995&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48086,9 +48094,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=500&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизне резерве - 650 милиона долара",
+   "updated": "2026-12-07T14:10:01+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5004&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48109,9 +48118,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=501&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Представљена новчаница од 200 динара",
+   "updated": "2026-12-07T14:09:59+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5019&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
