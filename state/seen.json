@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23535,
+    "n": 23536,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T11:55:06+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T11:57:43+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T11:57:31+00:00",
-   "elapsed_s": 145,
+   "at": "2026-12-07T11:58:22+00:00",
+   "elapsed_s": 39,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23537,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23538,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -46218,9 +46218,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=45&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Са лиценцом Народне банке Србије 127 заступника и посредника у области осигурања",
+   "updated": "2026-12-07T11:58:12+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=450&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46559,9 +46560,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=46&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Завршен семинар",
+   "updated": "2026-12-07T11:58:11+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=460&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46860,9 +46862,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=47&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије одговорила на сугестије Савета страних инвеститора из Беле књиге за 2005.",
+   "updated": "2026-12-07T11:58:10+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=470&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47137,9 +47140,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=48&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Помоћ Народне банке Србије деци чији су родитељи погинули током бомбардовања",
+   "updated": "2026-12-07T11:58:09+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=480&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47454,9 +47458,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=49&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Календар седница Монетарног одбора за 2005. годину",
+   "updated": "2026-12-07T11:58:08+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=490&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47722,9 +47727,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=50&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 25. марта",
+   "updated": "2026-12-07T11:58:07+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=500&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48023,9 +48029,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=51&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Инфлација у марту 0,8 одсто",
+   "updated": "2026-12-07T11:58:06+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=510&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48325,9 +48332,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=52&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 28. марта",
+   "updated": "2026-12-07T11:58:05+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5204&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48572,9 +48580,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=53&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Систем DinaCard лидер картичарства у Србији",
+   "updated": "2026-12-07T11:58:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5306&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48747,9 +48756,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=54&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почео семинар о платним и кредитним картицама",
+   "updated": "2026-12-07T11:58:02+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5402&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
