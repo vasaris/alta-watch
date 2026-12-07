@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23414,
+    "n": 23415,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T07:46:21+00:00",
+   "at": "2026-12-07T07:48:18+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T07:47:03+00:00",
-   "elapsed_s": 41,
+   "at": "2026-12-07T07:49:12+00:00",
+   "elapsed_s": 54,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23416,
+   "ALTA": 23417,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -37428,9 +37428,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2173&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка планира да повуче из оптицаја ковани новац апоена 50 пара, 1, 2 и 5 динара издања Народне банке Југославиј",
+   "updated": "2026-12-07T07:48:59+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21734&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -37680,9 +37681,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2182&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа остаје непромењена",
+   "updated": "2026-12-07T07:48:58+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21821": {
    "first_seen": "2026-10-31T11:17:01+00:00",
@@ -37876,9 +37878,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2185&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нове услуге бонитета – скоринг и мишљење о бонитету",
+   "updated": "2026-12-07T07:48:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21851": {
    "first_seen": "2026-10-31T11:15:23+00:00",
@@ -38454,9 +38457,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2189&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS и клиринг систему Народне банке Србије у септембру",
+   "updated": "2026-12-07T07:48:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21890": {
    "first_seen": "2026-11-09T15:20:45+00:00",
@@ -38712,9 +38716,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2192&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "По основу старе девизне штедње до краја септембра исплаћено 1.373 милиона евра",
+   "updated": "2026-12-07T07:48:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21921": {
    "first_seen": "2026-11-20T22:12:45+00:00",
@@ -38819,9 +38824,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2194&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Одржан промотивни скуп ’’Скоринг и мишљење о бонитету – промоција нових услуга бонитета’’",
+   "updated": "2026-12-07T07:48:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21940": {
    "first_seen": "2026-12-04T13:16:25+00:00",
@@ -38858,16 +38864,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2195&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви на крају септембра",
+   "updated": "2026-12-07T07:48:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2197&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нацрт закона о секјуритизацији потраживања",
+   "updated": "2026-12-07T07:48:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=22&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -38886,16 +38894,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2202&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Изменама Одлуке о обавезној резерви Монетарни одбор подстиче штедњу",
+   "updated": "2026-12-07T07:48:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2205&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизна штедња за девет месеци у 2007. повећана за милијарду евра",
+   "updated": "2026-12-07T07:48:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2208&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
