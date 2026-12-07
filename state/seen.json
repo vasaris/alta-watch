@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T17:28:02+00:00",
-    "n": 23813,
+    "n": 23814,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T21:32:19+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T21:34:55+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T21:34:32+00:00",
-   "elapsed_s": 133,
-   "llm_calls": 0,
+   "at": "2026-12-07T21:35:25+00:00",
+   "elapsed_s": 30,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 23815,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23816,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -10655,6 +10655,18 @@
    "title": "Совет губернаторов НБС защищает главу регулятора: банкротство Alta — естественный процесс",
    "title_src": "Savet guvernera NBS protiv smene Tabaković: \"Stečaj Alta banke je prirodan\"",
    "updated": "2026-12-07T11:03:16+00:00"
+  },
+  "https://www.021.rs/info/biznis-i-ekonomija/463881/komercijalna-banka-skoplje-kupila-alta-banku-bitolj-za-oko-135-miliona-evra": {
+   "first_seen": "2026-12-07T21:35:25+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 2,
+   "status": "rejected",
+   "title": "Komercijalna banka Skoplje приобрела Alta banku Bitolj за ~13,5 млн евро",
+   "title_src": "Komercijalna banka Skoplje kupila Alta banku Bitolj za oko 13,5 miliona evra",
+   "updated": "2026-12-07T21:35:25+00:00"
   },
   "https://www.021.rs/info/region-i-svet/461036/kompanije-od-danas-ponovo-mogu-da-isplacuju-plate-preko-racuna-u-alta-banci-bitolj": {
    "first_seen": "2026-11-11T16:39:34+00:00",
