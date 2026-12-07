@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23528,
+    "n": 23529,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T11:40:27+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T11:43:25+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T11:43:13+00:00",
-   "elapsed_s": 165,
+   "at": "2026-12-07T11:44:13+00:00",
+   "elapsed_s": 48,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23530,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23531,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -49858,9 +49858,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=6&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизне резерве Народне банке Србије у 2004. повећане за 694,4 милиона долара",
+   "updated": "2026-12-07T11:43:59+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=60&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -52862,9 +52863,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=82&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Одржан семинар",
+   "updated": "2026-12-07T11:44:04+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8205&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53005,9 +53007,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=83&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Незаконита одлука Вишег трговинског суда",
+   "updated": "2026-12-07T11:44:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8301&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53148,9 +53151,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=84&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Ревизорска кућа Ernst & Young реаговала на саопштење Кредитно-експортне банке",
+   "updated": "2026-12-07T11:44:02+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8404&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53251,9 +53255,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=85&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 28. априла",
+   "updated": "2026-12-07T11:44:01+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8503&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53394,9 +53399,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=86&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије наставља контролу примене Одлуке о јединственом начину обрачуна и исказивања ефективне каматне стоп",
+   "updated": "2026-12-07T11:44:01+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=860&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53561,9 +53567,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=87&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почињу преговори са мисијом ММФ-а",
+   "updated": "2026-12-07T11:44:00+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=870&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53696,9 +53703,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=88&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Промет у RTGS и клиринг систему Народне банке Србије у априлу",
+   "updated": "2026-12-07T11:43:58+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8807&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53847,9 +53855,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=89&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 6. маја",
+   "updated": "2026-12-07T11:43:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=890&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54029,9 +54038,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=90&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почео семинар о хипотекарном банкарству на Топчидеру",
+   "updated": "2026-12-07T11:43:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=900&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
