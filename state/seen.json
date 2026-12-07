@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23380,
+    "n": 23381,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T06:38:16+00:00",
+   "at": "2026-12-07T06:41:12+00:00",
    "dated": 0,
    "files": 0,
    "pages_ok": 0
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T06:41:02+00:00",
-   "elapsed_s": 165,
-   "llm_calls": 2,
+   "at": "2026-12-07T06:43:41+00:00",
+   "elapsed_s": 149,
+   "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,9 +303,9 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23382,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23383,
+   "AOD новости": 2,
+   "AOD объявления": 2,
    "NBS": 0
   }
  },
@@ -41093,9 +41093,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3019&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка продала 60 милиона евра",
+   "updated": "2026-12-07T06:43:27+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=302&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41107,37 +41108,42 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3021&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета и број плаћања у RTGS и клиринг систему и међубанкарском клирингу плаћања у девизамa за новембар 2008.",
+   "updated": "2026-12-07T06:43:27+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3022&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор гувернера Радована Јелашића",
+   "updated": "2026-12-07T06:43:25+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3025&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије организовала Састанак међубанкарског девизног тржишта",
+   "updated": "2026-12-07T06:43:24+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3027&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Оглас за доделу стипендија студентима са инвалидитетом",
+   "updated": "2026-12-07T06:43:24+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3029&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије на међубанкарском девизном тржишту купила 6,3 милиона евра",
+   "updated": "2026-12-07T06:43:23+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=303&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41149,23 +41155,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3031&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор усвојио измене Одлуке о обавезној резерви код Народне банке Србије",
+   "updated": "2026-12-07T06:43:22+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3035&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије на међубанкарском девизном тржишту купила четири милиона евра",
+   "updated": "2026-12-07T06:43:21+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3037&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви и кретања на међубанкарском девизном тржишту у новембру",
+   "updated": "2026-12-07T06:43:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=304&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41177,9 +41186,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3040&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка на састанку међубанкарског девизног тржишта купила 3,1 милион евра",
+   "updated": "2026-12-07T06:43:19+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3045&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
