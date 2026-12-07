@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23584,
+    "n": 23585,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T13:34:22+00:00",
+   "at": "2026-12-07T13:36:19+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T13:34:56+00:00",
-   "elapsed_s": 33,
+   "at": "2026-12-07T13:37:10+00:00",
+   "elapsed_s": 50,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23586,
+   "ALTA": 23587,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -44544,9 +44544,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=387&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Представљене монографије о Народној банци Србије",
+   "updated": "2026-12-07T13:36:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3872&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44583,16 +44584,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=388&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизне резерве Народне банке Србије на дан 31. марта 2004. године",
+   "updated": "2026-12-07T13:36:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=389&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Конференција за штампу о пројекту фискализације у вили Народне банке Србије у Топчидеру",
+   "updated": "2026-12-07T13:36:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3896&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44621,9 +44624,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=390&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 8. априла по варијабилној вишеструкој каматној стопи",
+   "updated": "2026-12-07T13:36:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3906&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44636,9 +44640,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=391&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У Народној банци Србије, уз присуство републичког министра финансија Млађана Динкића и министра трговине Бојана Димитриј",
+   "updated": "2026-12-07T13:36:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3910&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44683,9 +44688,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=392&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Предлогом закона о осигурању, Народна банка Србије задужена за надзор над пословањем друштава за осигурање",
+   "updated": "2026-12-07T13:36:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3920&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44706,9 +44712,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=393&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Пролећно заседање Међународног монетарног фонда и Светске банке",
+   "updated": "2026-12-07T13:36:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3934&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44729,9 +44736,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=394&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Предлогом закона о осигурању, Народна банка Србије задужена за надзор над пословањем друштава за осигурање",
+   "updated": "2026-12-07T13:36:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3941&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44768,9 +44776,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=395&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Повећан број банака у систему DinaCard",
+   "updated": "2026-12-07T13:36:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3951&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44799,9 +44808,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=396&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Народне банке Србије о разговорима са мисијом Међународног монетарног фонда у Вашингтону",
+   "updated": "2026-12-07T13:36:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3960&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
