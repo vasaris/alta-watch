@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23432,
+    "n": 23433,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T08:22:19+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T08:25:42+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T08:25:27+00:00",
-   "elapsed_s": 187,
+   "at": "2026-12-07T08:26:33+00:00",
+   "elapsed_s": 51,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23434,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23435,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -27098,9 +27098,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1718&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Шта подразумева нов начин формирања средњег званичног курса динара према евру",
+   "updated": "2026-12-07T08:26:21+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17185&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27175,9 +27176,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1723&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизне резерве Народне банке Србије у јануару",
+   "updated": "2026-12-07T08:26:18+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17241&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27206,9 +27208,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1725&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Семинар за раднике пословних банака који раде са ефективним страним новцем, готовим новцем – динарима и чековима који гл",
+   "updated": "2026-12-07T08:26:16+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17258&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27221,9 +27224,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1726&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Промет у RTGS и клиринг систему Народне банке Србије у јануару",
+   "updated": "2026-12-07T08:26:19+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17262&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27244,9 +27248,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1728&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Могућност обвезника да провере своје податке у вези са достављањем финансијских извештаја",
+   "updated": "2026-12-07T08:26:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17296&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27346,9 +27351,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1733&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор разматрао актуелна монетарна кретања",
+   "updated": "2026-12-07T08:26:15+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17330&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27417,9 +27423,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1736&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У јануару без раста базне инфлације",
+   "updated": "2026-12-07T08:26:14+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17367&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27471,9 +27478,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1739&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Успешан рад Центра за заштиту корисника финансијских услуга",
+   "updated": "2026-12-07T08:26:13+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17393&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27565,9 +27573,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1743&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор гувернера Радована Јелашића на Округлом столу – «Стабилна валута за здраву економију»",
+   "updated": "2026-12-07T08:26:12+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17435&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27588,9 +27597,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1745&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нова дозвола за организовање добровољног пензијског фонда",
+   "updated": "2026-12-07T08:26:11+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17460&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
