@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23459,
+    "n": 23460,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T09:18:19+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-07T09:20:25+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T09:19:03+00:00",
-   "elapsed_s": 43,
+   "at": "2026-12-07T09:23:05+00:00",
+   "elapsed_s": 160,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
-   "nbs": 36
+   "aod": 0,
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23461,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 23462,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -21005,9 +21005,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1339&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер у посети Централној банци Грчке",
+   "updated": "2026-12-07T09:22:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13392&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -21035,9 +21036,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1340&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 16. јуна",
+   "updated": "2026-12-07T09:22:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13407&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -21050,9 +21052,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1341&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Тенденциозно и неистинито „објашњење“ банака за повећање камата",
+   "updated": "2026-12-07T09:22:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13410&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -21065,9 +21068,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1342&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 21. јуна",
+   "updated": "2026-12-07T09:22:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13422&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -21080,16 +21084,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1343&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 22. јуна",
+   "updated": "2026-12-07T09:22:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1344&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Седница Монетарног одбора",
+   "updated": "2026-12-07T09:22:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13443&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -21102,9 +21108,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1345&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нова емисија штедних записа Народне банке Србије од 26. јуна",
+   "updated": "2026-12-07T09:22:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13451&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -21117,9 +21124,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1346&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије помаже грађанима у рефинансирању кредита",
+   "updated": "2026-12-07T09:22:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13464&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -24622,9 +24630,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15606&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор вицегувернера Диане Драгутиновић, на округлом столу Економист магазина “Ефекти мера централне банке на банкарски с",
+   "updated": "2026-12-07T09:22:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1561&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -24962,9 +24971,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15854&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор Радована Јелашића, гувернера Народне банке Србије на трибини „Централна банка наспрам пословних банака“",
+   "updated": "2026-12-07T09:22:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15855&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
