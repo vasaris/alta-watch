@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23549,
+    "n": 23550,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T12:22:18+00:00",
+   "at": "2026-12-07T12:24:18+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T12:23:00+00:00",
-   "elapsed_s": 41,
+   "at": "2026-12-07T12:25:05+00:00",
+   "elapsed_s": 47,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23551,
+   "ALTA": 23552,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -27264,9 +27264,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=170&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама  1. децембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:24:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17005&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27463,9 +27464,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=171&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Постепено одузимање кредитне функције чеку смањује инфлацију",
+   "updated": "2026-12-07T12:24:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17102&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27622,9 +27624,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=172&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама  3. децембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:24:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1720&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27789,9 +27792,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=173&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије банкама не забрањује да одобравају потрошачке кредите",
+   "updated": "2026-12-07T12:24:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17304&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28003,9 +28007,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=174&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије упозорава на делатност осигуравајућих компанија из иностранства",
+   "updated": "2026-12-07T12:24:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17400&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28186,9 +28191,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=175&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Студија Народне банке Србије о одрживости спољног дуга",
+   "updated": "2026-12-07T12:24:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17503&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28361,9 +28367,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=176&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Кретање девизних резерви Народне банке Србије до 30. новембра  2004. године",
+   "updated": "2026-12-07T12:24:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17600&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28552,9 +28559,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=177&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нова Одлука о начину регистровања, роковима и обрасцима за регистровање и евидентирање кредитних послова са иностранство",
+   "updated": "2026-12-07T12:24:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17703&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28735,9 +28743,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=178&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Мере Народне банке Србије у сектору осигурања",
+   "updated": "2026-12-07T12:24:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17803&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28982,9 +28991,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=179&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 10. децембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:24:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1790&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
