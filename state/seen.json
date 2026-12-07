@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23591,
+    "n": 23592,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T13:48:16+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T13:51:16+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T13:50:58+00:00",
-   "elapsed_s": 161,
+   "at": "2026-12-07T13:52:35+00:00",
+   "elapsed_s": 78,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23593,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23594,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -45429,9 +45429,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=416&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почели разговори са мисијом Међународног монетарног фонда",
+   "updated": "2026-12-07T13:52:13+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4161&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45468,9 +45469,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=417&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Инфлација у мају 0,5%",
+   "updated": "2026-12-07T13:52:11+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4179&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45483,9 +45485,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=418&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност платног промета",
+   "updated": "2026-12-07T13:52:15+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4180&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45522,9 +45525,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=419&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Инфлација у марту 0,3 одсто",
+   "updated": "2026-12-07T13:52:14+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4191&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45561,9 +45565,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=420&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Југославије дала одобрење Јуробанци за куповину Пост банке",
+   "updated": "2026-12-07T13:52:17+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4200&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45600,9 +45605,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=421&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Идуће недеље почиње исплата штедиша Југоскандика",
+   "updated": "2026-12-07T13:52:19+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4212&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45631,9 +45637,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=422&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Телефони за информације о преласку платног промета у банке",
+   "updated": "2026-12-07T13:52:18+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4220&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45654,9 +45661,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=423&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер примио француску привредну делегацију",
+   "updated": "2026-12-07T13:52:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4234&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45685,9 +45693,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=424&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Југословенска делегација данас почела разговоре са мисијом ММФ-а",
+   "updated": "2026-12-07T13:52:21+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4241&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45762,9 +45771,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=427&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "НБЈ дала одобрење Hypo банци за куповину акција Депозитно-кредитне банке",
+   "updated": "2026-12-07T13:52:22+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4270&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
