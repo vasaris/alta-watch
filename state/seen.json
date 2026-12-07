@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23431,
+    "n": 23432,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T08:21:11+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-07T08:22:19+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T08:22:07+00:00",
-   "elapsed_s": 56,
+   "at": "2026-12-07T08:25:27+00:00",
+   "elapsed_s": 187,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23433,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 23434,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -27517,9 +27517,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1741&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нови претраживач „Праћење тока пријема и обраде финансијских извештаја за 2006. годину",
+   "updated": "2026-12-07T08:24:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17414&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27681,9 +27682,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1752&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор снизио референтну каматну стопу",
+   "updated": "2026-12-07T08:24:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17520&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27720,9 +27722,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1753&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка контролише како банке обрачунавају и исказују ефективну каматну стопу",
+   "updated": "2026-12-07T08:24:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17530&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27751,16 +27754,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1756&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Управа за спречавање прања новца надлежна за спровођење Закона о спречавању прања новца",
+   "updated": "2026-12-07T08:24:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1757&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS и клиринг систему Народне банке у фебруару",
+   "updated": "2026-12-07T08:24:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17577&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27773,9 +27778,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1758&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Квартални Извештај о инфлацији на сајту Народне банке",
+   "updated": "2026-12-07T08:24:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17582&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27804,9 +27810,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1759&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Промена SWIFT BIC кодова Народне банке Србије",
+   "updated": "2026-12-07T08:24:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17593&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27858,9 +27865,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1761&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Од 5. марта мења се начин утврђивања званичног средњег курса динара према евру",
+   "updated": "2026-12-07T08:24:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17610&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28088,9 +28096,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1773&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Курс формиран у потпуности под утицајем тржишних фактора",
+   "updated": "2026-12-07T08:24:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17732&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28103,9 +28112,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1774&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Све више банака склапа уговоре са овлашћеним мењачима",
+   "updated": "2026-12-07T08:24:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17741&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
