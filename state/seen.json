@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23428,
+    "n": 23429,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T08:14:21+00:00",
+   "at": "2026-12-07T08:16:26+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T08:14:54+00:00",
-   "elapsed_s": 33,
+   "at": "2026-12-07T08:17:23+00:00",
+   "elapsed_s": 57,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -300,10 +300,10 @@
   "sources": {
    "alta": 0,
    "aod": 57,
-   "nbs": 36
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23430,
+   "ALTA": 23431,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -28302,9 +28302,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1784&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Сектор за контролу и надзор пословања банака и других финансијских организација припремио нацрте подзаконских аката",
+   "updated": "2026-12-07T08:16:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17847&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29226,9 +29227,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1834&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор задржао референтну каматну стопу на непромењеном нивоу",
+   "updated": "2026-12-07T08:16:58+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18346&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29297,9 +29299,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1837&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Јавни позив за обављање летње праксе у Народној банци Србије",
+   "updated": "2026-12-07T08:16:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18374&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29320,9 +29323,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1838&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Национални центар за платне картице Народне банке Србије добитник награде „E-trgovina AWARD 2007“",
+   "updated": "2026-12-07T08:16:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18380&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29414,9 +29418,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1843&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије на сајму “Career Days 2007”",
+   "updated": "2026-12-07T08:16:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18431&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29453,9 +29458,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1844&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Трошкови стерилизације цена за постигнуту стабилност",
+   "updated": "2026-12-07T08:16:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18440&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29516,9 +29522,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1846&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Обавештење о пријему консолидованих финансијских извештаја за 2006.",
+   "updated": "2026-12-07T08:16:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18462&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29594,9 +29601,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1850&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор смањио референтну каматну стопу на 10 одсто",
+   "updated": "2026-12-07T08:16:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18501&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29761,9 +29769,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1858&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Споразум између Владе Републике Србије и Владе Руске Федерације о регулисању обавеза бившег СССР по обрачунима везаним з",
+   "updated": "2026-12-07T08:16:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18581&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -29913,9 +29922,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1863&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Крајњи рок за достављање исправљених финансијских извештаја је 9. мај 2007. године",
+   "updated": "2026-12-07T08:16:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=18639&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
