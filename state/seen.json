@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23462,
+    "n": 23463,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T09:24:16+00:00",
+   "at": "2026-12-07T09:26:15+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T09:24:54+00:00",
-   "elapsed_s": 38,
+   "at": "2026-12-07T09:27:08+00:00",
+   "elapsed_s": 53,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23464,
+   "ALTA": 23465,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -19964,16 +19964,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1261&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нова девизна штедња премашила 2,5 милијарди евра",
+   "updated": "2026-12-07T09:26:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1262&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Проширена база Претраживања дужника у принудној наплати",
+   "updated": "2026-12-07T09:26:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12628&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19986,16 +19988,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1263&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Развој тржишта осигурања у 2005. и у првом тромесечју 2006. године",
+   "updated": "2026-12-07T09:26:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1264&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Лична документа штампана у ЗИН-у по наруџби МУП-а Црне Горе",
+   "updated": "2026-12-07T09:26:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12643&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20016,9 +20020,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1265&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 29. маја",
+   "updated": "2026-12-07T09:26:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12650&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20054,9 +20059,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1267&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Након иступања Црне Горе из државне заједнице, Србија наслеђује чланство у међународним  организацијама",
+   "updated": "2026-12-07T09:26:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12676&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20069,9 +20075,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1268&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 26. маја",
+   "updated": "2026-12-07T09:26:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12684&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20084,9 +20091,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1269&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стопа стимулације овлашћеним мењачима се од 1. јуна смањује са 0,9 на 0,7 одсто",
+   "updated": "2026-12-07T09:26:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12696&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20525,16 +20533,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1297&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 31. маја",
+   "updated": "2026-12-07T09:26:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1298&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У мају раст цена на мало 1,6 одсто",
+   "updated": "2026-12-07T09:26:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12983&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
