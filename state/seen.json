@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23590,
+    "n": 23591,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T13:46:19+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-07T13:48:16+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T13:47:22+00:00",
-   "elapsed_s": 63,
+   "at": "2026-12-07T13:50:58+00:00",
+   "elapsed_s": 161,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23592,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 23593,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -45117,9 +45117,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=406&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Осцилације курса динара",
+   "updated": "2026-12-07T13:50:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4061&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45140,9 +45141,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=407&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Разговори са мисијом ММФ-а",
+   "updated": "2026-12-07T13:50:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4070&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45179,9 +45181,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=408&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Конференција америчке Ексим банке",
+   "updated": "2026-12-07T13:50:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4081&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45218,9 +45221,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=409&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Мисија Међународног монетарног фонда",
+   "updated": "2026-12-07T13:50:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4094&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45249,9 +45253,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=410&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизне резерве Народне банке Србије",
+   "updated": "2026-12-07T13:50:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4100&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45280,9 +45285,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=411&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Акти и мере Народне банке Србије су пуноважни",
+   "updated": "2026-12-07T13:50:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4112&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45327,9 +45333,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=412&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије пустила у оптицај нове новчанице и апоене кованог новца",
+   "updated": "2026-12-07T13:50:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4123&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45350,9 +45357,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=413&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Обраћање гувернера Народне банке Србије Кори Удовички посланицима Народне скупштине Србије",
+   "updated": "2026-12-07T13:50:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4130&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45365,9 +45373,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=414&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Електронске мењачнице у свим већим градовима у Србији",
+   "updated": "2026-12-07T13:50:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4140&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45396,9 +45405,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=415&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Инфлација у јуну 0,7%",
+   "updated": "2026-12-07T13:50:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4153&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
