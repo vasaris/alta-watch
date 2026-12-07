@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23343,
+    "n": 23344,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T05:24:17+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T05:26:46+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T05:26:33+00:00",
-   "elapsed_s": 136,
-   "llm_calls": 0,
+   "at": "2026-12-07T05:27:49+00:00",
+   "elapsed_s": 63,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
-   "nbs": 36
+   "aod": 57,
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23345,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23346,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -313,11 +313,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "Банка Поштанска штедионица выплатила 42,71% застрахованных депозитов Alta банки — Конкретный процент выплаты застрахованных депозитов: 42,71% — Выплаты уже начались и идут через Банка Поштанска штедионица",
-   "ts": 1795253475.362334,
-   "url": "https://www.021.rs/info/biznis-i-ekonomija/462059/banka-postanska-stedionica-isplaceno-4271-odsto-osiguranih-depozita-alta-banke-u-stecaju"
-  },
   {
    "text": "Банка Поштанска штедионица выплатила 42,71% застрахованных депозитов Alta в динарах и 40,86% в евро — Конкретные проценты выплаты по состоянию на 20.11.2026: 42,71% в динарах (5,87 млрд), 40,86% в евро (91,23 млн) — Количество и расположение отделений выплаты: 57 по Сербии, 31 в Белграде, специализи",
    "ts": 1795254409.1182716,
@@ -512,6 +507,11 @@
    "text": "Банка Поштанска штедионица выплатила свыше 80% застрахованных депозитов Alta банка — Конкретные суммы выплат: 1 469 876 065,42 динара и 175 275 700,37 евро на 6 декабря — Процент выплат: 83,48% в динарах, 78,51% в евро",
    "ts": 1796557643.7455747,
    "url": "https://insajder.net/prenosimo/banka-postanska-stedionica-isplatila-vise-od-80-odsto-osiguranih-depozita-alta-banke"
+  },
+  {
+   "text": "Fitch подтвердил позитивный прогноз кредитного рейтинга Сербии; упоминание Alta банка в контексте стабильности сектора — Рейтинговое агентство Fitch сохранило кредитный рейтинг Сербии на уровне BB+ с позитивным прогнозом на повышение (20.11.2026) — Fitch отмечает, что несмотря на отзыв лицензии Alta",
+   "ts": 1796621249.2247474,
+   "url": "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21921&konverzija=no"
   }
  ],
  "retry_items": {},
@@ -38704,6 +38704,38 @@
    "title": "Агенција Fitch још једном потврдила позитивне изгледе Србије за добијање кредитног рејтинга инвестиционог ранга",
    "updated": "2026-11-20T22:12:45+00:00"
   },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21921&konverzija=no": {
+   "first_seen": "2026-12-07T05:27:29+00:00",
+   "hash": "5f36fc1ff5cb7c54",
+   "kind": "news",
+   "message_id": 381,
+   "novelty": 1,
+   "paras": [
+    "a17083d684",
+    "68daf04d8c",
+    "b7d9f2eac8",
+    "0743728f5d",
+    "e4bce2c068",
+    "4fa72c3e98",
+    "11c76c64af",
+    "303a305d6a",
+    "67adc6925a",
+    "145f5f955a",
+    "34b0e06df5",
+    "e2451146e4"
+   ],
+   "posted": true,
+   "relevance": 2,
+   "sent_at": "2026-12-07T05:27:29+00:00",
+   "status": "sent",
+   "tags": [
+    "регулятор",
+    "банки",
+    "активы"
+   ],
+   "title": "Агенција Fitch још једном потврдила позитивне изгледе Србије за добијање кредитног рејтинга инвестиционог ранга",
+   "updated": "2026-12-07T05:27:29+00:00"
+  },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21930": {
    "first_seen": "2026-11-27T13:48:38+00:00",
    "posted": false,
@@ -38720,6 +38752,14 @@
    "title": "Кретање економске и спољнотрговинске активности",
    "updated": "2026-11-30T14:16:21+00:00"
   },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21933&konverzija=no": {
+   "first_seen": "2026-12-07T05:27:19+00:00",
+   "posted": false,
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Кретање економске и спољнотрговинске активности",
+   "updated": "2026-12-07T05:27:19+00:00"
+  },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21938": {
    "first_seen": "2026-12-04T10:01:03+00:00",
    "posted": false,
@@ -38727,6 +38767,14 @@
    "status": "rejected",
    "title": "Упозоравамо грађане на актуелне пирамидалне интернет преваре",
    "updated": "2026-12-04T10:01:03+00:00"
+  },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21938&konverzija=no": {
+   "first_seen": "2026-12-07T05:27:18+00:00",
+   "posted": false,
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Упозоравамо грађане на актуелне пирамидалне интернет преваре",
+   "updated": "2026-12-07T05:27:18+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2194&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -38743,6 +38791,14 @@
    "title": "Рад RTGS система, Клиринг система, Међубанкарског клиринг система у девизама Народне банке Србије и Међународног клиринг",
    "updated": "2026-12-04T13:16:25+00:00"
   },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21940&konverzija=no": {
+   "first_seen": "2026-12-07T05:27:17+00:00",
+   "posted": false,
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Рад RTGS система, Клиринг система, Међубанкарског клиринг система у девизама Народне банке Србије и Међународног клиринг",
+   "updated": "2026-12-07T05:27:17+00:00"
+  },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21941": {
    "first_seen": "2026-12-04T13:17:17+00:00",
    "posted": false,
@@ -38750,6 +38806,14 @@
    "status": "rejected",
    "title": "Рад IPS НБС система за новембар",
    "updated": "2026-12-04T13:17:17+00:00"
+  },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21941&konverzija=no": {
+   "first_seen": "2026-12-07T05:27:16+00:00",
+   "posted": false,
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Рад IPS НБС система за новембар",
+   "updated": "2026-12-07T05:27:16+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2195&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43409,9 +43473,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3974&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа задржана на нивоу од 9,5 одсто",
+   "updated": "2026-12-07T05:27:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=398&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43423,23 +43488,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3981&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије продала 45 милиона евра на  девизном тржишту",
+   "updated": "2026-12-07T05:27:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3984&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка продала на девизном тржишту 25 милиона евра",
+   "updated": "2026-12-07T05:27:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3988&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Саопштење са састанка Иницијативе за координацију европских банака одржаног на Joint Vienna Institute у Бечу 26. фебруар",
+   "updated": "2026-12-07T05:27:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=399&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43451,9 +43519,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3992&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка продала на девизном тржишту 15 милиона евра",
+   "updated": "2026-12-07T05:27:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=40&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43472,23 +43541,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4001&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета и број плаћања у RTGS  и клиринг систему и међубанкарском клирингу за плаћања у девизама у фебруару 201",
+   "updated": "2026-12-07T05:27:35+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4003&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка продала на девизном тржишту 30 милиона евра",
+   "updated": "2026-12-07T05:27:34+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4008&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор усвојио нову Одлуку о обавезној резерви банака код Народне банке Србије",
+   "updated": "2026-12-07T05:27:33+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=401&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43500,16 +43572,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4011&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка продала на  девизном тржишту 15 милиона евра",
+   "updated": "2026-12-07T05:27:32+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4015&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка започиње потписивање уговора о инсталирању, коришћењу и одржавању софтвера за обављање мењачких послова",
+   "updated": "2026-12-07T05:27:31+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4016&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
