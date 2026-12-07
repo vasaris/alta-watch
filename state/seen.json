@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23474,
+    "n": 23475,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T09:48:16+00:00",
+   "at": "2026-12-07T09:50:27+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T09:49:03+00:00",
-   "elapsed_s": 47,
+   "at": "2026-12-07T09:51:21+00:00",
+   "elapsed_s": 54,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23476,
+   "ALTA": 23477,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -19074,16 +19074,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1190&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа Народне банке Србије на аукцијама 22. марта",
+   "updated": "2026-12-07T09:51:11+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1191&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У Народној банци Србије Конференција о искуствима суседних земаља из области монетарне политике и политике курса",
+   "updated": "2026-12-07T09:51:09+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11913&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19096,9 +19098,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1192&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа Народне банке Србије на аукцијама 23. марта",
+   "updated": "2026-12-07T09:51:10+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11922&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19143,9 +19146,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1194&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа Народне банке Србије на аукцијама 24. марта",
+   "updated": "2026-12-07T09:51:08+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11941&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19166,9 +19170,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1195&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продато 124.938 штедних записа Народне банке Србије",
+   "updated": "2026-12-07T09:51:07+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11950&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19189,30 +19194,34 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1196&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије на аукцијама 27. марта",
+   "updated": "2026-12-07T09:51:06+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1197&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Делегација Народне банке Србије у посети Бриселу",
+   "updated": "2026-12-07T09:51:05+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1198&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Мартовска инфлација у пројектованим оквирима",
+   "updated": "2026-12-07T09:51:04+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1199&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије на аукцијама 29. марта",
+   "updated": "2026-12-07T09:51:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11990&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19255,9 +19264,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1200&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Апоени од 50, 100 и 200 динара издања Народне банке Југославије средство плаћања до краја године",
+   "updated": "2026-12-07T09:51:02+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1201&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
