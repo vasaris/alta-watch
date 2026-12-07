@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23511,
+    "n": 23512,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T11:04:17+00:00",
+   "at": "2026-12-07T11:06:18+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T11:04:35+00:00",
-   "elapsed_s": 19,
+   "at": "2026-12-07T11:07:16+00:00",
+   "elapsed_s": 58,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -300,10 +300,10 @@
   "sources": {
    "alta": 0,
    "aod": 57,
-   "nbs": 36
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23513,
+   "ALTA": 23514,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -53234,9 +53234,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=854&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор разматрао актуелна монетарна и девизна кретања у августу",
+   "updated": "2026-12-07T11:06:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8546&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53257,9 +53258,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=855&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Трећа фаза укидања чека на почек закључно са 30. новембром",
+   "updated": "2026-12-07T11:06:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=856&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53660,9 +53662,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=885&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS и клиринг систему Народне банке Србије у августу",
+   "updated": "2026-12-07T11:06:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8851&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53691,9 +53694,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=886&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 2. септембра 2005. године",
+   "updated": "2026-12-07T11:06:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8863&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53706,9 +53710,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=887&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије одузела дозволу за рад «Осигурању плус»",
+   "updated": "2026-12-07T11:06:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8870&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53721,9 +53726,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=888&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Рекордни раст девизне штедње",
+   "updated": "2026-12-07T11:06:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8888&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53736,9 +53742,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=889&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Народне банке Радован Јелашић разговарао у Вашингтону са представницима Међународног монетарног фонда",
+   "updated": "2026-12-07T11:06:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8898&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53758,9 +53765,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=890&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нове мере Монетарног одбора",
+   "updated": "2026-12-07T11:06:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8901&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53781,9 +53789,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=891&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка новим решењем одузела дозволу за рад Кредитно-експортној банци",
+   "updated": "2026-12-07T11:06:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8913&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -53804,9 +53813,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=892&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви крајем августа",
+   "updated": "2026-12-07T11:06:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8926&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
