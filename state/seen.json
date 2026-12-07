@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23533,
+    "n": 23534,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T11:50:48+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T11:53:58+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T11:53:33+00:00",
-   "elapsed_s": 164,
+   "at": "2026-12-07T11:54:53+00:00",
+   "elapsed_s": 54,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23535,
-   "AOD новости": 2,
-   "AOD объявления": 2,
+   "ALTA": 23536,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -50558,9 +50558,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=64&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви на дан 31. марта",
+   "updated": "2026-12-07T11:54:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=6407&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -50715,9 +50716,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=65&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије спровела прву фазу контроле примене Одлуке о јединственом начину обрачуна и исказивања ефективне ка",
+   "updated": "2026-12-07T11:54:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=6506&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -50850,9 +50852,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=66&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцијама 8. априла",
+   "updated": "2026-12-07T11:54:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=6605&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -50953,9 +50956,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=67&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Председник Србије Борис Тадић у посети Народној банци Србије",
+   "updated": "2026-12-07T11:54:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=6700&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -51088,9 +51092,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=68&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Незаконитим решењем Трговинског суда новчано кажњени Народна банка Србије и гувернер",
+   "updated": "2026-12-07T11:54:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=6817&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -51198,9 +51203,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=69&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стартовале DinaCard Јуниор и DinaCard пословна картица Нишке банке",
+   "updated": "2026-12-07T11:54:35+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=6907&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -51324,9 +51330,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=70&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почео семинар",
+   "updated": "2026-12-07T11:54:33+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=7005&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -51443,9 +51450,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=71&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Радован Јелашић предводи делегацију Србије на пролећном заседању ММФ-а и Светске банке",
+   "updated": "2026-12-07T11:54:31+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=7102&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -51562,9 +51570,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=72&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Закључци и одлуке Монетарног одбора са седнице одржане 6. априла",
+   "updated": "2026-12-07T11:54:30+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=7205&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -52768,9 +52777,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=81&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 22. априла",
+   "updated": "2026-12-07T11:54:34+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8107&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
