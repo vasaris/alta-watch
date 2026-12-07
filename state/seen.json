@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23547,
+    "n": 23548,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T12:18:15+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T12:21:18+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T12:20:54+00:00",
-   "elapsed_s": 158,
+   "at": "2026-12-07T12:22:02+00:00",
+   "elapsed_s": 43,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23549,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23550,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -16690,9 +16690,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=10&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Политика курса у 2004. стабилизовала односе на девизном тржишту",
+   "updated": "2026-12-07T12:21:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=100&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17921,9 +17922,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Преглед утицаја увођења ПДВ-а на цене банкарских услуга",
+   "updated": "2026-12-07T12:21:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=110&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -19424,9 +19426,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 14. јануара по варијабилној вишеструкој каматној стопи",
+   "updated": "2026-12-07T12:21:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=120&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20823,9 +20826,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=13&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Седам осигуравајућих друштава изгубило дозволу за рад",
+   "updated": "2026-12-07T12:21:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=130&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -22294,9 +22298,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 21. јануара по варијабилној вишеструкој каматној стопи",
+   "updated": "2026-12-07T12:21:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=140&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -23677,9 +23682,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почели разговори са мисијом ММФ-а",
+   "updated": "2026-12-07T12:21:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=150&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47749,9 +47755,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У 2004. нова девизна штедња повећана за 379 милиона евра",
+   "updated": "2026-12-07T12:21:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=50&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -51371,9 +51378,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=7&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност реализованог промета и расположивост RTGS и клиринг система Народне банке Србије у 2004. години",
+   "updated": "2026-12-07T12:21:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=70&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -52674,9 +52682,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=8&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцијама 6. јануара по варијабилној вишеструкој каматној стопи",
+   "updated": "2026-12-07T12:21:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=80&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54097,9 +54106,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије упозорава да банкарске услуге треба да појефтине",
+   "updated": "2026-12-07T12:21:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=90&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
