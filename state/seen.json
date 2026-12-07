@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23423,
+    "n": 23424,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T08:04:19+00:00",
+   "at": "2026-12-07T08:06:19+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T08:04:57+00:00",
-   "elapsed_s": 37,
+   "at": "2026-12-07T08:07:04+00:00",
+   "elapsed_s": 44,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23425,
+   "ALTA": 23426,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -30731,9 +30731,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1899&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Дозвола за рад",
+   "updated": "2026-12-07T08:06:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=19&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -30752,9 +30753,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1900&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Центар за посетиоце Народне банке добитник награде за Пројекат године ICOM -а",
+   "updated": "2026-12-07T08:06:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=19001&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -30815,9 +30817,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1904&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У Ноћи музеја изложбене поставке Народне банке Србије посетило 3.700 посетилаца",
+   "updated": "2026-12-07T08:06:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=19058&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -32518,9 +32521,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1983&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нацрт правилника о Контном оквиру и садржини рачуна у Контном оквиру за банке",
+   "updated": "2026-12-07T08:06:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=19833&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -32541,9 +32545,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1984&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Исплата обвезница РС серије А 2007 почиње 31. маја",
+   "updated": "2026-12-07T08:06:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=19849&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -32588,9 +32593,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1987&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Добитници награда у „Ноћи музеја“",
+   "updated": "2026-12-07T08:06:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=19870&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -32682,9 +32688,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1991&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор гувернера Народне банке Србије Радована Јелашића на годишњој скупштини Удружења банака Србије",
+   "updated": "2026-12-07T08:06:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=19915&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -32697,9 +32704,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1992&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор смањио референтну каматну стопу на 9,5 одсто",
+   "updated": "2026-12-07T08:06:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=19920&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -32762,9 +32770,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1994&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка почиње са објављивањем инсертера ради информисања и едукације грађана",
+   "updated": "2026-12-07T08:06:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=19940&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -32895,9 +32904,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2000&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нови услови и начин рада девизног тржишта",
+   "updated": "2026-12-07T08:06:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20000&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
