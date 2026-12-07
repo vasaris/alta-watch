@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23430,
+    "n": 23431,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T08:18:16+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T08:21:11+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T08:20:47+00:00",
-   "elapsed_s": 151,
+   "at": "2026-12-07T08:22:07+00:00",
+   "elapsed_s": 56,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23432,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23433,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -27953,9 +27953,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1766&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нова дозвола за организовање добровољног пензијског фондa",
+   "updated": "2026-12-07T08:21:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17666&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27976,9 +27977,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1768&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Излагање гувернера Јелашића на “Бизнис форуму 2007” на Копаонику",
+   "updated": "2026-12-07T08:21:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17686&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -27999,9 +28001,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1769&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Формирање званичног средњег курса динара према евру и курсних листа",
+   "updated": "2026-12-07T08:21:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17696&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28045,9 +28048,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1771&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви на крају фебруара",
+   "updated": "2026-12-07T08:21:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17712&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28068,9 +28072,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1772&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У Народној банци почели разговори са мисијом Међународног монетарног фонда",
+   "updated": "2026-12-07T08:21:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17723&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28224,9 +28229,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1781&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор разматрао актуелна монетарна кретања",
+   "updated": "2026-12-07T08:21:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17811&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28279,9 +28285,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1783&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка у потпуности измирила дуг према ММФ-у",
+   "updated": "2026-12-07T08:21:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17835&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28453,9 +28460,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1790&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Упозорења централних банака на ризичност кредита везаних за швајцарски франак",
+   "updated": "2026-12-07T08:21:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17903&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28476,9 +28484,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1791&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Обележен Међународни дан Франкофоније у Народној банци Србије",
+   "updated": "2026-12-07T08:21:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17922&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -28555,9 +28564,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1795&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Пријем приправника",
+   "updated": "2026-12-07T08:21:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=17957&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
