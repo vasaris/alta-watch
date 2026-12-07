@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23574,
+    "n": 23575,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T13:14:15+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-07T13:16:20+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T13:14:50+00:00",
-   "elapsed_s": 34,
+   "at": "2026-12-07T13:18:50+00:00",
+   "elapsed_s": 149,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23576,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 23577,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -42538,9 +42538,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=315&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Промет остварен у RTGS и клиринг систему Народне банке Србије у првој половини 2004. године",
+   "updated": "2026-12-07T13:18:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3151&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42569,9 +42570,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=316&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 14. јула по фиксној каматној стопи",
+   "updated": "2026-12-07T13:18:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3162&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42592,9 +42594,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=317&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 15. јула по фиксној каматној стопи",
+   "updated": "2026-12-07T13:18:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3173&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42615,9 +42618,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=318&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 16. јула по фиксној каматној стопи",
+   "updated": "2026-12-07T13:18:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3184&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42646,9 +42650,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=319&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 19. јула по фиксној каматној стопи",
+   "updated": "2026-12-07T13:18:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3197&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42677,9 +42682,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=320&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 20. јула по фиксној каматној стопи",
+   "updated": "2026-12-07T13:18:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3203&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42708,9 +42714,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=321&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 21. јула по фиксној каматној стопи",
+   "updated": "2026-12-07T13:18:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3216&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42731,9 +42738,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=322&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Потписан меморандум о разумевању и сарадњи у области надзора над пословањем банака које послују на територији БиХ и Репу",
+   "updated": "2026-12-07T13:18:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3222&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42754,9 +42762,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=323&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Услови под којима мењачи продају и откупљују девизе од грађана",
+   "updated": "2026-12-07T13:18:35+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3233&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42793,9 +42802,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=324&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Измена Одлуке о обиму и начину коришћења финансијских кредита из иностранства",
+   "updated": "2026-12-07T13:18:34+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3242&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
