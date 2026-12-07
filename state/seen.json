@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23370,
+    "n": 23371,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T06:18:18+00:00",
+   "at": "2026-12-07T06:21:05+00:00",
    "dated": 0,
    "files": 0,
    "pages_ok": 0
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T06:20:51+00:00",
-   "elapsed_s": 153,
+   "at": "2026-12-07T06:23:35+00:00",
+   "elapsed_s": 150,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,9 +303,9 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23372,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23373,
+   "AOD новости": 2,
+   "AOD объявления": 2,
    "NBS": 0
   }
  },
@@ -41748,16 +41748,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3265&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије организатор Четврте конференције Научне мреже за монетарну историју југоисточне Европе",
+   "updated": "2026-12-07T06:23:24+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3269&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета и број плаћања у RTGS и клиринг систему и међубанкарском клирингу за плаћања у девизама за март 2009.",
+   "updated": "2026-12-07T06:23:23+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=327&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41769,16 +41771,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3275&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор снизио референтну каматну стопу на ниво од 15 одсто",
+   "updated": "2026-12-07T06:23:21+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3278&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Сектор за послове трезора припремио нацрт одлуке",
+   "updated": "2026-12-07T06:23:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=328&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41790,37 +41794,42 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3281&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Отворена изложба ромске писане баштине",
+   "updated": "2026-12-07T06:23:19+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3286&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нацрт Одлуке о минималној садржини процедуре",
+   "updated": "2026-12-07T06:23:17+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3287&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нацрт oдлукe о ближим критеријумима и начину обрачунавања математичке резерве и резерве за учешће у добити",
+   "updated": "2026-12-07T06:23:15+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3288&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Конференција о друштвеној одговорности предузећа и енергетској ефикасности",
+   "updated": "2026-12-07T06:23:18+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3289&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Финансирање пројеката за енергетску ефикасност",
+   "updated": "2026-12-07T06:23:14+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=329&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41832,9 +41841,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3290&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Подаци из финансијских извештаја за 2008. годину од 15. априла доступни јавности",
+   "updated": "2026-12-07T06:23:13+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3292&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
