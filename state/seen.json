@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23494,
+    "n": 23495,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T10:30:51+00:00",
+   "at": "2026-12-07T10:32:15+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T10:31:49+00:00",
-   "elapsed_s": 57,
+   "at": "2026-12-07T10:32:50+00:00",
+   "elapsed_s": 34,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23496,
+   "ALTA": 23497,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -17002,9 +17002,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1018&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Радован Јелашић у Лондону са банкарима и инвеститорима",
+   "updated": "2026-12-07T10:32:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=10181&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17033,9 +17034,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1019&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Рекламирање потрошачких кредита са “валутном замком”",
+   "updated": "2026-12-07T10:32:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=10194&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17063,9 +17065,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1020&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Рекордан раст девизне штедње у 2005. години",
+   "updated": "2026-12-07T10:32:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=10200&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17078,9 +17081,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1021&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности по вишеструкој репо стопи на аукцији 30. новембра",
+   "updated": "2026-12-07T10:32:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=10214&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17093,9 +17097,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1022&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Настављени преговори са Међународним монетарним фондом о шестој ревизији",
+   "updated": "2026-12-07T10:32:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=10223&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17274,9 +17279,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1044&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Реализована вредност промета у RTGS и клиринг систему Народне банке Србије у новембру",
+   "updated": "2026-12-07T10:32:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=10441&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17289,30 +17295,34 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1045&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије донела ново решење о одузимању дозволе за рад “Астра” банци",
+   "updated": "2026-12-07T10:32:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1046&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности по вишеструкој репо стопи на аукцијама 2. децембра",
+   "updated": "2026-12-07T10:32:35+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1047&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Са мисијом Међународног монетарног фонда постигнут принципијелан договор о шестој ревизији",
+   "updated": "2026-12-07T10:32:34+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1048&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нове мере Монетарног одбора",
+   "updated": "2026-12-07T10:32:33+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1049&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
