@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23420,
+    "n": 23421,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T07:58:18+00:00",
+   "at": "2026-12-07T08:01:06+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
-  "daily_report_date": "2026-12-06",
+  "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T07:58:49+00:00",
-   "elapsed_s": 31,
+   "at": "2026-12-07T08:01:58+00:00",
+   "elapsed_s": 52,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -300,10 +300,10 @@
   "sources": {
    "alta": 0,
    "aod": 57,
-   "nbs": 36
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23422,
+   "ALTA": 23423,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -34562,9 +34562,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2065&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Реализована вредност промета у RTGS и клиринг систему Народне банке Србије у јуну",
+   "updated": "2026-12-07T08:01:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20651&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -34688,9 +34689,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2071&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нова Одлука о максималним висинама, условима и начину улагања имовине добровољног пензијског фонда",
+   "updated": "2026-12-07T08:01:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20711&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -34767,9 +34769,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2075&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Прво издање документа",
+   "updated": "2026-12-07T08:01:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20759&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -34782,9 +34785,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2076&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви на крају јуна",
+   "updated": "2026-12-07T08:01:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20773&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -34844,9 +34848,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2080&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизна штедња премашила 4 милијарде евра",
+   "updated": "2026-12-07T08:01:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20800&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -34867,9 +34872,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2081&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор задржао референтну каматну стопу на нивоу од 9,5 одсто",
+   "updated": "2026-12-07T08:01:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20811&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -34962,9 +34968,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2085&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "По основу старе девизне штедње до 14. јула исплаћено 169,5 милиона евра",
+   "updated": "2026-12-07T08:01:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20854&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -35041,9 +35048,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2088&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка повећала број места на којима продаје пригодни ковани новац и вакуумирана паковања оптицајног кованог новц",
+   "updated": "2026-12-07T08:01:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20883&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -35087,9 +35095,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2090&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Дозвола за рад Друштву за неживотно осигурање «Баслер»",
+   "updated": "2026-12-07T08:01:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20901&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -35110,9 +35119,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2091&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Измена Одлуке о максималним висинама, условима и начину улагања имовине добровољног пензијског фонда",
+   "updated": "2026-12-07T08:01:35+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20910&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
