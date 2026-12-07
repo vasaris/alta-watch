@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23463,
+    "n": 23464,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T09:26:15+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-07T09:28:17+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T09:27:08+00:00",
-   "elapsed_s": 53,
+   "at": "2026-12-07T09:30:54+00:00",
+   "elapsed_s": 156,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23465,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 23466,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -20036,9 +20036,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1266&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Народне банке Мађарске у посети Народној банци Србије",
+   "updated": "2026-12-07T09:30:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12660&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20114,9 +20115,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1270&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 24. маја",
+   "updated": "2026-12-07T09:30:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12706&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20129,16 +20131,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1271&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народној банци и Заводу за израду новчаница уручене плакете поводом десетогодишњице употребе кинеграма",
+   "updated": "2026-12-07T09:30:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1272&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор Народне банке Србије разматрао актуелна монетарна кретања",
+   "updated": "2026-12-07T09:30:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12727&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20151,16 +20155,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1273&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Актуелна питања после црногорског референдума",
+   "updated": "2026-12-07T09:30:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1274&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 22. маја",
+   "updated": "2026-12-07T09:30:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12744&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20181,9 +20187,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1275&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 19. маја",
+   "updated": "2026-12-07T09:30:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12758&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20196,9 +20203,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1276&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Отворен поступак ликвидације над Кредитно-експортном банком",
+   "updated": "2026-12-07T09:30:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12760&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20211,9 +20219,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1277&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Новчаница од 10 динара издања Народне банке Србије од данас у оптицају",
+   "updated": "2026-12-07T09:30:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12777&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -24636,9 +24645,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1560&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Обавештење о подношењу усвојених финансијских извештаја за 2005",
+   "updated": "2026-12-07T09:30:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15604&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
