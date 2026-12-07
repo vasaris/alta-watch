@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23483,
+    "n": 23484,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T10:06:20+00:00",
+   "at": "2026-12-07T10:08:16+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T10:06:58+00:00",
-   "elapsed_s": 38,
+   "at": "2026-12-07T10:09:03+00:00",
+   "elapsed_s": 46,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23485,
+   "ALTA": 23486,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -18053,16 +18053,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1114&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 30. јануара",
+   "updated": "2026-12-07T10:08:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1115&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Достављање финансијских извештаја у електронској форми бесплатно",
+   "updated": "2026-12-07T10:08:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11156&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18186,9 +18188,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1128&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности по вишеструкој репо стопи на аукцијама 1. фебруара 2006. године",
+   "updated": "2026-12-07T10:08:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11281&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18217,9 +18220,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1129&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Кредити само уз извештај Кредитног бироа",
+   "updated": "2026-12-07T10:08:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11290&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18239,16 +18243,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1130&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS и клиринг систему Народне банке Србије у јануару",
+   "updated": "2026-12-07T10:08:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1131&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности по вишеструкој репо стопи на аукцијама 3. фебруара 2006. године",
+   "updated": "2026-12-07T10:08:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11317&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18261,16 +18267,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1132&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Споразум о сарадњи Народне банке Србије и Удружења банака",
+   "updated": "2026-12-07T10:08:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1133&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа Народне банке Србије по вишеструкој репо стопи на аукцији 6. фебруара",
+   "updated": "2026-12-07T10:08:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11332&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -18283,9 +18291,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1134&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Успешно завршен трогодишњи аранжман са Међународним монетарним фондом",
+   "updated": "2026-12-07T10:08:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11340&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -24656,9 +24665,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1553&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Обавештење о пријему годишњих финансијских извештаја за 2005.",
+   "updated": "2026-12-07T10:08:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15538&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
