@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23589,
+    "n": 23590,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T13:44:19+00:00",
+   "at": "2026-12-07T13:46:19+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T13:44:51+00:00",
-   "elapsed_s": 32,
+   "at": "2026-12-07T13:47:22+00:00",
+   "elapsed_s": 63,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -300,10 +300,10 @@
   "sources": {
    "alta": 0,
    "aod": 57,
-   "nbs": 36
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23591,
+   "ALTA": 23592,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -44405,9 +44405,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=382&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Како Народна банка Србије повлачи новац из оптицаја",
+   "updated": "2026-12-07T13:47:02+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3824&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44428,9 +44429,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=383&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Уредба о ближим условима и начину исплате девизне штедње грађана положене код Југобанке Југбанке а.д. Косовска Митровица",
+   "updated": "2026-12-07T13:47:01+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3831&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44451,9 +44453,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=384&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије почела са организовањем аукцијске продаје својих благајничких записа по варијабилној каматној стопи",
+   "updated": "2026-12-07T13:47:00+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3840&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44490,9 +44493,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=385&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Колико страног ефективног новца страни држављани могу да унесу у нашу земљу и изнесу из наше земље?",
+   "updated": "2026-12-07T13:46:58+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3852&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44521,9 +44525,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=386&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Помоћ запослених у Народној банци Србије за Србе са Косова и Метохије",
+   "updated": "2026-12-07T13:46:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3863&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44928,9 +44933,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=400&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Округли сто на тему",
+   "updated": "2026-12-07T13:47:07+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4001&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44991,9 +44997,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=402&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почетак разговора са мисијом Међународног монетарног фонда",
+   "updated": "2026-12-07T13:47:06+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4021&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45030,9 +45037,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=403&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернеров говор на сајамској манифестацији BANK EXPO",
+   "updated": "2026-12-07T13:47:05+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4032&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45045,9 +45053,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=404&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Саопштење мисије ММФ-а",
+   "updated": "2026-12-07T13:47:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4040&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -45084,9 +45093,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=405&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Округли сто о економској и монетарној политици у 2004.",
+   "updated": "2026-12-07T13:47:08+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4054&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
