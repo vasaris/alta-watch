@@ -264,20 +264,30 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23488,
+    "n": 23489,
     "since": "2026-11-04T14:42:29+00:00"
+   },
+   "источник AOD новости": {
+    "last_sent": "2026-12-07T10:21:27+00:00",
+    "n": 1,
+    "since": "2026-12-07T10:19:37+00:00"
+   },
+   "источник AOD объявления": {
+    "last_sent": "2026-12-07T10:21:27+00:00",
+    "n": 1,
+    "since": "2026-12-07T10:19:37+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T10:16:45+00:00",
+   "at": "2026-12-07T10:19:37+00:00",
    "dated": 0,
    "files": 0,
    "pages_ok": 0
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T10:19:23+00:00",
-   "elapsed_s": 157,
+   "at": "2026-12-07T10:22:16+00:00",
+   "elapsed_s": 159,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,9 +313,9 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23490,
-   "AOD новости": 2,
-   "AOD объявления": 2,
+   "ALTA": 23491,
+   "AOD новости": 3,
+   "AOD объявления": 3,
    "NBS": 0
   }
  },
@@ -17763,9 +17773,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1095&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 10. јануара ...",
+   "updated": "2026-12-07T10:22:04+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=10958&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17778,16 +17789,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1096&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности по вишеструкој репо стопи на аукцијама 11. јануара 2006. године",
+   "updated": "2026-12-07T10:22:02+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1097&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Трајна и репо продаја дугорочних обвезница Републике Србије по вишеструкој стопи на аукцијама 13. јануара",
+   "updated": "2026-12-07T10:22:01+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=10976&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17800,9 +17813,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1098&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Савет Народне банке Србије разрешио функције вицегувернера Дејана Симића",
+   "updated": "2026-12-07T10:21:59+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=10982&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17823,9 +17837,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1099&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 18. јануара",
+   "updated": "2026-12-07T10:21:58+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=10991&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17852,9 +17867,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1100&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије новим одлукама регулисала финансијски лизинг",
+   "updated": "2026-12-07T10:21:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11003&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17867,9 +17883,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1101&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Контрола банака законска надлежност Народне банке Србије",
+   "updated": "2026-12-07T10:21:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11010&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17890,9 +17907,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1102&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Средства пензионера уложена у Дунав ТБИ осигурању сигурна",
+   "updated": "2026-12-07T10:21:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11026&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -17905,9 +17923,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1103&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Донет Правилник о начину организовања и одржавања састанака у Народној банци Србије",
+   "updated": "2026-12-07T10:21:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=11032&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -24660,9 +24679,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1552&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Четири године постојања и рада послова бонитета",
+   "updated": "2026-12-07T10:22:00+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15526&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
