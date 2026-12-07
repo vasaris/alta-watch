@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23379,
+    "n": 23380,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T06:36:40+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-07T06:38:16+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T06:37:25+00:00",
-   "elapsed_s": 45,
-   "llm_calls": 0,
+   "at": "2026-12-07T06:41:02+00:00",
+   "elapsed_s": 165,
+   "llm_calls": 2,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23381,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 23382,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -5679,6 +5679,18 @@
    "title": "Вопрос о роли губернатора НБС в допущении вывоза средств из Alta Banka",
    "updated": "2026-10-31T17:33:10+00:00"
   },
+  "https://nova.rs/vesti/biznis/alta-banka-bitolj-danas-po-sesti-put-na-aukciji-na-makedonskoj-berzi-cena-oko-95-miliona-evra-niza-nego-na-prvoj": {
+   "first_seen": "2026-12-07T06:40:58+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 5,
+   "status": "rejected",
+   "title": "Alta banka Bitolj выставлена на аукцион в Северной Македонии в шестой раз; цена снизилась на 9,5 млн евро",
+   "title_src": "Alta banka Bitolj danas po šesti put na aukciji na Makedonskoj berzi: Cena oko 9,5 miliona evra niža nego na prvoj",
+   "updated": "2026-12-07T06:40:58+00:00"
+  },
   "https://nova.rs/vesti/biznis/alta-banka-isplata-osiguranih-depozita-pocinje-u-ponedeljak": {
    "first_seen": "2026-10-31T11:17:01+00:00",
    "kind": "press",
@@ -10548,6 +10560,18 @@
    "title": "Российские граждане не могут открыть счета в других банках после закрытия Alta",
    "title_src": "Ruski državljani koji su imali račune u Alta banci ne mogu da ih otvore u drugim bankama, traže reakciju NBS",
    "updated": "2026-12-02T20:45:06+00:00"
+  },
+  "https://www.021.rs/info/biznis-i-ekonomija/463794/danas-sesti-i-poslednji-pokusaj-prodaje-alta-banke-bitolj": {
+   "first_seen": "2026-12-07T06:41:02+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 2,
+   "status": "rejected",
+   "title": "Сегодня шестая и последняя попытка продажи Alta банка Битоль",
+   "title_src": "Danas šesti i poslednji pokušaj prodaje Alta banke Bitolj",
+   "updated": "2026-12-07T06:41:02+00:00"
   },
   "https://www.021.rs/info/region-i-svet/461036/kompanije-od-danas-ponovo-mogu-da-isplacuju-plate-preko-racuna-u-alta-banci-bitolj": {
    "first_seen": "2026-11-11T16:39:34+00:00",
@@ -41160,23 +41184,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3045&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор гувернера Радована Јелашића",
+   "updated": "2026-12-07T06:40:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3046&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Конференција  за новинаре поводом прве годишњице  “Глобалног договора УН” у Србији",
+   "updated": "2026-12-07T06:40:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3048&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије добитник специјалног признања за допринос развоју филантропије и друштвене одговорности",
+   "updated": "2026-12-07T06:40:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=305&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41188,23 +41215,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3052&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Извештај о стању спољног дуга Србије за првих девет месеци 2008. године",
+   "updated": "2026-12-07T06:40:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3053&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Наредна седница Монетарног одбора Народне банке Србије",
+   "updated": "2026-12-07T06:40:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3059&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Куповина ЈАТ-ових карата националном DinaCard картицом преко Интернета",
+   "updated": "2026-12-07T06:40:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=306&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41216,23 +41246,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3061&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор усвојио документе о монетарној стратегији и монетарној политици у 2009. години",
+   "updated": "2026-12-07T06:40:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3067&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Измене и допуне Закона о осигурању депозита повећале сигурност депонената",
+   "updated": "2026-12-07T06:40:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3068&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор гувернера Радована Јелашића",
+   "updated": "2026-12-07T06:40:35+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=307&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41244,9 +41277,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3071&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарна политика Народне банке Србије у наредном периоду",
+   "updated": "2026-12-07T06:40:34+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=308&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
