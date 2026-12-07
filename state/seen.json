@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23444,
+    "n": 23445,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T08:47:08+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T08:50:00+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T08:49:46+00:00",
-   "elapsed_s": 158,
+   "at": "2026-12-07T08:50:36+00:00",
+   "elapsed_s": 36,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23446,
-   "AOD новости": 2,
-   "AOD объявления": 2,
+   "ALTA": 23447,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -23117,9 +23117,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1487&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Јелашић и представници Народне банке на годишњој скупштини Међународног монетарног фонда и Светске банке",
+   "updated": "2026-12-07T08:50:25+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14875&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -23132,9 +23133,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1488&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Сагласност Народне банке Србије за стицање власништва у банци",
+   "updated": "2026-12-07T08:50:24+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14888&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -23186,9 +23188,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1490&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије активан учесник манифестације «ДАНИ ЕВРОПСКЕ БАШТИНЕ»",
+   "updated": "2026-12-07T08:50:23+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14900&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -23217,9 +23220,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1492&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Од 2000. године укупно исплаћено 1.146 милиона евра старе девизне штедње",
+   "updated": "2026-12-07T08:50:22+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14920&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -23232,9 +23236,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1493&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Јелашић о годишњој скупштини ММФ-а и Светске банке",
+   "updated": "2026-12-07T08:50:21+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14931&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -23263,9 +23268,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1496&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Отворен ликвидациони поступак над «Астра» банком",
+   "updated": "2026-12-07T08:50:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14978&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -23278,9 +23284,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1498&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа остаје на нивоу од 18 одсто, одлучио Монетарни одбор",
+   "updated": "2026-12-07T08:50:19+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=14984&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -23466,9 +23473,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1514&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер на европској конференцији посвећеној реинтеграцији у Европску унију",
+   "updated": "2026-12-07T08:50:17+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15142&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -23497,9 +23505,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1515&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "RTGS и клиринг систем реализовао 1 000. радни дан у домаћем платном промету",
+   "updated": "2026-12-07T08:50:16+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15155&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -24645,9 +24654,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1568&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Достављање усвојених финансијских извештаја до 30. септембра 2006.",
+   "updated": "2026-12-07T08:50:18+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15695&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
