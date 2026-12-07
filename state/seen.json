@@ -264,30 +264,30 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23565,
+    "n": 23566,
     "since": "2026-11-04T14:42:29+00:00"
    },
    "источник AOD новости": {
     "last_sent": "2026-12-07T12:57:58+00:00",
-    "n": 1,
+    "n": 2,
     "since": "2026-12-07T12:55:58+00:00"
    },
    "источник AOD объявления": {
     "last_sent": "2026-12-07T12:57:58+00:00",
-    "n": 1,
+    "n": 2,
     "since": "2026-12-07T12:55:58+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T12:55:58+00:00",
+   "at": "2026-12-07T12:59:01+00:00",
    "dated": 0,
    "files": 0,
    "pages_ok": 0
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T12:58:48+00:00",
-   "elapsed_s": 169,
+   "at": "2026-12-07T13:01:36+00:00",
+   "elapsed_s": 155,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -313,9 +313,9 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23567,
-   "AOD новости": 3,
-   "AOD объявления": 3,
+   "ALTA": 23568,
+   "AOD новости": 4,
+   "AOD объявления": 4,
    "NBS": 0
   }
  },
@@ -40295,9 +40295,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=243&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Инспектори Народне банке Србије почињу контролу друштава за осигурање",
+   "updated": "2026-12-07T13:01:22+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2430&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40326,9 +40327,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=244&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер разговарао са водећим српским извозницима",
+   "updated": "2026-12-07T13:01:21+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2440&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40357,9 +40359,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=245&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 1. септембра по фиксној каматној стопи",
+   "updated": "2026-12-07T13:01:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2450&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40396,9 +40399,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=246&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Знатан раст девизне штедње у 2004. години",
+   "updated": "2026-12-07T13:01:20+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2464&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40427,9 +40431,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=247&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Интервенције Народне банке Србије на Међубанкарском девизном тржишту",
+   "updated": "2026-12-07T13:01:19+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2473&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40450,9 +40455,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=248&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Промет у RTGS и клиринг систему Народне банке Србије",
+   "updated": "2026-12-07T13:01:18+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2481&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42029,9 +42035,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=300&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 30. августа по фиксној каматној стопи",
+   "updated": "2026-12-07T13:01:26+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3004&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42052,9 +42059,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=301&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Савет Народне банке Србије потврдио избор нових вицегувернера",
+   "updated": "2026-12-07T13:01:25+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3010&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42099,9 +42107,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=302&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Измена Одлуке о јединственој тарифи по којој Народна банка Србије наплаћује накнаду за своје услуге",
+   "updated": "2026-12-07T13:01:24+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3021&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42146,9 +42155,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=303&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У Народној банци Србије завршена летња пракса за студенте",
+   "updated": "2026-12-07T13:01:23+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3031&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
