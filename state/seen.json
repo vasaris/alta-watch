@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23598,
+    "n": 23599,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T14:03:41+00:00",
+   "at": "2026-12-07T14:04:45+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T14:04:25+00:00",
-   "elapsed_s": 44,
+   "at": "2026-12-07T14:05:12+00:00",
+   "elapsed_s": 27,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23600,
+   "ALTA": 23601,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -46949,9 +46949,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=462&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Још две банке остале без дозволе за рад",
+   "updated": "2026-12-07T14:04:59+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4622&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46980,9 +46981,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=463&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Установљена неправилност у пословању филијале ЗОП-а у Бачкој Паланци",
+   "updated": "2026-12-07T14:04:58+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4630&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47019,9 +47021,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=464&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Због пљачке НБЈ покренула дисциплински поступак против неколико радника филијале ЗОП-а у",
+   "updated": "2026-12-07T14:04:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4641&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47146,9 +47149,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=468&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Потписан уговор са Гвинејом Бисао",
+   "updated": "2026-12-07T14:05:04+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4683&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47169,9 +47173,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=469&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нова девизна штедња",
+   "updated": "2026-12-07T14:05:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4690&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47200,9 +47205,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=470&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Ускоро новчаница од 5.000 динара",
+   "updated": "2026-12-07T14:05:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4703&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47223,9 +47229,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=471&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Исплата треће транше старе девизне штедње",
+   "updated": "2026-12-07T14:05:02+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4712&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47254,9 +47261,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=472&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "ММФ одобрио другу траншу stand-by аранжмана",
+   "updated": "2026-12-07T14:05:01+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4721&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47285,9 +47293,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=473&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Промовисана нова новчаница од 1.000 динара",
+   "updated": "2026-12-07T14:05:00+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4733&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47316,9 +47325,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=474&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Есконтна стопа снижена на 1,3%",
+   "updated": "2026-12-07T14:04:59+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4743&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
