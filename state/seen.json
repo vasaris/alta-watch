@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23347,
+    "n": 23348,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T05:32:16+00:00",
+   "at": "2026-12-07T05:35:06+00:00",
    "dated": 0,
    "files": 0,
    "pages_ok": 0
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T05:34:54+00:00",
-   "elapsed_s": 157,
+   "at": "2026-12-07T05:37:58+00:00",
+   "elapsed_s": 171,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,9 +303,9 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23349,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23350,
+   "AOD новости": 2,
+   "AOD объявления": 2,
    "NBS": 0
   }
  },
@@ -43081,9 +43081,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3828&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Прекид давања података из финансијских извештаја и услуга бонитета",
+   "updated": "2026-12-07T05:37:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=383&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43095,16 +43096,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3831&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "ММФ одобрио повлачење друге транше стенд-бај аранжмана",
+   "updated": "2026-12-07T05:37:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3837&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "„ДДОР РЕ“ добило дозволу за рад Народне банке Србије",
+   "updated": "2026-12-07T05:37:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=384&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43116,30 +43119,34 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3840&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Oбавештење о обуци за стицање цертификата за обављање мењачких послова",
+   "updated": "2026-12-07T05:37:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3842&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа снижена на 9,5 одсто",
+   "updated": "2026-12-07T05:37:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3844&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Агенција за привредне регистре преузима послове давања података о бонитету правних лица и предузетника",
+   "updated": "2026-12-07T05:37:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3848&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Повлачење из оптицаја кованог новца апоена од 1, 2 и 5 динара издања Народне банке Југославије",
+   "updated": "2026-12-07T05:37:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=385&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43151,23 +43158,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3852&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије на међубанкарском девизном тржишту продала 58,5 милиона евра",
+   "updated": "2026-12-07T05:37:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3857&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије остварила циљ – инфлација у 2009. око 7 одсто",
+   "updated": "2026-12-07T05:37:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3859&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије организовала аукцију спот продаје девиза",
+   "updated": "2026-12-07T05:37:34+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=386&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
