@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23469,
+    "n": 23470,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T09:39:35+00:00",
+   "at": "2026-12-07T09:40:28+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T09:40:07+00:00",
-   "elapsed_s": 31,
+   "at": "2026-12-07T09:41:26+00:00",
+   "elapsed_s": 58,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -300,10 +300,10 @@
   "sources": {
    "alta": 0,
    "aod": 57,
-   "nbs": 36
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23471,
+   "ALTA": 23472,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -20235,9 +20235,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1278&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Презентација за новинаре на тему",
+   "updated": "2026-12-07T09:41:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12785&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20376,9 +20377,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1288&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 10. маја",
+   "updated": "2026-12-07T09:41:13+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12885&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20391,9 +20393,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1289&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Трећи редовни састанак руководства Народне банке и менаџмента банака",
+   "updated": "2026-12-07T09:41:12+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12894&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20413,9 +20416,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1290&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка упозорила овлашћене мењаче на стриктно поштовање прописа",
+   "updated": "2026-12-07T09:41:11+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12900&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20444,9 +20448,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1291&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 12. маја",
+   "updated": "2026-12-07T09:41:09+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12911&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20459,9 +20464,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1292&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Прва емисија штедних записа Народне банке Србије у 2006. години",
+   "updated": "2026-12-07T09:41:08+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12925&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20482,9 +20488,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1293&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Превремена отплата дуга Међународном монетарном фонду",
+   "updated": "2026-12-07T09:41:07+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12935&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20505,9 +20512,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1294&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја хартија од вредности на аукцијама 17. маја",
+   "updated": "2026-12-07T09:41:06+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=12940&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -20528,16 +20536,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1295&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизне резерве Народне банке Србије премашиле ниво од 8 милијарди долара",
+   "updated": "2026-12-07T09:41:05+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1296&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Исплата обвезница Републике Србије серије А 2006 почиње 31. маја",
+   "updated": "2026-12-07T09:41:02+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1297&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
