@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23605,
+    "n": 23606,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T14:16:52+00:00",
+   "at": "2026-12-07T14:18:16+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T14:17:39+00:00",
-   "elapsed_s": 47,
+   "at": "2026-12-07T14:19:04+00:00",
+   "elapsed_s": 48,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23607,
+   "ALTA": 23608,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -48237,9 +48237,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=505&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "НБЈ - 100 ДАНА - Динкић: Испунио сам сва обећања дата Савезној скупштини",
+   "updated": "2026-12-07T14:18:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5050&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48260,9 +48261,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=506&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Недовољна финансијска подршка међународне заједнице",
+   "updated": "2026-12-07T14:18:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5060&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48315,9 +48317,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=507&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Предлог за генерално поравнање",
+   "updated": "2026-12-07T14:18:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5071&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48346,9 +48349,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=508&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Опорезивање екстрапрофита стопом до 90 одсто",
+   "updated": "2026-12-07T14:18:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5081&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48385,9 +48389,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=509&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизне резерве у порасту - изјавио гувернер југословенске централне банке",
+   "updated": "2026-12-07T14:18:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5099&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48408,9 +48413,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=510&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Издата дозвола за рад првој страној банци",
+   "updated": "2026-12-07T14:18:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5100&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48455,9 +48461,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=511&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "ЈУГОСЛАВИЈА: Са Црном Гором и Косовом платни промет у девизама",
+   "updated": "2026-12-07T14:18:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5111&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48556,9 +48563,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=514&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Без сагласности НБС за авансно плаћање увоза сировина и репроматеријала",
+   "updated": "2026-12-07T14:18:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5147&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48571,9 +48579,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=515&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Препорука НБЈ у вези кредитирања пролећне сетве",
+   "updated": "2026-12-07T14:18:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5150&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -48672,9 +48681,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=518&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Исплата овогодишње рате старе девизне штедње",
+   "updated": "2026-12-07T14:18:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=5187&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
