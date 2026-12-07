@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23412,
+    "n": 23413,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T07:44:02+00:00",
+   "at": "2026-12-07T07:44:50+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T07:44:37+00:00",
-   "elapsed_s": 35,
+   "at": "2026-12-07T07:45:25+00:00",
+   "elapsed_s": 34,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23414,
+   "ALTA": 23415,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -25174,9 +25174,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15956&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор гувернера Радована Јелашића на Првом самиту српских извозника",
+   "updated": "2026-12-07T07:45:15+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15957&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -38981,16 +38982,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2241&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Завршене двонедељне консултације са мисијом ММФ-а",
+   "updated": "2026-12-07T07:45:16+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2249&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа остала на непромењеном нивоу",
+   "updated": "2026-12-07T07:45:13+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=225&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -39002,16 +39005,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2251&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Музеј Народне банке Србије добио десетохиљадитог посетиоца у 2007. години",
+   "updated": "2026-12-07T07:45:14+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2253&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви на крају октобра",
+   "updated": "2026-12-07T07:45:12+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=226&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -39023,9 +39028,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2265&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продата последња емисија штедних записа Народне банке Србије",
+   "updated": "2026-12-07T07:45:11+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=227&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -39037,23 +39043,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2272&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка с пажњом прати девизно тржиште",
+   "updated": "2026-12-07T07:45:10+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2275&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије не интервенише на девизном тржишту",
+   "updated": "2026-12-07T07:45:09+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2277&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа остаје на истом нивоу",
+   "updated": "2026-12-07T07:45:08+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=228&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -39065,9 +39074,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2281&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Веб-сајт Народне банке Србије у ужем избору за најбољи институционални веб-сајт",
+   "updated": "2026-12-07T07:45:07+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2283&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
