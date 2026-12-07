@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23557,
+    "n": 23558,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T12:38:15+00:00",
+   "at": "2026-12-07T12:40:27+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T12:38:47+00:00",
-   "elapsed_s": 31,
+   "at": "2026-12-07T12:41:09+00:00",
+   "elapsed_s": 42,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23559,
+   "ALTA": 23560,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -37207,9 +37207,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=214&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Смањен притисак на девизном тржишту",
+   "updated": "2026-12-07T12:40:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21400&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -37502,9 +37503,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=215&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS  и клиринг систему Народне банке Србије",
+   "updated": "2026-12-07T12:40:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21500&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -37819,9 +37821,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=216&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 1. октобра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:40:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21608&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -38014,9 +38017,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=217&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије о септембарској инфлацији",
+   "updated": "2026-12-07T12:40:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21700&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -38313,9 +38317,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=218&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Преглед дешавања на светском финансијском тржишту у периоду од 27. септембра до 4. октобра 2004.",
+   "updated": "2026-12-07T12:40:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21800&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -39208,9 +39213,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=219&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS и клиринг систему Народне банке Србије у периоду јануар-септембар 2004.",
+   "updated": "2026-12-07T12:40:49+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21900": {
    "first_seen": "2026-11-12T15:01:06+00:00",
@@ -39567,9 +39573,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=220&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Јелашић о спољној задужености земље",
+   "updated": "2026-12-07T12:40:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2202&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -39598,9 +39605,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=221&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизно тржиште стабилно",
+   "updated": "2026-12-07T12:40:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2211&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41353,9 +41361,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=279&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 30. септембра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:40:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2793&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41384,9 +41393,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=280&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије о септембарској инфлацији",
+   "updated": "2026-12-07T12:40:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=281&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
