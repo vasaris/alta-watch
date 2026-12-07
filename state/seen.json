@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23368,
+    "n": 23369,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T06:14:16+00:00",
+   "at": "2026-12-07T06:16:22+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T06:14:44+00:00",
-   "elapsed_s": 27,
+   "at": "2026-12-07T06:17:14+00:00",
+   "elapsed_s": 51,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -300,10 +300,10 @@
   "sources": {
    "alta": 0,
    "aod": 57,
-   "nbs": 36
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23370,
+   "ALTA": 23371,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -41951,37 +41951,42 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3341&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Позив на летњу праксу",
+   "updated": "2026-12-07T06:17:02+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3343&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије поднела иницијативу Уставном суду за оцену уставности Закона о привременом смањењу зарада у државно",
+   "updated": "2026-12-07T06:17:01+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3344&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нацрти одлука Народне банке Србије којима се обезбеђују посебне мере подршке финансијској стабилности",
+   "updated": "2026-12-07T06:17:00+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3345&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор задржао референтну каматну стопу на непромењеном нивоу",
+   "updated": "2026-12-07T06:16:58+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3348&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета и број плаћања у RTGS и клиринг систему и  међубанкарском клирингу за плаћања у девизама у априлу",
+   "updated": "2026-12-07T06:16:59+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=335&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41993,37 +41998,42 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3351&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нове одлуке Народне банке Србије",
+   "updated": "2026-12-07T06:16:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3353&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Сарадња у области супервизије",
+   "updated": "2026-12-07T06:16:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3354&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије и Централна банка Црне Горе потписале Протокол о пословној сарадњи",
+   "updated": "2026-12-07T06:16:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3357&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Плаћање DinaCard картицом на шалтерима Управе за трезор",
+   "updated": "2026-12-07T06:16:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3358&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Говор гувернера Радована Јелашића",
+   "updated": "2026-12-07T06:16:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=336&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
