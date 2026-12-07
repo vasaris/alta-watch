@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23416,
+    "n": 23417,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T07:50:31+00:00",
+   "at": "2026-12-07T07:52:23+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T07:51:04+00:00",
-   "elapsed_s": 33,
+   "at": "2026-12-07T07:52:54+00:00",
+   "elapsed_s": 30,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23418,
+   "ALTA": 23419,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -35237,9 +35237,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2095&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Резултати пословања економских целина у 2006. години",
+   "updated": "2026-12-07T07:52:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20950&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -35276,9 +35277,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2096&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор задржао референтну каматну стопу на нивоу од 9,5 одсто",
+   "updated": "2026-12-07T07:52:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=20960&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -35457,9 +35459,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2102&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета у RTGS и клиринг систему Народне банке Србије у јулу",
+   "updated": "2026-12-07T07:52:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21022&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -35552,9 +35555,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2106&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви на крају јула",
+   "updated": "2026-12-07T07:52:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21066&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -35758,9 +35762,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2113&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа остаје на нивоу од 9,5 одсто",
+   "updated": "2026-12-07T07:52:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21132&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -35829,9 +35834,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2116&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Конференција за новинаре гувернера Радована Јелашића",
+   "updated": "2026-12-07T07:52:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21162": {
    "first_seen": "2026-10-31T11:17:01+00:00",
@@ -35985,9 +35991,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2121&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Обавештење о пријему усвојених финансијских извештаја за 2006. годину",
+   "updated": "2026-12-07T07:52:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21211&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -36062,9 +36069,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2124&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "BIS објавио прво штампано издање Црвене књиге – Платни систем у Србији",
+   "updated": "2026-12-07T07:52:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21243&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -36155,9 +36163,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2127&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "«Piraeus Leasing» добио дозволу за рад Народне банке Србије",
+   "updated": "2026-12-07T07:52:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21270&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -36257,9 +36266,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2130&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Исплата четврте рате обвезница Републике Србије по основу зајма за привредни развој",
+   "updated": "2026-12-07T07:52:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21302": {
    "first_seen": "2026-10-31T11:17:01+00:00",
