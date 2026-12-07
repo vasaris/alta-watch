@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23356,
+    "n": 23357,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T05:50:28+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T05:53:20+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T05:53:06+00:00",
-   "elapsed_s": 157,
+   "at": "2026-12-07T05:54:15+00:00",
+   "elapsed_s": 55,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23358,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23359,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -42528,16 +42528,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3566&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизна штедња наставила с растом и у јулу",
+   "updated": "2026-12-07T05:54:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3569&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета и број плаћања у RTGS и клиринг систему и међубанкарском клирингу за плаћања у девизама за јул",
+   "updated": "2026-12-07T05:54:01+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=357&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42549,16 +42551,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3573&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Изабран вицегувернер Народне банке Србије",
+   "updated": "2026-12-07T05:54:00+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3579&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа задржана на нивоу од 12 одсто",
+   "updated": "2026-12-07T05:53:59+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=358&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42570,16 +42574,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3587&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви и кретања на међубанкарском девизном тржишту у јулу",
+   "updated": "2026-12-07T05:53:58+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3589&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Измена Одлуке о условима под којима и начину на који резиденти могу држати девизе на рачуну код банке у иностранству",
+   "updated": "2026-12-07T05:53:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=359&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42591,9 +42597,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3593&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије припремила Одлуку о начину и поступку спровођења општих услова пословања које банка примењује у одн",
+   "updated": "2026-12-07T05:53:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=36&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42619,16 +42626,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3611&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Референтна каматна стопа на непромењеном нивоу",
+   "updated": "2026-12-07T05:53:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3618&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредност промета и број плаћања у RTGS и клиринг систему и међубанкарском клирингу за плаћања у девизама за август",
+   "updated": "2026-12-07T05:53:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=362&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42640,9 +42649,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3621&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "На рачуну Србије код Међународног монетарног фонда укупно око 607 милиона долара додатних средстава",
+   "updated": "2026-12-07T05:53:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3625&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
