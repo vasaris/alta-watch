@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23348,
+    "n": 23349,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T05:35:06+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T05:38:11+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T05:37:58+00:00",
-   "elapsed_s": 171,
+   "at": "2026-12-07T05:38:45+00:00",
+   "elapsed_s": 34,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23350,
-   "AOD новости": 2,
-   "AOD объявления": 2,
+   "ALTA": 23351,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -42969,9 +42969,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3778&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Снежана Кривокапић добитник награде за економско новинарство –",
+   "updated": "2026-12-07T05:38:34+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=378&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42983,9 +42984,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3787&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вредности промета и број плаћања у RTGS и клиринг систему и у међубанкарском клирингу за плаћања у девизама за новембар ",
+   "updated": "2026-12-07T05:38:33+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=379&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -42997,16 +42999,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3792&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стабилизовано међубанкарско девизно тржиште",
+   "updated": "2026-12-07T05:38:32+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3796&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Централне банке Босне и Херцеговине и председник Савета Централне банке Црне Горе у посети Народној банци Србиј",
+   "updated": "2026-12-07T05:38:32+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=38&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43025,23 +43029,26 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3801&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Реферeнтна каматна стопа непромењена",
+   "updated": "2026-12-07T05:38:31+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3804&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Хипо Алпе Адрија банка у Србији високо солвентна и ликвидна",
+   "updated": "2026-12-07T05:38:30+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3806&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви и кретања на међубанкарском девизном тржишту у новембру",
+   "updated": "2026-12-07T05:38:28+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=381&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43053,16 +43060,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3811&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Одржан други састанак Експертске групе западног Балкана и Турске",
+   "updated": "2026-12-07T05:38:27+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3815&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Волксбанка у Србији високо солвентна и ликвидна",
+   "updated": "2026-12-07T05:38:26+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=382&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -43074,9 +43083,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3824&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизна штедња достигла рекордан ниво од 5,9 милијарди евра",
+   "updated": "2026-12-07T05:38:25+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3828&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
