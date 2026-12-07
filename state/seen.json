@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23596,
+    "n": 23597,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T13:58:19+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-07T14:00:48+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T13:58:42+00:00",
-   "elapsed_s": 23,
+   "at": "2026-12-07T14:03:27+00:00",
+   "elapsed_s": 158,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
-   "nbs": 36
+   "aod": 0,
+   "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23598,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 23599,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -46317,9 +46317,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=444&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Отплата кредита по уговореној динамици",
+   "updated": "2026-12-07T14:03:11+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4442&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46364,9 +46365,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=445&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стечај четири банке се наставља",
+   "updated": "2026-12-07T14:03:10+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4450&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46411,9 +46413,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=446&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер примио немачку делегацију",
+   "updated": "2026-12-07T14:03:09+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4463&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46426,9 +46429,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=447&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Реализација ненаплаћених чекова које су издале Београдска банка, Беобанка, Инвестбанка и Југобанка",
+   "updated": "2026-12-07T14:03:08+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4474&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46536,9 +46540,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=450&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Данас исплата последње овогодишње рате старе девизне штедње",
+   "updated": "2026-12-07T14:03:16+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4506&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46559,9 +46564,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=451&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У Београд допремљене прве количине евра",
+   "updated": "2026-12-07T14:03:15+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4510&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46598,9 +46604,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=452&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почиње реализација социјалног програма за раднике који су остали без посла у банкама",
+   "updated": "2026-12-07T14:03:14+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4522&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46637,9 +46644,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=453&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нова штедња расте",
+   "updated": "2026-12-07T14:03:14+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4534&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46660,9 +46668,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=454&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "НБЈ поднела кривичну пријаву против тројице судија Савезног суда",
+   "updated": "2026-12-07T14:03:13+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4540&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46699,9 +46708,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=455&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "За замену старих новчаница још седам дана",
+   "updated": "2026-12-07T14:03:12+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4550&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
