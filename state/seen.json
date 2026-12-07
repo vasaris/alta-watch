@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23597,
+    "n": 23598,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T14:00:48+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-07T14:03:41+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T14:03:27+00:00",
-   "elapsed_s": 158,
+   "at": "2026-12-07T14:04:25+00:00",
+   "elapsed_s": 44,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23599,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 23600,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -46493,9 +46493,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=449&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Оштрије казне за мењачнице",
+   "updated": "2026-12-07T14:04:01+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4493&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46740,9 +46741,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=456&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "У октобру порасла нова девизна штедња",
+   "updated": "2026-12-07T14:04:09+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4560&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46771,9 +46773,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=457&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "19. новембра почиње трговина обвезницама старе девизне штедње",
+   "updated": "2026-12-07T14:04:08+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4572&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46810,9 +46813,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=458&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "3. децембра старим штедишама још по 110 DEM",
+   "updated": "2026-12-07T14:04:06+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4581&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46849,9 +46853,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=459&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Замена старих новчаница почиње данас",
+   "updated": "2026-12-07T14:04:05+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4591&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46888,9 +46893,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=460&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Југославије одузела дозволу за рад Астра банци",
+   "updated": "2026-12-07T14:04:04+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4600&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -46927,9 +46933,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=461&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Наставак преговора са Лондонским клубом",
+   "updated": "2026-12-07T14:04:02+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4613&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47027,9 +47034,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=465&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почетак преговора са Лондонским клубом",
+   "updated": "2026-12-07T14:04:13+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4650&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47066,9 +47074,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=466&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Исплата старе девизне штедње штедишама Славија, Ваљевске и Привредне банке Нови Сад",
+   "updated": "2026-12-07T14:04:11+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4660&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -47097,9 +47106,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=467&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Почели преговори са ММФ-ом за добијање III транше кредита",
+   "updated": "2026-12-07T14:04:10+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=4670&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
