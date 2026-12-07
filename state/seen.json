@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23555,
+    "n": 23556,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T12:34:28+00:00",
+   "at": "2026-12-07T12:36:17+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T12:35:11+00:00",
-   "elapsed_s": 42,
+   "at": "2026-12-07T12:36:56+00:00",
+   "elapsed_s": 39,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23557,
+   "ALTA": 23558,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -39923,9 +39923,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=232&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Преглед дешавања на светском финансијском тржишту у периоду од 11. до 18. октобра 2004.",
+   "updated": "2026-12-07T12:36:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2325&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -39946,9 +39947,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=233&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Позив предузетницима из Центра за бонитет",
+   "updated": "2026-12-07T12:36:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2331&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -39977,9 +39979,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=234&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији  22. октобра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:36:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2347&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40000,9 +40003,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=235&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стални раст девизне штедње у 2004. години",
+   "updated": "2026-12-07T12:36:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2356&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40023,9 +40027,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=236&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Мисија ММФ-а и делегација СЦГ постигле договор о економској политици",
+   "updated": "2026-12-07T12:36:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2363&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40054,9 +40059,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=237&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Саопштење Мисије ММФ-а",
+   "updated": "2026-12-07T12:36:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2371&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40085,9 +40091,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=238&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Преглед дешавања на светском финансијском тржишту у периоду од 18. до 25. октобра 2004.",
+   "updated": "2026-12-07T12:36:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2380&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40124,9 +40131,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=239&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији  27. октобра по фиксној каматној стопи",
+   "updated": "2026-12-07T12:36:39+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2393&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40171,9 +40179,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=240&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Поводом јубилеја, Народна банка Србије издала серију пригодних поштанских марака",
+   "updated": "2026-12-07T12:36:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2400&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -40202,9 +40211,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=241&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Допуна Одлуке о условима и начину обезбеђења ликвидности исплате девизних депозита физичких лица код банака",
+   "updated": "2026-12-07T12:36:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2411&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
