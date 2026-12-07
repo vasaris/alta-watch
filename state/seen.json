@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23440,
+    "n": 23441,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T08:38:24+00:00",
+   "at": "2026-12-07T08:40:29+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T08:38:52+00:00",
-   "elapsed_s": 28,
+   "at": "2026-12-07T08:41:14+00:00",
+   "elapsed_s": 45,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23442,
+   "ALTA": 23443,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -25199,9 +25199,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1597&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Нове лиценце за добровољне пензијске фондове",
+   "updated": "2026-12-07T08:40:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15972&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25214,9 +25215,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1598&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Писмо Народне банке Србије Европској централној банци и Европској комисији",
+   "updated": "2026-12-07T08:40:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=15980&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25251,9 +25253,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1600&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор смањио референтну каматну стопу на 16,5 одсто на годишњем нивоу",
+   "updated": "2026-12-07T08:40:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16016&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25274,9 +25277,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1603&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Служба за обраду података Дафимент банке и Југоскандика привремено обуставља рад због пресељења",
+   "updated": "2026-12-07T08:41:01+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16035&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25297,9 +25301,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1604&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Стање девизних резерви крајем октобра",
+   "updated": "2026-12-07T08:41:00+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16041&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25328,9 +25333,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1605&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Завод за израду новчаница добитник националне награде за пословну изврсност",
+   "updated": "2026-12-07T08:40:59+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1606&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25590,9 +25596,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1629&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Савет Народне банке Србије о Уставном закону",
+   "updated": "2026-12-07T08:40:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16292&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25628,9 +25635,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1630&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Писмо Међународног монетарног фонда",
+   "updated": "2026-12-07T08:40:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16302&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25675,9 +25683,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1632&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "„Credit Agricole Life“ – прва гринфилд лиценца по новом закону",
+   "updated": "2026-12-07T08:40:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16323&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -25706,9 +25715,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=1634&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије обавестила Међународни монетарни фонд о враћању укупног преосталог дуга",
+   "updated": "2026-12-07T08:40:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=16362&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
