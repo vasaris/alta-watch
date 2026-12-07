@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23505,
+    "n": 23506,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T10:53:42+00:00",
+   "at": "2026-12-07T10:54:34+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T10:54:21+00:00",
-   "elapsed_s": 38,
+   "at": "2026-12-07T10:55:10+00:00",
+   "elapsed_s": 36,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23507,
+   "ALTA": 23508,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -53972,16 +53972,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=903&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије поново издаје своје благајничке записе",
+   "updated": "2026-12-07T10:54:59+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=904&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије упозорава на велике распоне у ефективним каматним стопама",
+   "updated": "2026-12-07T10:54:58+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9043&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54002,16 +54004,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=905&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 20. септембра 2005. године",
+   "updated": "2026-12-07T10:54:57+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=906&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Регулисан и преостали део дуга према Лондонском клубу",
+   "updated": "2026-12-07T10:54:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9060&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54032,9 +54036,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=907&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја дугорочних обвезница Републике Србије по вишеструкој репо стопи на аукцији 21. септембра 2005. године",
+   "updated": "2026-12-07T10:54:55+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9074&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54055,9 +54060,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=908&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Позитивна платнобилансна кретања у овој години",
+   "updated": "2026-12-07T10:54:54+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9080&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54078,9 +54084,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=909&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Пета емисија благајничких записа Народне банке Србије",
+   "updated": "2026-12-07T10:54:53+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=91&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54092,16 +54099,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=910&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Услови за регистрацију лизинг компанија",
+   "updated": "2026-12-07T10:54:52+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=911&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа Народне банке Србије по вишеструкој репо стопи",
+   "updated": "2026-12-07T10:54:51+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9112&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -54122,9 +54131,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=912&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Трајна и репо продаја хартија од вредности по вишеструкој стопи на аукцијама 23. септембра",
+   "updated": "2026-12-07T10:54:50+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=9124&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
