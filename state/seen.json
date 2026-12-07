@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T05:26:01+00:00",
-    "n": 23374,
+    "n": 23375,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T06:26:20+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-07T06:28:19+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-06",
   "last_run": {
-   "at": "2026-12-07T06:27:04+00:00",
-   "elapsed_s": 43,
+   "at": "2026-12-07T06:30:52+00:00",
+   "elapsed_s": 153,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23376,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 23377,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -41349,9 +41349,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3108&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Исплата обвезница по основу старе девизне штедње у 2008. години",
+   "updated": "2026-12-07T06:30:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=311&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41363,16 +41364,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3112&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Обавештење o издавању компакт-диска за овлашћене мењаче",
+   "updated": "2026-12-07T06:30:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3114&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Прва међународна конференција о рејтингу одржана у Народној банци Србије",
+   "updated": "2026-12-07T06:30:38+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=312&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41384,9 +41387,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3120&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Меморандум о економској и финансијској политици Републике Србије",
+   "updated": "2026-12-07T06:30:37+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=313&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41398,37 +41402,42 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3130&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије побољшава квалитет новца у оптицају",
+   "updated": "2026-12-07T06:30:35+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3131&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Отварање изложбе „Сошана“",
+   "updated": "2026-12-07T06:30:36+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3133&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Депозитним пословима могу се бавити само банке",
+   "updated": "2026-12-07T06:30:34+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3134&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Апликација за израду финансијских извештаја за финансијске организације од данас на сајту Народне банке Србије",
+   "updated": "2026-12-07T06:30:32+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3139&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Монетарни одбор снизио референтну каматну стопу на ниво од 16,50 одсто",
+   "updated": "2026-12-07T06:30:31+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=314&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -41440,9 +41449,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3144&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Измена Календара одржавања редовних седница Монетарног одбора",
+   "updated": "2026-12-07T06:30:30+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3146&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
