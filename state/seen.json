@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-07T11:26:46+00:00",
-    "n": 23583,
+    "n": 23584,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-07T13:32:28+00:00",
+   "at": "2026-12-07T13:34:22+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-07",
   "last_run": {
-   "at": "2026-12-07T13:33:08+00:00",
-   "elapsed_s": 40,
+   "at": "2026-12-07T13:34:56+00:00",
+   "elapsed_s": 33,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -303,7 +303,7 @@
    "nbs": 4789
   },
   "src_fail": {
-   "ALTA": 23585,
+   "ALTA": 23586,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -44005,9 +44005,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=366&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Министар финансија о пакету нових закона у вили Народне банке Србије у Топчидеру",
+   "updated": "2026-12-07T13:34:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3663&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44036,9 +44037,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=367&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије о прекорачењима у исплати обвезница Републике Србије за дечије и материнске додатке",
+   "updated": "2026-12-07T13:34:45+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3672&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44059,9 +44061,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=368&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 7. маја по варијабилној вишеструкој каматној стопи",
+   "updated": "2026-12-07T13:34:44+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3682&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44082,9 +44085,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=369&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Вицегувернер Душан Стојановић отворио стручни скуп и изложбу",
+   "updated": "2026-12-07T13:34:43+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3693&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44113,9 +44117,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=370&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Девизне резерве Народне банке Србије на дан 30. априла 2004. године",
+   "updated": "2026-12-07T13:34:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3700&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44152,16 +44157,18 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=371&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Народна банка Србије и Европска агенција за реконструкцију обележиле трогодишњицу кредитирања малих и средњих предузећа ",
+   "updated": "2026-12-07T13:34:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=372&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Јелашић разговарао у Берну са представницима дијаспоре у Швајцарској",
+   "updated": "2026-12-07T13:34:40+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3721&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44823,9 +44830,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=397&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Народне банке Србије о курсу динара",
+   "updated": "2026-12-07T13:34:48+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3970&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44854,9 +44862,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=398&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Гувернер Радован Јелашић на ванредној Скупштини у Удружењу банака Србије",
+   "updated": "2026-12-07T13:34:47+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3981&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
@@ -44885,9 +44894,10 @@
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=399&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
    "posted": false,
-   "reason": "flood",
-   "status": "quarantine",
-   "updated": "2026-11-07T20:35:58+00:00"
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Продаја благајничких записа на аукцији 30. априла по варијабилној вишеструкој каматној стопи",
+   "updated": "2026-12-07T13:34:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=3992&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
