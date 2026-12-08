@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-08T17:31:03+00:00",
-    "n": 24456,
+    "n": 24457,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-08T18:58:24+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-08T19:00:47+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-08",
   "last_run": {
-   "at": "2026-12-08T18:58:44+00:00",
-   "elapsed_s": 20,
-   "llm_calls": 0,
+   "at": "2026-12-08T19:03:14+00:00",
+   "elapsed_s": 146,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 24458,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 24459,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -56945,6 +56945,17 @@
    "title": "Парламентский комитет рассмотрит ответственность NBS и гувернёра Табаковић за дело Alta banka",
    "title_src": "Случај Алта банке пред скупштинским одбором – од супервизора до одговорности гувернерке",
    "updated": "2026-12-04T19:33:00+00:00"
+  },
+  "https://www.rts.rs/vesti/ekonomija/6102036/oko-politicki-vakuum-finansijski-sistem-alta-banka-postanska-stedionica.html": {
+   "first_seen": "2026-12-08T19:03:14+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "relevance": 5,
+   "status": "dup",
+   "title": "Эксперты о роли регуляторов и координации при кризисе Alta банки и Поштанской сбербанки",
+   "title_src": "Око: Ко је чувао финансијски систем у политичком вакууму и шта отвара случај Алта банке",
+   "updated": "2026-12-08T19:03:14+00:00"
   },
   "https://www.rts.rs/vesti/region/6074056/makedonija-srbija-alta-banka-guverner.html": {
    "first_seen": "2026-11-01T18:13:27+00:00",
