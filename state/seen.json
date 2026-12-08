@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-08T11:30:58+00:00",
-    "n": 24368,
+    "n": 24369,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-08T16:02:18+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-08T16:04:54+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-08",
   "last_run": {
-   "at": "2026-12-08T16:04:42+00:00",
-   "elapsed_s": 144,
+   "at": "2026-12-08T16:05:17+00:00",
+   "elapsed_s": 22,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 24370,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 24371,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -3824,6 +3824,16 @@
    "title": "Арестованы брат владельца Alta и директор Alta Group; запрет на распоряжение имуществом",
    "title_src": "Uhapšeni brat vlasnika Alta banke i direktorka Alta grupe, Dubravku Macuri zabranjeno raspolaganje imovinom",
    "updated": "2026-11-25T15:33:45+00:00"
+  },
+  "https://insajder.net/vesti/skupstinski-odbor-za-finansije-razmatrace-i-poslovanje-alta-banke-postanske-stedionice-i-telekoma": {
+   "first_seen": "2026-12-08T16:05:17+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://n1info.rs/biznis/soskic-skupstinski-odbor-za-finansije-razmatrace-i-poslovanje-alta-banke-postanske-stedionice-i-telekoma",
+   "status": "dup",
+   "title": "Skupštinski Odbor za finansije razmatraće i poslovanje Alta banke, Poštanske štedionice i Telekoma",
+   "title_src": "Skupštinski Odbor za finansije razmatraće i poslovanje Alta banke, Poštanske štedionice i Telekoma",
+   "updated": "2026-12-08T16:05:17+00:00"
   },
   "https://n1info.rs/biznis/adiko-banka-oduzimanje-licence-alta-banci-nema-uticaja-na-nase-poslovanje": {
    "first_seen": "2026-11-01T12:57:28+00:00",
