@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-08T05:28:42+00:00",
-    "n": 24161,
+    "n": 24162,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-08T09:08:16+00:00",
+   "at": "2026-12-08T09:10:29+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-08",
   "last_run": {
-   "at": "2026-12-08T09:08:44+00:00",
-   "elapsed_s": 28,
-   "llm_calls": 0,
+   "at": "2026-12-08T09:11:01+00:00",
+   "elapsed_s": 32,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 24163,
+   "ALTA": 24164,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -9077,6 +9077,18 @@
    "title": "Розыск Милана Радойчича: уголовное дело, не связанное с банкротством ALTA",
    "title_src": "N1: разыскиваемый Милан Радойчич мог бежать в Россию Радойчича объявили в розыск после того, как 15 ноября он не явился в полицию по делу о событиях в Баньске. По данным N1, он и его деловой партнёр Звонко Веселинович…",
    "updated": "2026-12-04T16:34:45+00:00"
+  },
+  "https://t.me/Serbia/108736": {
+   "first_seen": "2026-12-08T09:11:01+00:00",
+   "kind": "telegram",
+   "novelty": 7,
+   "posted": false,
+   "reason": "Telegram-канал",
+   "relevance": 5,
+   "status": "signal",
+   "title": "EXPO 2027: три контракта расторгнуты из-за банкротства Alta Banka",
+   "title_src": "После краха Alta Banka организаторы EXPO 2027 расторгли три контракта Гарантии Alta Banka были у шести поставщиков выставки в Белграде. После того как 30 октября Нацбанк Сербии отозвал у банка лицензию, гарантии…",
+   "updated": "2026-12-08T09:11:01+00:00"
   },
   "https://t.me/novisadaily/20237": {
    "first_seen": "2026-10-31T11:20:40+00:00",
@@ -56875,12 +56887,6 @@
  "signals": [
   {
    "reason": "непроверенные утверждения",
-   "title": "Intesa Invest потеряла доход от вкладов в Alta банке; основной капитал инвесторов не под угрозой",
-   "ts": "2026-11-03T06:15:00+00:00",
-   "url": "https://n1info.rs/biznis/intesa-invest-ulagala-novac-u-alta-banku-investitori-ostaju-bez-zarade-mozda-samo-privremeno"
-  },
-  {
-   "reason": "непроверенные утверждения",
    "title": "Инвестфонды Intesa Invest потеряли доход из-за депозитов в Alta банке",
    "ts": "2026-11-03T06:15:00+00:00",
    "url": "https://insajder.net/prenosimo/intesa-invest-ulagala-novac-u-alta-banku-investitori-ostaju-bez-zarade-mozda-samo-privremeno"
@@ -57172,6 +57178,12 @@
    "title": "Политики и банкиры требуют расследования ответственности главы NBS в деле Alta банка",
    "ts": "2026-12-06T21:42:24+00:00",
    "url": "https://n1info.rs/vesti/gosti-utiska-treba-istraziti-odgovornost-guvernerke-u-slucaju-alta-banke-postoje-razlozi-da-se-predlozi-njeno-razresenje"
+  },
+  {
+   "reason": "Telegram-канал",
+   "title": "EXPO 2027: три контракта расторгнуты из-за банкротства Alta Banka",
+   "ts": "2026-12-08T09:10:29+00:00",
+   "url": "https://t.me/Serbia/108736"
   }
  ]
 }
