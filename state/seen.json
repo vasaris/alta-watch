@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T11:38:09+00:00",
-    "n": 25724,
+    "n": 25725,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T13:30:42+00:00",
+   "at": "2026-12-10T13:32:29+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T13:31:24+00:00",
-   "elapsed_s": 42,
-   "llm_calls": 1,
+   "at": "2026-12-10T13:32:56+00:00",
+   "elapsed_s": 27,
+   "llm_calls": 0,
    "llm_down": null,
-   "msgs": 1,
+   "msgs": 0,
    "version": "2.1"
   },
   "press": {
@@ -303,7 +303,7 @@
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 25726,
+   "ALTA": 25727,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -2374,6 +2374,16 @@
    "title": "NBS предупредила о поддельных SMS от «AltaPay» с требованиями погасить кредиты Alta",
    "title_src": "NBS upozorila na prevaru SMS poruka za korisnike kredita Alta banke",
    "updated": "2026-11-04T12:34:56+00:00"
+  },
+  "https://forbes.n1info.rs/vesti/nedeljnik-davor-macura-tuzio-nbs-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci": {
+   "first_seen": "2026-12-10T13:32:56+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://n1info.rs/vesti/nedeljnik-davor-macura-tuzio-nbs-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci",
+   "status": "dup",
+   "title": "Nedeljnik: Davor Macura tužio NBS, traži poništaj rešenja o oduzimanju dozvole Alta banci",
+   "title_src": "Nedeljnik: Davor Macura tužio NBS, traži poništaj rešenja o oduzimanju dozvole Alta banci",
+   "updated": "2026-12-10T13:32:56+00:00"
   },
   "https://forbes.n1info.rs/vesti/nova-rs-racun-alta-banke-blokirao-grad-beograd-na-dan-kada-je-banka-ugasena": {
    "first_seen": "2026-11-16T13:56:42+00:00",
