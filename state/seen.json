@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T05:36:36+00:00",
-    "n": 25654,
+    "n": 25655,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T11:09:10+00:00",
+   "at": "2026-12-10T11:10:28+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T11:09:33+00:00",
-   "elapsed_s": 22,
-   "llm_calls": 0,
+   "at": "2026-12-10T11:11:07+00:00",
+   "elapsed_s": 38,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 25656,
+   "ALTA": 25657,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -1868,6 +1868,17 @@
    "title": "Komercijalna banka Skoplje купила Alta banku Bitolj за 13,5 млн евро на аукционе",
    "title_src": "Komercijalna banka Skoplje kupila Alta banku Bitolj za oko 13,5 miliona evra",
    "updated": "2026-12-07T14:23:20+00:00"
+  },
+  "https://beta.rs/content/257449-vlasnik-alta-banke-tuzio-narodnu-banku-srbije-upravnom-sudu": {
+   "first_seen": "2026-12-10T11:11:07+00:00",
+   "kind": "press",
+   "novelty": 0,
+   "posted": false,
+   "relevance": 6,
+   "status": "dup",
+   "title": "Владелец Alta банки подал иск в Административный суд на отмену решения NBS об отзыве лицензии",
+   "title_src": "Vlasnik Alta banke tužio Narodnu banku Srbije Upravnom sudu",
+   "updated": "2026-12-10T11:11:07+00:00"
   },
   "https://bizlife.rs/18-banaka-milijarde-na-racunima-ovako-izgleda-domace-bankarsko-trziste": {
    "first_seen": "2026-11-03T09:33:07+00:00",
