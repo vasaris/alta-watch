@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T05:36:36+00:00",
-    "n": 25602,
+    "n": 25603,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T09:24:16+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-10T09:26:58+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T09:26:43+00:00",
-   "elapsed_s": 146,
-   "llm_calls": 0,
+   "at": "2026-12-10T09:27:38+00:00",
+   "elapsed_s": 40,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 57,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 25604,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 25605,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -348,11 +348,6 @@
   ]
  },
  "recent": [
-  {
-   "text": "Банка Поштанска штедионица выплатила 42,71% застрахованных депозитов Alta в динарах и 40,86% в евро — Конкретные проценты выплаты по состоянию на 20.11.2026: 42,71% в динарах (5,87 млрд), 40,86% в евро (91,23 млн) — Количество и расположение отделений выплаты: 57 по Сербии, 31 в Белграде, специализи",
-   "ts": 1795254409.1182716,
-   "url": "https://insajder.net/prenosimo/postanska-stedionica-isplaceno-vise-od-40-odsto-osiguranih-depozita-alta-banke-u-dinarima-i-evrima"
-  },
   {
    "text": "Alta Leasing вступила в ликвидацию: контракты действуют, кредиторы подают требования в течение 90 дней — Привредный суд Белграда открыл ликвидацию Alta Leasing (дата: 21.11.2026, время: 20:00–20:19). — NBS оценила, что у Alta Leasing достаточно имущества для погашения всех обязательств, поэтому откр",
    "ts": 1795288872.9370356,
@@ -547,6 +542,11 @@
    "text": "Fitch подтвердил позитивный прогноз кредитного рейтинга Сербии; упоминание Alta банка в контексте стабильности сектора — Рейтинговое агентство Fitch сохранило кредитный рейтинг Сербии на уровне BB+ с позитивным прогнозом на повышение (20.11.2026) — Fitch отмечает, что несмотря на отзыв лицензии Alta",
    "ts": 1796621249.2247474,
    "url": "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21921&konverzija=no"
+  },
+  {
+   "text": "Владелец Alta банки подал иск на отмену решения NBS об отзыве лицензии — Дата подачи иска: 10.12.2026 (Административный суд). — Адвокат истца: Nenad Tasić.",
+   "ts": 1796894856.8501773,
+   "url": "https://insajder.net/prenosimo/macura-tuzio-narodnu-banku-srbije-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci"
   }
  ],
  "retry_items": {},
@@ -3125,6 +3125,25 @@
    "title": "Северная Македония: компании могут возобновить зарплатные платежи через Alta банку Битоль",
    "title_src": "Kompanije od danas ponovo mogu da isplaćuju plate preko računa u Alta banci Bitolj",
    "updated": "2026-11-11T16:16:51+00:00"
+  },
+  "https://insajder.net/prenosimo/macura-tuzio-narodnu-banku-srbije-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci": {
+   "first_seen": "2026-12-10T09:27:36+00:00",
+   "hash": "",
+   "kind": "press",
+   "message_id": 382,
+   "novelty": 8,
+   "posted": true,
+   "relevance": 7,
+   "sent_at": "2026-12-10T09:27:36+00:00",
+   "status": "sent",
+   "tags": [
+    "суд",
+    "регулятор",
+    "активы"
+   ],
+   "title": "Владелец Alta банки подал иск на отмену решения NBS об отзыве лицензии",
+   "title_src": "Macura tužio Narodnu banku Srbije, traži poništaj rešenja o oduzimanju dozvole Alta banci",
+   "updated": "2026-12-10T09:27:36+00:00"
   },
   "https://insajder.net/prenosimo/narodna-banka-severne-makedonije-nije-bilo-vecih-transfera-u-i-iz-srbije-preko-alta-banke-bitolj": {
    "first_seen": "2026-11-05T15:09:08+00:00",
@@ -16362,6 +16381,16 @@
    "title": "NBS предупреждает о поддельных SMS от «AltaPay» с требованиями погасить кредиты на счета",
    "title_src": "NBS upozorava na SMS prevare: Građane pozivaju da uplate dugove Alta banci na sumnjive račune",
    "updated": "2026-11-04T11:54:59+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/nedeljnik-davor-macura-tuzio-nbs-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci": {
+   "first_seen": "2026-12-10T09:27:30+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://n1info.rs/vesti/nedeljnik-davor-macura-tuzio-nbs-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci",
+   "status": "dup",
+   "title": "Nedeljnik: Davor Macura tužio NBS, traži poništaj rešenja o oduzimanju dozvole Alta banci",
+   "title_src": "Nedeljnik: Davor Macura tužio NBS, traži poništaj rešenja o oduzimanju dozvole Alta banci",
+   "updated": "2026-12-10T09:27:30+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/neuspeo-i-cetvrti-pokusaj-prodaje-alta-banke-bitolj-ostaju-jos-dva": {
    "first_seen": "2026-12-03T14:40:59+00:00",
