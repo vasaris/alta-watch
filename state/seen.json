@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T11:38:09+00:00",
-    "n": 25678,
+    "n": 25679,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T11:56:19+00:00",
+   "at": "2026-12-10T11:58:57+00:00",
    "dated": 0,
    "files": 0,
    "pages_ok": 0
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T11:58:43+00:00",
-   "elapsed_s": 144,
+   "at": "2026-12-10T12:01:17+00:00",
+   "elapsed_s": 140,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -303,38 +303,16 @@
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 25680,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 25681,
+   "AOD новости": 2,
+   "AOD объявления": 2,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "10.12.2026 11:30",
-    "first": "Иск подан в Административный суд (не Привредный суд)",
-    "important": false,
-    "kind": "press",
-    "outlet": "BIZLife",
-    "tags": [
-     "суд",
-     "регулятор",
-     "активы"
-    ],
-    "title": "Владелец Alta банки подал иск в Административный суд на отмену решения NBS об отзыве лицензии",
-    "title_src": "Davor Macura na sudu protiv NBS: Traži da se vrati dozvola Alta banci",
-    "ts": 1796902240.9534848,
-    "url": "https://bizlife.rs/davor-macura-na-sudu-protiv-nbs-trazi-da-se-vrati-dozvola-alta-banci"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "Банка Поштанска штедионица выплатила более половины застрахованных депозитов Alta — Выплачено 185,384 млн евро (54,52% от всех застрахованных средств) по состоянию на 24.11.2026 20:15 — По евро: 119,73 млн евро (53,63%); по динарам: 7,72 млрд динаров (56,22%)",
-   "ts": 1795594375.718606,
-   "url": "https://insajder.net/prenosimo/banka-postanska-stedionica-isplatila-vise-od-polovine-osiguranih-depozita-alta-banke"
-  },
   {
    "text": "Направление общественного транспорта Ниша потеряло 150 млн динаров на счёте в Alta банке",
    "ts": 1795603839.2531729,
@@ -529,6 +507,11 @@
    "text": "Владелец Alta банки подал иск на отмену решения NBS об отзыве лицензии",
    "ts": 1796895886.3609264,
    "url": "https://www.021.rs/info/biznis-i-ekonomija/464144/davor-macura-tuzio-nbs-zbog-oduzimanja-dozvole-za-rad-alta-banci"
+  },
+  {
+   "text": "Владелец Alta банки подал иск в Административный суд на отмену решения NBS об отзыве лицензии",
+   "ts": 1796904075.6834388,
+   "url": "https://bizlife.rs/davor-macura-na-sudu-protiv-nbs-trazi-da-se-vrati-dozvola-alta-banci"
   }
  ],
  "retry_items": {},
@@ -1938,13 +1921,20 @@
   "https://bizlife.rs/davor-macura-na-sudu-protiv-nbs-trazi-da-se-vrati-dozvola-alta-banci": {
    "first_seen": "2026-12-10T11:30:40+00:00",
    "kind": "press",
+   "message_id": 384,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-10T12:01:15+00:00",
+   "status": "sent",
+   "tags": [
+    "суд",
+    "регулятор",
+    "активы"
+   ],
    "title": "Владелец Alta банки подал иск в Административный суд на отмену решения NBS об отзыве лицензии",
    "title_src": "Davor Macura na sudu protiv NBS: Traži da se vrati dozvola Alta banci",
-   "updated": "2026-12-10T11:30:40+00:00"
+   "updated": "2026-12-10T12:01:15+00:00"
   },
   "https://bizlife.rs/imate-kredit-u-alta-banci-ili-alta-group-u-nbs-objasnjava-sta-dalje": {
    "first_seen": "2026-11-07T08:15:17+00:00",
