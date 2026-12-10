@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T17:39:05+00:00",
-    "n": 25897,
+    "n": 25898,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T19:18:19+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-10T19:20:30+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T19:18:48+00:00",
-   "elapsed_s": 28,
-   "llm_calls": 0,
+   "at": "2026-12-10T19:22:56+00:00",
+   "elapsed_s": 146,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 58,
+   "aod": 0,
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 25899,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 25900,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -313,11 +313,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "Арестованы брат владельца Alta и директор Alta Group; запрет на распоряжение имуществом — Запрет на распоряжение имуществом распространён на Дубравко Макуру (брата владельца) — жилые и деловые здания в Белграде. — Уточнение: запрет на имущество Давора Макуры касается также земли в Земун Поле и Сопот",
-   "ts": 1795620825.1205957,
-   "url": "https://insajder.net/teme/uhapseni-brat-vlasnika-alta-banke-i-direktorka-alta-grupe-dubravku-macuri-zabranjeno-raspoalganje-imovinom"
-  },
   {
    "text": "Прокуратура запретила распоряжение имуществом брата владельца Alta и расширила следствие о хищении 380 млн евро — Запрет на распоряжение имуществом распространён на Дубравко Макуру лично (не только на компании) — Конкретный перечень имущества Дубравко Макуры под запретом: пространство 300 кв.м на Вр",
    "ts": 1795636983.6320946,
@@ -512,6 +507,11 @@
    "text": "Выплата вкладов малолетним: когда нужно разрешение Центра социальной работы — Уточнена процедура для малолетних вкладчиков: обязательное обращение в Банку Поштанска штедионица перед подачей заявления в Центр социальной работы для получения справки о размере средств. — Согласие Центра социальной рабо",
    "ts": 1796928051.6024556,
    "url": "https://n1info.rs/biznis/isplata-osiguranih-depozita-alta-banke-kada-za-maloletno-dete-treba-dozvola-centra-za-socijalni-rad"
+  },
+  {
+   "text": "Выплата вкладов малолетним: нужно разрешение Центра социальной работы при сумме свыше 600 000 динаров — Порог 600 000 динаров для обязательного согласия Центра социальной работы (установлен Министерством труда, занятости и социальной политики) — Обязательное предварительное обращение к Банке Поштанс",
+   "ts": 1796930574.597254,
+   "url": "https://insajder.net/prenosimo/za-isplatu-depozita-alta-banke-maloletnicima-iznad-600000-dinara-potrebna-saglasnost-centra-za-socijalni-rad"
   }
  ],
  "retry_items": {},
@@ -3712,6 +3712,25 @@
    "status": "rejected",
    "title": "Viceguverneri NBS traže od tužilaštva da utvrdi okolnosti oduzimanja licence Alta banci i eventualnu krivičnu odgovornos",
    "updated": "2026-10-31T15:06:13+00:00"
+  },
+  "https://insajder.net/prenosimo/za-isplatu-depozita-alta-banke-maloletnicima-iznad-600000-dinara-potrebna-saglasnost-centra-za-socijalni-rad": {
+   "first_seen": "2026-12-10T19:22:54+00:00",
+   "hash": "",
+   "kind": "press",
+   "message_id": 389,
+   "novelty": 7,
+   "posted": true,
+   "relevance": 8,
+   "sent_at": "2026-12-10T19:22:54+00:00",
+   "status": "sent",
+   "tags": [
+    "выплаты",
+    "клиенты",
+    "сроки"
+   ],
+   "title": "Выплата вкладов малолетним: нужно разрешение Центра социальной работы при сумме свыше 600 000 динаров",
+   "title_src": "Za isplatu depozita Alta banke maloletnicima iznad 600.000 dinara potrebna saglasnost Centra za socijalni rad",
+   "updated": "2026-12-10T19:22:54+00:00"
   },
   "https://insajder.net/prenosimo/zakazivanje-termina-za-isplatu-depozita-klijentima-alta-banke-od-1211-na-portalu-banke-postanska-stedionica": {
    "first_seen": "2026-11-10T14:33:02+00:00",
