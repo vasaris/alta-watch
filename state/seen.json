@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T05:36:36+00:00",
-    "n": 25597,
+    "n": 25598,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T09:14:48+00:00",
+   "at": "2026-12-10T09:16:19+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T09:15:09+00:00",
-   "elapsed_s": 21,
-   "llm_calls": 0,
+   "at": "2026-12-10T09:16:46+00:00",
+   "elapsed_s": 27,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 25599,
+   "ALTA": 25600,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -7362,6 +7362,18 @@
    "title": "Завершение канализационной сети в Баймоке и на Палиће",
    "title_src": "BIRN: Firma brata vlasnika Alta banke kupila vilu na Dedinju kreditom te banke",
    "updated": "2026-11-13T13:14:36+00:00"
+  },
+  "https://novaekonomija.rs/vesti-iz-zemlje/davor-macura-tuzio-nbs-trazi-ponistavanje-resenja-o-oduzimanju-dozvole-za-rad": {
+   "first_seen": "2026-12-10T09:16:46+00:00",
+   "kind": "press",
+   "novelty": 0,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 0,
+   "status": "rejected",
+   "title": "Технологический форум Gitex в Белграде",
+   "title_src": "Davor Macura tužio NBS, traži poništavanje rešenja o oduzimanju dozvole za rad",
+   "updated": "2026-12-10T09:16:46+00:00"
   },
   "https://novaekonomija.rs/vesti-iz-zemlje/deponenti-alta-banke-mogu-podneti-reklamaciju-u-vezi-sa-isplatom-osiguranih-depozita": {
    "first_seen": "2026-11-19T10:51:53+00:00",
