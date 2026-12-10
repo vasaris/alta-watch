@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T11:38:09+00:00",
-    "n": 25776,
+    "n": 25777,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T15:14:20+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-10T15:16:19+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T15:14:47+00:00",
-   "elapsed_s": 27,
-   "llm_calls": 0,
+   "at": "2026-12-10T15:18:52+00:00",
+   "elapsed_s": 152,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 58,
+   "aod": 0,
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 25778,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 25779,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -5024,6 +5024,18 @@
     "клиенты"
    ],
    "title": "(VIDEO) Redovi ispred ekspoziture Alta banke u Novom Sadu"
+  },
+  "https://n1info.rs/biznis/zavrsena-promena-vlasnistva-nad-alta-bankom-bitolj-od-ponedeljka-redovno-radi": {
+   "first_seen": "2026-12-10T15:18:52+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Alta banka Bitolj сменила владельца: Komercijalna banka Skoplje купила 95,3% акций, банк возобновляет работу с 14 декабр",
+   "title_src": "Završena promena vlasništva nad Alta bankom Bitolj, od ponedeljka redovno radi",
+   "updated": "2026-12-10T15:18:52+00:00"
   },
   "https://n1info.rs/blokirani-racuni-alta-group-davora-macure": {
    "first_seen": "2026-11-18T10:18:29+00:00",
