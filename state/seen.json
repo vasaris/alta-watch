@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T11:38:09+00:00",
-    "n": 25756,
+    "n": 25757,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T14:34:20+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-10T14:36:22+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T14:34:53+00:00",
-   "elapsed_s": 33,
-   "llm_calls": 0,
+   "at": "2026-12-10T14:38:52+00:00",
+   "elapsed_s": 150,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 25758,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 25759,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -1879,6 +1879,17 @@
    "title": "Владелец Alta банки подал иск в Административный суд на отмену решения NBS об отзыве лицензии",
    "title_src": "Vlasnik Alta banke tužio Narodnu banku Srbije Upravnom sudu",
    "updated": "2026-12-10T11:11:07+00:00"
+  },
+  "https://beta.rs/content/257465-ekonomisti-jorgovanku-tabakovic-ne-smenjivati-pre-istrage-o-alta-banci": {
+   "first_seen": "2026-12-10T14:38:52+00:00",
+   "kind": "press",
+   "novelty": 3,
+   "posted": false,
+   "relevance": 5,
+   "status": "dup",
+   "title": "Экономисты: губернатора NBS Табаковић не следует отстранять до завершения расследования о Alta банке",
+   "title_src": "Ekonomisti: Jorgovanku Tabaković ne smenjivati pre istrage o Alta banci",
+   "updated": "2026-12-10T14:38:52+00:00"
   },
   "https://bizlife.rs/18-banaka-milijarde-na-racunima-ovako-izgleda-domace-bankarsko-trziste": {
    "first_seen": "2026-11-03T09:33:07+00:00",
