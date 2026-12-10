@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T11:38:09+00:00",
-    "n": 25760,
+    "n": 25761,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T14:43:19+00:00",
+   "at": "2026-12-10T14:44:14+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T14:43:53+00:00",
+   "at": "2026-12-10T14:44:49+00:00",
    "elapsed_s": 34,
-   "llm_calls": 0,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -303,7 +303,7 @@
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 25762,
+   "ALTA": 25763,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -313,11 +313,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "Студенческое движение требует от регуляторов отчёта о сохранности документации Alta банки",
-   "ts": 1795608662.0657866,
-   "url": "https://www.rts.rs/vesti/ekonomija/6092173/studenti-pokret-alta-banka-.html"
-  },
   {
    "text": "Арестованы брат владельца и директор Alta Group; следствие о хищении 390 млн евро из сейфа — Арест Дубравко Макуры и Татьяны Бундало (25.11.2026) — Полицейское задержание на 48 часов; допрос Дубравко Макуры в Прокуратуре по организованной преступности",
    "ts": 1795616211.0768492,
@@ -512,6 +507,11 @@
    "text": "Административный суд Белграда открыл три дела по исковым заявлениям Alta Группы против решений NBS — Административный суд открыл три дела по исковым заявлениям Alta Группы против решений NBS (дата открытия дел: 10.12.2026). — Адвокат истца — Ненад Тасић.",
    "ts": 1796909483.232699,
    "url": "https://n1info.rs/biznis/upravni-sud-za-n1-formirana-tri-predmeta-po-tuzbama-alta-grupe-protiv-resenja-nbs"
+  },
+  {
+   "text": "Административный суд открыл три дела по исковым заявлениям Alta Группы против решений NBS — Административный суд открыл три дела по исковым заявлениям Alta Группы против NBS (дата открытия: 10.12.2026). — Три решения NBS, оспариваемые в суде: два от 30 октября (отзыв лицензии банке и обменному пункт",
+   "ts": 1796913887.9765625,
+   "url": "https://forbes.n1info.rs/vesti/upravni-sud-formirana-tri-predmeta-po-tuzbana-alta-grupe-protiv-resenja-nbs"
   }
  ],
  "retry_items": {},
@@ -2523,6 +2523,26 @@
     "банки"
    ],
    "title": "Udruženje banaka Srbije: Slučaj Alta banke ne utiče na poslovanje ostalih banaka u Srbiji"
+  },
+  "https://forbes.n1info.rs/vesti/upravni-sud-formirana-tri-predmeta-po-tuzbana-alta-grupe-protiv-resenja-nbs": {
+   "first_seen": "2026-12-10T14:44:47+00:00",
+   "hash": "",
+   "kind": "press",
+   "message_id": 386,
+   "novelty": 8,
+   "posted": true,
+   "relevance": 7,
+   "sent_at": "2026-12-10T14:44:47+00:00",
+   "status": "sent",
+   "tags": [
+    "суд",
+    "регулятор",
+    "активы",
+    "банки"
+   ],
+   "title": "Административный суд открыл три дела по исковым заявлениям Alta Группы против решений NBS",
+   "title_src": "Upravni sud: Formirana tri predmeta po tužbana Alta grupe protiv rešenja NBS",
+   "updated": "2026-12-10T14:44:47+00:00"
   },
   "https://insajder.net/ekonomija/finansijski-forenzicar-za-insajder-sve-ce-biti-jasno-kada-utvrdimo-sta-se-desavalo-u-dva-sata-i-14-minuta-ujutru-kada-je-nbs-oduzela-licencu-alta-banci-video": {
    "first_seen": "2026-11-28T17:03:58+00:00",
