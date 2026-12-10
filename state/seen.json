@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T05:36:36+00:00",
-    "n": 25610,
+    "n": 25611,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T09:40:27+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-10T09:42:19+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T09:40:58+00:00",
-   "elapsed_s": 30,
+   "at": "2026-12-10T09:44:47+00:00",
+   "elapsed_s": 148,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -299,65 +299,20 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 25612,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 25613,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "10.12.2026 09:12",
-    "first": "Davor Macura подал иск в Административный суд на отмену решения NBS об отзыве лицензии (дата подачи: 10.12.2026 или ранее).",
-    "important": false,
-    "kind": "press",
-    "outlet": "N1",
-    "tags": [
-     "суд",
-     "регулятор",
-     "активы",
-     "выплаты"
-    ],
-    "title": "Владелец Alta банки Дaвор Мачура подал иск в суд на отмену решения NBS об отзыве лицензии",
-    "title_src": "Nedeljnik: Davor Macura tužio NBS, traži poništaj rešenja o oduzimanju dozvole Alta banci",
-    "ts": 1796894076.6873376,
-    "url": "https://n1info.rs/vesti/nedeljnik-davor-macura-tuzio-nbs-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci"
-   },
-   {
-    "date": "10.12.2026 09:15",
-    "first": "Davor Macura подал иск в Административный суд на отмену решения NBS об отзыве лицензии (дата подачи: 10.12.2026)",
-    "important": false,
-    "kind": "press",
-    "outlet": "021.rs",
-    "tags": [
-     "суд",
-     "регулятор",
-     "выплаты",
-     "активы"
-    ],
-    "title": "Владелец Alta банки подал иск на отмену решения NBS об отзыве лицензии",
-    "title_src": "Davor Macura tužio NBS zbog oduzimanja dozvole za rad Alta banci",
-    "ts": 1796894339.917762,
-    "url": "https://www.021.rs/info/biznis-i-ekonomija/464144/davor-macura-tuzio-nbs-zbog-oduzimanja-dozvole-za-rad-alta-banci"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "Alta Leasing вступила в ликвидацию: контракты действуют, кредиторы подают требования в течение 90 дней — Привредный суд Белграда открыл ликвидацию Alta Leasing (дата: 21.11.2026, время: 20:00–20:19). — NBS оценила, что у Alta Leasing достаточно имущества для погашения всех обязательств, поэтому откр",
-   "ts": 1795288872.9370356,
-   "url": "https://www.rts.rs/vesti/ekonomija/6089340/alta-lizing-u-likvidaciji-ugovori-ostaju---sta-to-znaci-za-klijente.html"
-  },
-  {
-   "text": "Банка Поштанска штедионица выплатила вкладчикам ALTA 43,58% застрахованных средств — Конкретный размер выплат на 21.11.2026: 148,19 млн евро (43,58% от общей суммы) — Разбивка по валютам: 6,1 млрд динаров (44,63%) и 96 млн евро (43,03%)",
-   "ts": 1795358988.2545679,
-   "url": "https://insajder.net/prenosimo/banka-postanska-stedionica-deponentima-alta-banke-isplaceno-4358-odsto-od-ukupnog-iznosa"
-  },
   {
    "text": "Банка Поштанска штедионица выплатила более половины застрахованных депозитов Alta — Выплачено 185,384 млн евро (54,52% от всех застрахованных средств) по состоянию на 24.11.2026 20:15 — По евро: 119,73 млн евро (53,63%); по динарам: 7,72 млрд динаров (56,22%)",
    "ts": 1795594375.718606,
@@ -547,6 +502,16 @@
    "text": "Владелец Alta банки подал иск на отмену решения NBS об отзыве лицензии — Дата подачи иска: 10.12.2026 (Административный суд). — Адвокат истца: Nenad Tasić.",
    "ts": 1796894856.8501773,
    "url": "https://insajder.net/prenosimo/macura-tuzio-narodnu-banku-srbije-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci"
+  },
+  {
+   "text": "Владелец Alta банки Дaвор Мачура подал иск в суд на отмену решения NBS об отзыве лицензии",
+   "ts": 1796895886.3608902,
+   "url": "https://n1info.rs/vesti/nedeljnik-davor-macura-tuzio-nbs-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci"
+  },
+  {
+   "text": "Владелец Alta банки подал иск на отмену решения NBS об отзыве лицензии",
+   "ts": 1796895886.3609264,
+   "url": "https://www.021.rs/info/biznis-i-ekonomija/464144/davor-macura-tuzio-nbs-zbog-oduzimanja-dozvole-za-rad-alta-banci"
   }
  ],
  "retry_items": {},
@@ -5541,13 +5506,21 @@
   "https://n1info.rs/vesti/nedeljnik-davor-macura-tuzio-nbs-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci": {
    "first_seen": "2026-12-10T09:14:36+00:00",
    "kind": "press",
+   "message_id": 383,
    "novelty": 8,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-10T09:44:46+00:00",
+   "status": "sent",
+   "tags": [
+    "суд",
+    "регулятор",
+    "активы",
+    "выплаты"
+   ],
    "title": "Владелец Alta банки Дaвор Мачура подал иск в суд на отмену решения NBS об отзыве лицензии",
    "title_src": "Nedeljnik: Davor Macura tužio NBS, traži poništaj rešenja o oduzimanju dozvole Alta banci",
-   "updated": "2026-12-10T09:14:36+00:00"
+   "updated": "2026-12-10T09:44:46+00:00"
   },
   "https://n1info.rs/vesti/novars-uhapsen-vlasnik-alte-banke-davor-macura": {
    "first_seen": "2026-11-02T11:04:36+00:00",
@@ -10869,13 +10842,21 @@
   "https://www.021.rs/info/biznis-i-ekonomija/464144/davor-macura-tuzio-nbs-zbog-oduzimanja-dozvole-za-rad-alta-banci": {
    "first_seen": "2026-12-10T09:18:59+00:00",
    "kind": "press",
+   "message_id": 383,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-10T09:44:46+00:00",
+   "status": "sent",
+   "tags": [
+    "суд",
+    "регулятор",
+    "выплаты",
+    "активы"
+   ],
    "title": "Владелец Alta банки подал иск на отмену решения NBS об отзыве лицензии",
    "title_src": "Davor Macura tužio NBS zbog oduzimanja dozvole za rad Alta banci",
-   "updated": "2026-12-10T09:18:59+00:00"
+   "updated": "2026-12-10T09:44:46+00:00"
   },
   "https://www.021.rs/info/region-i-svet/461036/kompanije-od-danas-ponovo-mogu-da-isplacuju-plate-preko-racuna-u-alta-banci-bitolj": {
    "first_seen": "2026-11-11T16:39:34+00:00",
