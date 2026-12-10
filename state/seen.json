@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T11:38:09+00:00",
-    "n": 25758,
+    "n": 25759,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T14:39:08+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-10T14:40:32+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T14:39:49+00:00",
-   "elapsed_s": 40,
-   "llm_calls": 0,
+   "at": "2026-12-10T14:43:02+00:00",
+   "elapsed_s": 149,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 25760,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 25761,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -15496,6 +15496,17 @@
    "title": "Были ли закрытие Alta банки намеренным? Вопросы о скорости банкротства и сохранности документов",
    "title_src": "Da li je Alta banka naprečac gurnuta u bankrot da bi se zameli tragovi?",
    "updated": "2026-11-25T18:08:51+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/alta-banka-guvernerka-tabakovic": {
+   "first_seen": "2026-12-10T14:43:02+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "relevance": 5,
+   "status": "dup",
+   "title": "Экономисты: губернатора NBS Табаковић не следует отстранять до выяснения виновных в деле Alta банки",
+   "title_src": "Ekonomisti: Guvernerku Tabaković ne smenjivati pre pronalaska krivca za dešavanja u Alta banci",
+   "updated": "2026-12-10T14:43:02+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/alta-banka-isplata-osiguranih-depozita-pocinje-u-ponedeljak": {
    "first_seen": "2026-10-31T11:20:40+00:00",
