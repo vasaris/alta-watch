@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T11:38:09+00:00",
-    "n": 25762,
+    "n": 25763,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T14:46:16+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-10T14:48:20+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T14:46:38+00:00",
-   "elapsed_s": 21,
-   "llm_calls": 0,
+   "at": "2026-12-10T14:50:52+00:00",
+   "elapsed_s": 152,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 25764,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 25765,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -1890,6 +1890,18 @@
    "title": "Экономисты: губернатора NBS Табаковић не следует отстранять до завершения расследования о Alta банке",
    "title_src": "Ekonomisti: Jorgovanku Tabaković ne smenjivati pre istrage o Alta banci",
    "updated": "2026-12-10T14:38:52+00:00"
+  },
+  "https://beta.rs/content/257468-zavrsena-promena-vlasnistva-nad-alta-bankom-bitolj-od-ponedeljka-normalno-radi": {
+   "first_seen": "2026-12-10T14:50:52+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Alta banka Bitolj продана Komercijalna banka Skoplje; с 14 декабря возобновляет обычную работу",
+   "title_src": "Završena promena vlasništva nad Alta bankom Bitolj, od ponedeljka normalno radi",
+   "updated": "2026-12-10T14:50:52+00:00"
   },
   "https://bizlife.rs/18-banaka-milijarde-na-racunima-ovako-izgleda-domace-bankarsko-trziste": {
    "first_seen": "2026-11-03T09:33:07+00:00",
@@ -16991,6 +17003,16 @@
    "title": "Udovički o Alta banci: Ovo se ne bi desilo da je neko pošteno radio, NBS morala da pojača nadzor",
    "title_src": "Udovički o Alta banci: Ovo se ne bi desilo da je neko pošteno radio, NBS morala da pojača nadzor",
    "updated": "2026-11-01T09:06:37+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/upravni-sud-formirana-tri-predmeta-po-tuzbama-alta-grupe-protiv-resenja-nbs": {
+   "first_seen": "2026-12-10T14:50:44+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://n1info.rs/biznis/upravni-sud-za-n1-formirana-tri-predmeta-po-tuzbama-alta-grupe-protiv-resenja-nbs",
+   "status": "dup",
+   "title": "Upravni sud: Formirana tri predmeta po tužbama Alta grupe protiv rešenja NBS",
+   "title_src": "Upravni sud: Formirana tri predmeta po tužbama Alta grupe protiv rešenja NBS",
+   "updated": "2026-12-10T14:50:44+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/viceguverneri-nbs-pozvali-tuzilastvo-da-ispita-okolnosti-zbog-kojih-je-oduzeta-dozvola-za-rad-alta-banci": {
    "first_seen": "2026-10-31T11:42:13+00:00",
