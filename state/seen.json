@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T05:36:36+00:00",
-    "n": 25595,
+    "n": 25596,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T09:10:28+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-10T09:12:16+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T09:10:50+00:00",
-   "elapsed_s": 21,
-   "llm_calls": 0,
+   "at": "2026-12-10T09:14:36+00:00",
+   "elapsed_s": 140,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -299,18 +299,36 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 25597,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 25598,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
  "pending": {
-  "press": []
+  "press": [
+   {
+    "date": "10.12.2026 09:12",
+    "first": "Davor Macura подал иск в Административный суд на отмену решения NBS об отзыве лицензии (дата подачи: 10.12.2026 или ранее).",
+    "important": false,
+    "kind": "press",
+    "outlet": "N1",
+    "tags": [
+     "суд",
+     "регулятор",
+     "активы",
+     "выплаты"
+    ],
+    "title": "Владелец Alta банки Дaвор Мачура подал иск в суд на отмену решения NBS об отзыве лицензии",
+    "title_src": "Nedeljnik: Davor Macura tužio NBS, traži poništaj rešenja o oduzimanju dozvole Alta banci",
+    "ts": 1796894076.6873376,
+    "url": "https://n1info.rs/vesti/nedeljnik-davor-macura-tuzio-nbs-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci"
+   }
+  ]
  },
  "recent": [
   {
@@ -5483,6 +5501,17 @@
    "title": "NBS предупреждает о поддельных SMS с требованиями погасить кредиты Alta на счета Банки Поштанске штедионице",
    "title_src": "NBS upozorava na SMS prevaru: U lažnim porukama   ljudima traže uplatu kredita Alta banke na račune Poštanske štedionice",
    "updated": "2026-11-04T11:58:39+00:00"
+  },
+  "https://n1info.rs/vesti/nedeljnik-davor-macura-tuzio-nbs-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci": {
+   "first_seen": "2026-12-10T09:14:36+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "relevance": 6,
+   "status": "pending",
+   "title": "Владелец Alta банки Дaвор Мачура подал иск в суд на отмену решения NBS об отзыве лицензии",
+   "title_src": "Nedeljnik: Davor Macura tužio NBS, traži poništaj rešenja o oduzimanju dozvole Alta banci",
+   "updated": "2026-12-10T09:14:36+00:00"
   },
   "https://n1info.rs/vesti/novars-uhapsen-vlasnik-alte-banke-davor-macura": {
    "first_seen": "2026-11-02T11:04:36+00:00",
