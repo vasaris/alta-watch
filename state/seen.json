@@ -264,20 +264,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T05:36:36+00:00",
-    "n": 25599,
+    "n": 25600,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T09:18:19+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-10T09:20:27+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T09:18:59+00:00",
-   "elapsed_s": 41,
+   "at": "2026-12-10T09:22:56+00:00",
+   "elapsed_s": 148,
    "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
@@ -299,13 +299,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 57,
+   "aod": 0,
    "nbs": 35
   },
   "src_fail": {
-   "ALTA": 25601,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 25602,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -5867,6 +5867,16 @@
    "title_src": "Ćulibrk u \"Utisku nedelje\": Javnost treba da zna ko je sve od ljudi bliskih bivšem režimu od 26. do 30. oktobra podizao novac iz Alta banke i iznosio ga napolje",
    "updated": "2026-12-06T22:14:47+00:00"
   },
+  "https://nova.rs/vesti/biznis/davor-macura-tuzio-nbs-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci": {
+   "first_seen": "2026-12-10T09:22:50+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://n1info.rs/vesti/nedeljnik-davor-macura-tuzio-nbs-trazi-ponistaj-resenja-o-oduzimanju-dozvole-alta-banci",
+   "status": "dup",
+   "title": "Davor Macura tužio NBS: Traži poništaj rešenja o oduzimanju dozvole Alta banci",
+   "title_src": "Davor Macura tužio NBS: Traži poništaj rešenja o oduzimanju dozvole Alta banci",
+   "updated": "2026-12-10T09:22:50+00:00"
+  },
   "https://nova.rs/vesti/biznis/deponenti-alta-banke-ce-biti-isplaceni-preko-banke-postanska-stedionica": {
    "first_seen": "2026-11-03T17:48:50+00:00",
    "kind": "press",
@@ -9508,6 +9518,18 @@
    "title": "Вкладчики Alta требуют от NBS обязать банки открывать счета иностранцам",
    "title_src": "📰 Вкладчики банка Alta требуют от НБС решить вопрос открытия счетов иностранцам Уже и сербские СМИ пишут о проблемах открытия счетов в банках страны. В частности, Danas сделал материал о том, что инициативная группа…",
    "updated": "2026-12-03T15:52:53+00:00"
+  },
+  "https://t.me/novisadaily/20885": {
+   "first_seen": "2026-12-10T09:22:56+00:00",
+   "kind": "telegram",
+   "novelty": 7,
+   "posted": false,
+   "reason": "непроверенные утверждения",
+   "relevance": 6,
+   "status": "signal",
+   "title": "Владелец Alta банки подал иск об отмене решения NBS об отзыве лицензии",
+   "title_src": "📰 Владелец \"Алта Банка\" Давор Мацура подал иск об отмене решения НБС о лишении банка лицензии Адвокат Мацуры Ненад Тасич сообщил , что если суд удовлетворит иск, решение о начале процедуры банкротства \"Алта Банка\" будет…",
+   "updated": "2026-12-10T09:22:56+00:00"
   },
   "https://t.me/novostiserbii/17226": {
    "first_seen": "2026-10-31T11:31:11+00:00",
@@ -57065,12 +57087,6 @@
  "signals": [
   {
    "reason": "непроверенные утверждения",
-   "title": "Инвестфонды Intesa Invest потеряли доход из-за депозитов в Alta банке",
-   "ts": "2026-11-03T06:15:00+00:00",
-   "url": "https://insajder.net/prenosimo/intesa-invest-ulagala-novac-u-alta-banku-investitori-ostaju-bez-zarade-mozda-samo-privremeno"
-  },
-  {
-   "reason": "непроверенные утверждения",
    "title": "Intesa Invest потеряла доход от вкладов в Alta banku; основной капитал инвесторов не под угрозой",
    "ts": "2026-11-03T06:34:14+00:00",
    "url": "https://nova.rs/vesti/biznis/intesa-invest-ulagala-novac-u-alta-banku-investitori-ostaju-bez-zarade-mozda-samo-privremeno"
@@ -57362,6 +57378,12 @@
    "title": "EXPO 2027: три контракта расторгнуты из-за банкротства Alta Banka",
    "ts": "2026-12-08T09:10:29+00:00",
    "url": "https://t.me/Serbia/108736"
+  },
+  {
+   "reason": "непроверенные утверждения",
+   "title": "Владелец Alta банки подал иск об отмене решения NBS об отзыве лицензии",
+   "ts": "2026-12-10T09:20:27+00:00",
+   "url": "https://t.me/novisadaily/20885"
   }
  ]
 }
