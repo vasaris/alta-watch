@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-10T11:38:09+00:00",
-    "n": 25766,
+    "n": 25767,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-10T14:54:15+00:00",
+   "at": "2026-12-10T14:56:16+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-10",
   "last_run": {
-   "at": "2026-12-10T14:54:39+00:00",
-   "elapsed_s": 23,
-   "llm_calls": 0,
+   "at": "2026-12-10T14:56:57+00:00",
+   "elapsed_s": 40,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 25768,
+   "ALTA": 25769,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -4221,6 +4221,17 @@
    "title": "DW: закрытие Alta особенно ударило по русским предпринимателям в Сербии",
    "title_src": "DW: Gašenje Alte posebno pogodilo Ruse u Srbiji",
    "updated": "2026-11-06T15:34:35+00:00"
+  },
+  "https://n1info.rs/biznis/ekonomisti-guvernerku-tabakovic-ne-treba-smenjivati-dok-tuzilastvo-ne-proveri-sta-se-dogadjalo-u-alta-banci-i-ima-li-krivicnog-dela": {
+   "first_seen": "2026-12-10T14:56:57+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "relevance": 3,
+   "status": "dup",
+   "title": "Экономисты: губернатора NBS не следует отстранять до проверки прокуратурой обстоятельств в Alta банке",
+   "title_src": "Ekonomisti: Guvernerku Tabaković ne treba smenjivati dok tužilaštvo ne proveri šta se događalo u Alta banci i ima li krivičnog dela",
+   "updated": "2026-12-10T14:56:57+00:00"
   },
   "https://n1info.rs/biznis/eps-sva-placanja-racuna-za-struju-preko-alta-banke-uredno-su-evidentirana": {
    "first_seen": "2026-11-05T18:58:33+00:00",
