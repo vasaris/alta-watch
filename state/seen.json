@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-11T17:42:16+00:00",
-    "n": 26576,
+    "n": 26577,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-11T18:00:46+00:00",
+   "at": "2026-12-11T18:02:17+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-11",
   "last_run": {
-   "at": "2026-12-11T18:01:14+00:00",
-   "elapsed_s": 28,
-   "llm_calls": 0,
+   "at": "2026-12-11T18:02:53+00:00",
+   "elapsed_s": 36,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 26578,
+   "ALTA": 26579,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -15411,6 +15411,18 @@
    "title": "Владелец Alta banke Давор Макура задержан по подозрению в хищении ~380 млн евро",
    "title_src": "Vlasnik Alta banke Davor Macura priveden, sumnjiči se za proneveru više od 380 miliona evra",
    "updated": "2026-11-02T16:47:02+00:00"
+  },
+  "https://www.danas.rs/dijalog/licni-stavovi/treba-nam-dobra-vlada-makar-bila-izabrana-poslednjeg-dana": {
+   "first_seen": "2026-12-11T18:02:53+00:00",
+   "kind": "press",
+   "novelty": 0,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 1,
+   "status": "rejected",
+   "title": "Нужна хорошая власть, даже если её выберут в последний день срока",
+   "title_src": "Treba nam dobra vlada, makar bila izabrana poslednjeg dana",
+   "updated": "2026-12-11T18:02:53+00:00"
   },
   "https://www.danas.rs/sport/kk-crvena-zvezda-alta-banka-saradnja": {
    "first_seen": "2026-11-02T17:24:56+00:00",
