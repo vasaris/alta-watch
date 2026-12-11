@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-11T05:41:39+00:00",
-    "n": 26364,
+    "n": 26365,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-11T10:58:29+00:00",
+   "at": "2026-12-11T11:00:59+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-11",
   "last_run": {
-   "at": "2026-12-11T10:59:02+00:00",
-   "elapsed_s": 33,
+   "at": "2026-12-11T11:01:39+00:00",
+   "elapsed_s": 40,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -303,39 +303,16 @@
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 26366,
+   "ALTA": 26367,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "11.12.2026 10:26",
-    "first": "EPS имел депозит 196 млн динаров в Alta банке на дату отзыва лицензии (17.11.2026)",
-    "important": false,
-    "kind": "press",
-    "outlet": "021.rs",
-    "tags": [
-     "активы",
-     "требования",
-     "выплаты",
-     "клиенты"
-    ],
-    "title": "EPS имел 196 млн динаров на счёте в Alta банке на момент отзыва лицензии",
-    "title_src": "EPS-u u Alta banci ostalo 196 miliona dinara u trenutku oduzimanja dozvole za rad",
-    "ts": 1796984950.9032037,
-    "url": "https://www.021.rs/info/biznis-i-ekonomija/464263/eps-u-u-alta-banci-ostalo-196-miliona-dinara-u-trenutku-oduzimanja-dozvole-za-rad"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "Прокуратура запретила распоряжение имуществом брата владельца Alta и расширила следствие о хищении 380 млн евро — Запрет на распоряжение имуществом распространён на Дубравко Макуру лично (не только на компании) — Конкретный перечень имущества Дубравко Макуры под запретом: пространство 300 кв.м на Вр",
-   "ts": 1795636983.6320946,
-   "url": "https://insajder.net/teme/dubravku-macuri-zabranjeno-raspolaganje-imovinom-poslovni-prostor-od-300-kvadrata-na-vracaru-zgrada-od-925-kvadrata-u-zelezniku-i-stambeno-poslovni-objekat-u-zemunu"
-  },
   {
    "text": "NBS наложила проверку наличности за 3 дня до отзыва лицензии Alta; документ раскрывает хронологию надзора — NBS приказала Alta проверить наличность за 3 дня до отзыва лицензии (17 октября) и снизить её в два этапа (12 и 17 рабочих дней). — Решение об отзыве лицензии (30 октября) основано исключитель",
    "ts": 1795675616.7440836,
@@ -530,6 +507,11 @@
    "text": "Выплата вкладов малолетним: нужно разрешение Центра социальной работы при сумме свыше 600 000 динаров — Порог 600 000 динаров для обязательного согласия Центра социальной работы (установлен Министерством труда, занятости и социальной политики) — Обязательное предварительное обращение к Банке Поштанс",
    "ts": 1796930574.597254,
    "url": "https://insajder.net/prenosimo/za-isplatu-depozita-alta-banke-maloletnicima-iznad-600000-dinara-potrebna-saglasnost-centra-za-socijalni-rad"
+  },
+  {
+   "text": "EPS имел 196 млн динаров на счёте в Alta банке на момент отзыва лицензии",
+   "ts": 1796986898.2704399,
+   "url": "https://www.021.rs/info/biznis-i-ekonomija/464263/eps-u-u-alta-banci-ostalo-196-miliona-dinara-u-trenutku-oduzimanja-dozvole-za-rad"
   }
  ],
  "retry_items": {},
@@ -11139,13 +11121,21 @@
   "https://www.021.rs/info/biznis-i-ekonomija/464263/eps-u-u-alta-banci-ostalo-196-miliona-dinara-u-trenutku-oduzimanja-dozvole-za-rad": {
    "first_seen": "2026-12-11T10:29:10+00:00",
    "kind": "press",
+   "message_id": 390,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-11T11:01:38+00:00",
+   "status": "sent",
+   "tags": [
+    "активы",
+    "требования",
+    "выплаты",
+    "клиенты"
+   ],
    "title": "EPS имел 196 млн динаров на счёте в Alta банке на момент отзыва лицензии",
    "title_src": "EPS-u u Alta banci ostalo 196 miliona dinara u trenutku oduzimanja dozvole za rad",
-   "updated": "2026-12-11T10:29:10+00:00"
+   "updated": "2026-12-11T11:01:38+00:00"
   },
   "https://www.021.rs/info/region-i-svet/461036/kompanije-od-danas-ponovo-mogu-da-isplacuju-plate-preko-racuna-u-alta-banci-bitolj": {
    "first_seen": "2026-11-11T16:39:34+00:00",
