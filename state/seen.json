@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-11T05:41:39+00:00",
-    "n": 26348,
+    "n": 26349,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-11T10:24:16+00:00",
+   "at": "2026-12-11T10:26:51+00:00",
    "dated": 0,
    "files": 0,
    "pages_ok": 0
   },
   "daily_report_date": "2026-12-11",
   "last_run": {
-   "at": "2026-12-11T10:26:37+00:00",
-   "elapsed_s": 141,
-   "llm_calls": 0,
+   "at": "2026-12-11T10:29:10+00:00",
+   "elapsed_s": 139,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,14 +303,32 @@
    "nbs": 36
   },
   "src_fail": {
-   "ALTA": 26350,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 26351,
+   "AOD новости": 2,
+   "AOD объявления": 2,
    "NBS": 0
   }
  },
  "pending": {
-  "press": []
+  "press": [
+   {
+    "date": "11.12.2026 10:26",
+    "first": "EPS имел депозит 196 млн динаров в Alta банке на дату отзыва лицензии (17.11.2026)",
+    "important": false,
+    "kind": "press",
+    "outlet": "021.rs",
+    "tags": [
+     "активы",
+     "требования",
+     "выплаты",
+     "клиенты"
+    ],
+    "title": "EPS имел 196 млн динаров на счёте в Alta банке на момент отзыва лицензии",
+    "title_src": "EPS-u u Alta banci ostalo 196 miliona dinara u trenutku oduzimanja dozvole za rad",
+    "ts": 1796984950.9032037,
+    "url": "https://www.021.rs/info/biznis-i-ekonomija/464263/eps-u-u-alta-banci-ostalo-196-miliona-dinara-u-trenutku-oduzimanja-dozvole-za-rad"
+   }
+  ]
  },
  "recent": [
   {
@@ -11117,6 +11135,17 @@
    "title": "Экономисты: не смещать Табаковича до выяснения ответственности за крах Alta банки",
    "title_src": "Ekonomisti: Ne smenjivati Tabaković dok se ne utvrdi odgovornost za propast Alta banke",
    "updated": "2026-12-10T16:17:02+00:00"
+  },
+  "https://www.021.rs/info/biznis-i-ekonomija/464263/eps-u-u-alta-banci-ostalo-196-miliona-dinara-u-trenutku-oduzimanja-dozvole-za-rad": {
+   "first_seen": "2026-12-11T10:29:10+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "relevance": 6,
+   "status": "pending",
+   "title": "EPS имел 196 млн динаров на счёте в Alta банке на момент отзыва лицензии",
+   "title_src": "EPS-u u Alta banci ostalo 196 miliona dinara u trenutku oduzimanja dozvole za rad",
+   "updated": "2026-12-11T10:29:10+00:00"
   },
   "https://www.021.rs/info/region-i-svet/461036/kompanije-od-danas-ponovo-mogu-da-isplacuju-plate-preko-racuna-u-alta-banci-bitolj": {
    "first_seen": "2026-11-11T16:39:34+00:00",
