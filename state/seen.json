@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-11T17:42:16+00:00",
-    "n": 26668,
+    "n": 26669,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-11T21:04:19+00:00",
+   "at": "2026-12-11T21:06:19+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-11",
   "last_run": {
-   "at": "2026-12-11T21:04:50+00:00",
-   "elapsed_s": 31,
-   "llm_calls": 0,
+   "at": "2026-12-11T21:06:53+00:00",
+   "elapsed_s": 33,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -303,7 +303,7 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 26670,
+   "ALTA": 26671,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -313,11 +313,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "Прокуратура: арестованы сотрудник Alta и директор Alta Group за хищение наличности из сейфа — Дубравко Макура — спецсоветник по операционно-техническим работам, логистике, имуществу и безопасности Alta банки (уточнение должности). — J.P. — кассир Alta банки (новое лицо в деле).",
-   "ts": 1795692637.3097825,
-   "url": "https://nova.rs/vesti/hronika/oglasilo-se-tuzilastvo-o-hapsenju-dubravka-macure-ulazio-u-depo-trezora-i-iznosio-novac-u-evrima-pa-ga-predavao-vlasniku-alta-banke"
-  },
   {
    "text": "Прокуратура: арестована третья лица в деле о хищении из Alta; уточнены обвинения — Третья арестованная лица — сотрудница J.P., кассир Alta банки (ранее упоминались только Макура и Бундало) — Уточнены конкретные обвинения: Макура — неовлашённый доступ в депо сейфа и вывоз наличности; Бундало — состав",
    "ts": 1795694828.4518075,
@@ -512,6 +507,11 @@
    "text": "NBS получила иски Alta группы о признании решений об отзыве лицензии незаконными",
    "ts": 1797017358.4504464,
    "url": "https://n1info.rs/biznis/nbs-primili-smo-tuzbe-alta-grupe-odgovoricemo-na-njih-u-zakonskom-roku-i-izneti-sve-cinjenice"
+  },
+  {
+   "text": "NBS получила иски владельца Alta банки о признании решения об отзыве лицензии незаконным — Дата получения исков NBS: 8 декабря 2026 г. — Иски поданы в Управный суд (не в Хозяйственный суд).",
+   "ts": 1797023211.9540744,
+   "url": "https://forbes.n1info.rs/vesti/nbs-stigle-tuzbe-vlasnika-alta-banke"
   }
  ],
  "retry_items": {},
@@ -2396,6 +2396,25 @@
    "title": "NBS отозвала лицензию у Alta Group как обменника и наложила штраф 250 млн динаров",
    "title_src": "NBS oduzela ovlašćenje za rad menjačnici Alta Group i izrekla kaznu od 250 miliona dinara",
    "updated": "2026-11-06T16:56:47+00:00"
+  },
+  "https://forbes.n1info.rs/vesti/nbs-stigle-tuzbe-vlasnika-alta-banke": {
+   "first_seen": "2026-12-11T21:06:51+00:00",
+   "hash": "",
+   "kind": "press",
+   "message_id": 393,
+   "novelty": 8,
+   "posted": true,
+   "relevance": 7,
+   "sent_at": "2026-12-11T21:06:51+00:00",
+   "status": "sent",
+   "tags": [
+    "суд",
+    "регулятор",
+    "активы"
+   ],
+   "title": "NBS получила иски владельца Alta банки о признании решения об отзыве лицензии незаконным",
+   "title_src": "NBS: Stigle tužbe vlasnika Alta banke",
+   "updated": "2026-12-11T21:06:51+00:00"
   },
   "https://forbes.n1info.rs/vesti/nbs-upozorila-na-prevaru-sms-poruka-za-korisnike-kredita-alta-banke": {
    "first_seen": "2026-11-04T12:34:56+00:00",
