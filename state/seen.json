@@ -264,21 +264,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-13T11:46:37+00:00",
-    "n": 27866,
+    "n": 27867,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-13T13:06:21+00:00",
+   "at": "2026-12-13T13:08:16+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-13",
   "last_run": {
-   "at": "2026-12-13T13:06:52+00:00",
-   "elapsed_s": 31,
-   "llm_calls": 0,
+   "at": "2026-12-13T13:08:42+00:00",
+   "elapsed_s": 25,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -303,7 +303,7 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 27868,
+   "ALTA": 27869,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -16548,6 +16548,17 @@
    "title": "МВД: арестованы трое сотрудников Alta банки по подозрению в помощи владельцу Давору Макуре",
    "title_src": "MUP: Uhapšeno još troje odgovornih u Alta Banci zbog sumnje da su pomagali vlasniku Davoru Macuri",
    "updated": "2026-11-26T21:19:08+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/nakon-zatvaranja-alta-menjacnice-lokale-i-radnike-preuzimaju-drugi-menjaci": {
+   "first_seen": "2026-12-13T13:08:42+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "relevance": 2,
+   "status": "dup",
+   "title": "Помещения закрытой Alta menjačnice переходят к другим обменникам",
+   "title_src": "Nakon zatvaranja Alta menjačnice, lokale i radnike preuzimaju drugi menjači",
+   "updated": "2026-12-13T13:08:42+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/narodna-banka-s-makedonije-nema-velikih-transfera-novca-iz-alta-banke-beograd-u-alta-banku-bitolj": {
    "first_seen": "2026-11-05T15:11:06+00:00",
