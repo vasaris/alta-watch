@@ -264,23 +264,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-13T17:48:31+00:00",
-    "n": 28013,
+    "n": 28014,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-13T17:58:16+00:00",
+   "at": "2026-12-13T18:00:46+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-13",
   "last_run": {
-   "at": "2026-12-13T17:58:48+00:00",
-   "elapsed_s": 32,
+   "at": "2026-12-13T18:01:21+00:00",
+   "elapsed_s": 34,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -303,39 +303,16 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 28015,
+   "ALTA": 28016,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "13.12.2026 17:29",
-    "first": "Статистика: 5 активных стечайных процедур в банках Сербии на 13.12.2026",
-    "important": false,
-    "kind": "press",
-    "outlet": "N1",
-    "tags": [
-     "суд",
-     "регулятор",
-     "банки",
-     "выплаты"
-    ],
-    "title": "Alta banka в контексте истории банкротств в Сербии: пять активных процедур, рекордсмены — Beogradska banka и Jugobanka",
-    "title_src": "Koje su sve banke ostale bez dozvole za rad u Srbiji: Beogradska banka i Jugobanka u stečaju već 25 godina",
-    "ts": 1797183075.6456525,
-    "url": "https://n1info.rs/biznis/koje-su-sve-banke-ostale-bez-dozvole-za-rad-u-srbiji"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "Прокуратура: арестована третья лица в деле о хищении из Alta; уточнены обвинения — Третья арестованная лица — сотрудница J.P., кассир Alta банки (ранее упоминались только Макура и Бундало) — Уточнены конкретные обвинения: Макура — неовлашённый доступ в депо сейфа и вывоз наличности; Бундало — состав",
-   "ts": 1795694828.4518075,
-   "url": "https://insajder.net/prenosimo/oglasio-se-tok-pored-brata-davora-macure-i-direktorke-alta-grupe-uhapsena-jos-jedna-osoba-poznato-sta-im-se-stavlja-na-teret"
-  },
   {
    "text": "Арестован брат владельца Alta; следствие о хищении 380 млн евро из сейфа банка — Арест Дубравко Макуры (26.11.2026) — брата владельца, спецсоветника по операционно-техническим работам, логистике, имуществу и безопасности Alta банки — Арест Татьяны Бундало — директора Alta Group (компания, не банк)",
    "ts": 1795696276.622288,
@@ -530,6 +507,11 @@
    "text": "NBS получила иски владельца Alta банки о признании решения об отзыве лицензии незаконным — Дата получения исков NBS: 8 декабря 2026 г. — Иски поданы в Управный суд (не в Хозяйственный суд).",
    "ts": 1797023211.9540744,
    "url": "https://forbes.n1info.rs/vesti/nbs-stigle-tuzbe-vlasnika-alta-banke"
+  },
+  {
+   "text": "Alta banka в контексте истории банкротств в Сербии: пять активных процедур, рекордсмены — Beogradska banka и Jugobanka",
+   "ts": 1797184879.6421967,
+   "url": "https://n1info.rs/biznis/koje-su-sve-banke-ostale-bez-dozvole-za-rad-u-srbiji"
   }
  ],
  "retry_items": {},
@@ -4489,13 +4471,21 @@
   "https://n1info.rs/biznis/koje-su-sve-banke-ostale-bez-dozvole-za-rad-u-srbiji": {
    "first_seen": "2026-12-13T17:31:15+00:00",
    "kind": "press",
+   "message_id": 394,
    "novelty": 4,
-   "posted": false,
+   "posted": true,
    "relevance": 7,
-   "status": "pending",
+   "sent_at": "2026-12-13T18:01:19+00:00",
+   "status": "sent",
+   "tags": [
+    "суд",
+    "регулятор",
+    "банки",
+    "выплаты"
+   ],
    "title": "Alta banka в контексте истории банкротств в Сербии: пять активных процедур, рекордсмены — Beogradska banka и Jugobanka",
    "title_src": "Koje su sve banke ostale bez dozvole za rad u Srbiji: Beogradska banka i Jugobanka u stečaju već 25 godina",
-   "updated": "2026-12-13T17:31:15+00:00"
+   "updated": "2026-12-13T18:01:19+00:00"
   },
   "https://n1info.rs/biznis/kompanije-od-danas-ponovo-mogu-da-isplacuju-plate-preko-racuna-u-alta-banci-bitolj": {
    "first_seen": "2026-11-11T16:55:37+00:00",
