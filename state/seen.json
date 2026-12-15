@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-15T17:57:54+00:00",
-    "n": 29598,
+    "n": 29599,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-15T23:07:47+00:00",
+   "at": "2026-12-15T23:08:26+00:00",
    "dated": 287,
    "files": 287,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-15",
   "last_run": {
-   "at": "2026-12-15T23:08:13+00:00",
-   "elapsed_s": 26,
-   "llm_calls": 0,
+   "at": "2026-12-15T23:09:01+00:00",
+   "elapsed_s": 35,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 29600,
+   "ALTA": 29601,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -16942,6 +16942,18 @@
     "банки"
    ],
    "title": "Oglasilo se udruženje banaka Srbije u vezi sa uzimanjem dozvole Alta banci"
+  },
+  "https://www.danas.rs/vesti/ekonomija/opozicija-kritikovala-vlast-backe-topole-zbog-novca-u-alta-banci": {
+   "first_seen": "2026-12-15T23:09:01+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 2,
+   "status": "rejected",
+   "title": "Оппозиция критикует власть Бачки Топола за средства в закрытом банке Alta",
+   "title_src": "Opozicija kritikovala vlast Bačke Topole zbog novca u Alta banci",
+   "updated": "2026-12-15T23:09:01+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/pocelo-zakazivanje-termina-za-isplate-klijentima-alta-banke": {
    "first_seen": "2026-11-12T08:02:40+00:00",
