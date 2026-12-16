@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-16T06:00:48+00:00",
-    "n": 29918,
+    "n": 29919,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-16T09:49:02+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-16T09:51:45+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-16",
   "last_run": {
-   "at": "2026-12-16T09:51:25+00:00",
-   "elapsed_s": 143,
+   "at": "2026-12-16T09:52:16+00:00",
+   "elapsed_s": 31,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 59,
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 29920,
-   "AOD новости": 2,
-   "AOD объявления": 2,
+   "ALTA": 29921,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -40413,6 +40413,14 @@
    "status": "rejected",
    "title": "Стопа контрацикличног заштитног слоја капитала за Републику Србију задржана на нивоу од 0,5 одсто",
    "updated": "2026-12-11T15:40:25+00:00"
+  },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21962": {
+   "first_seen": "2026-12-16T09:52:03+00:00",
+   "posted": false,
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Резултати анкете о инфлационим очекивањима",
+   "updated": "2026-12-16T09:52:03+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=2197&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
