@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-16T12:00:50+00:00",
-    "n": 30087,
+    "n": 30088,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-16T15:30:29+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-16T15:33:05+00:00",
+   "dated": 287,
+   "files": 287,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-16",
   "last_run": {
-   "at": "2026-12-16T15:32:49+00:00",
-   "elapsed_s": 140,
-   "llm_calls": 0,
+   "at": "2026-12-16T15:33:52+00:00",
+   "elapsed_s": 46,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 59,
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 30089,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 30090,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -16211,6 +16211,18 @@
    "title": "ЕПС: все платежи за электроэнергию через Alta банку учтены в системе",
    "title_src": "EPS: Evidentirane sve uplate preko Alta banke",
    "updated": "2026-11-05T18:20:42+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/filipce-pozvao-poslanike-da-smene-guvernera-narodne-banke-s-makedonije-zbog-dovodjenja-alta-banke": {
+   "first_seen": "2026-12-16T15:33:52+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 3,
+   "status": "rejected",
+   "title": "Политик Северной Македонии требует отставки главы центробанка из-за Alta банки",
+   "title_src": "Filipče pozvao poslanike da smene guvernera Narodne banke S. Makedonije zbog dovođenja Alta banke",
+   "updated": "2026-12-16T15:33:52+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/fond-pio-penzije-racun-alta-banka": {
    "first_seen": "2026-11-03T17:18:49+00:00",
