@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-16T12:00:50+00:00",
-    "n": 30153,
+    "n": 30154,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-16T17:42:59+00:00",
-   "dated": 287,
-   "files": 287,
-   "pages_ok": 2
+   "at": "2026-12-16T17:44:17+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-16",
   "last_run": {
-   "at": "2026-12-16T17:43:25+00:00",
-   "elapsed_s": 25,
-   "llm_calls": 0,
+   "at": "2026-12-16T17:47:00+00:00",
+   "elapsed_s": 162,
+   "llm_calls": 2,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 59,
+   "aod": 0,
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 30155,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 30156,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -1908,6 +1908,18 @@
    "title_src": "Završena promena vlasništva nad Alta bankom Bitolj, od ponedeljka normalno radi",
    "updated": "2026-12-10T14:50:52+00:00"
   },
+  "https://beta.rs/content/257825-slaveski-narodna-banka-s-makedonije-je-uspesno-resila-slucaj-sa-alta-bankom-bitolj": {
+   "first_seen": "2026-12-16T17:47:00+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 3,
+   "status": "rejected",
+   "title": "Регулятор Северной Македонии: Alta banka Bitolj успешно продана, вклады защищены",
+   "title_src": "Slaveski: Narodna banka S. Makedonije je uspešno rešila slučaj sa Alta bankom Bitolj",
+   "updated": "2026-12-16T17:47:00+00:00"
+  },
   "https://bizlife.rs/18-banaka-milijarde-na-racunima-ovako-izgleda-domace-bankarsko-trziste": {
    "first_seen": "2026-11-03T09:33:07+00:00",
    "kind": "press",
@@ -3085,6 +3097,18 @@
    "title": "ЕПС: отзыв лицензии Alta не угрожает финансовой стабильности компании",
    "title_src": "EPS: Nije ugrožena finansijska stabilnost preduzeća zbog oduzimanje licence Alta banci",
    "updated": "2026-11-03T10:18:55+00:00"
+  },
+  "https://insajder.net/prenosimo/guverner-narodne-banke-severne-makedonije-uspesno-resen-slucaj-sa-alta-bankom-bitolj": {
+   "first_seen": "2026-12-16T17:46:53+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Губернатор НБ Северной Македонии: Alta banka Bitolj успешно продана, вклады защищены",
+   "title_src": "Guverner Narodne banke Severne Makedonije: Uspešno rešen slučaj sa Alta bankom Bitolj",
+   "updated": "2026-12-16T17:46:53+00:00"
   },
   "https://insajder.net/prenosimo/intesa-invest-ulagala-novac-u-alta-banku-investitori-ostaju-bez-zarade-mozda-samo-privremeno": {
    "first_seen": "2026-11-03T06:15:41+00:00",
