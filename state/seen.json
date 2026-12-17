@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-17T12:04:34+00:00",
-    "n": 30787,
+    "n": 30788,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-17T14:55:02+00:00",
-   "dated": 287,
-   "files": 287,
+   "at": "2026-12-17T14:56:21+00:00",
+   "dated": 288,
+   "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-17",
   "last_run": {
-   "at": "2026-12-17T14:55:39+00:00",
-   "elapsed_s": 36,
+   "at": "2026-12-17T14:56:47+00:00",
+   "elapsed_s": 25,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -305,13 +305,13 @@
   "sources": {
    "alta": 0,
    "aod": 60,
-   "nbs": 37
+   "nbs": 0
   },
   "src_fail": {
-   "ALTA": 30789,
+   "ALTA": 30790,
    "AOD новости": 0,
    "AOD объявления": 0,
-   "NBS": 0
+   "NBS": 1
   }
  },
  "pending": {
@@ -14600,6 +14600,15 @@
    "status": "rejected",
    "title": "Позив за достављање понуда за израду извештаја",
    "updated": "2026-12-03T09:00:58+00:00"
+  },
+  "https://www.aod.rs/uploads/dokumenti/oglas/248_1_oglas.pdf": {
+   "date": "17.12.2026",
+   "first_seen": "2026-12-17T14:56:31+00:00",
+   "posted": false,
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Решење Привредног суда у Београду о закључењу стечајног поступка над Универзал банком а.д. Београд у стечају",
+   "updated": "2026-12-17T14:56:31+00:00"
   },
   "https://www.aod.rs/uploads/dokumenti/oglas/24_1_oglas.pdf": {
    "date": "16.07.2020",
