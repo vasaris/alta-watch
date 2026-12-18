@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-18T12:06:37+00:00",
-    "n": 31440,
+    "n": 31441,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-18T12:44:18+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-18T12:46:16+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-18",
   "last_run": {
-   "at": "2026-12-18T12:44:43+00:00",
-   "elapsed_s": 25,
+   "at": "2026-12-18T12:48:40+00:00",
+   "elapsed_s": 143,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -304,42 +304,20 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 31442,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 31443,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "18.12.2026 12:14",
-    "first": "Дата отзыва лицензии у Alta Leasing: 18.12.2026 (уточнение/подтверждение ранее известного факта от 17.11.2026 — возможно, дата публикации решения в Службеном гласнику)",
-    "important": false,
-    "kind": "press",
-    "outlet": "Danas",
-    "tags": [
-     "регулятор",
-     "банки",
-     "активы"
-    ],
-    "title": "NBS отозвала лицензию Alta Leasing на финансовый лизинг",
-    "title_src": "Oduzeta dozvola Alta lizingu",
-    "ts": 1797596208.001465,
-    "url": "https://www.danas.rs/vesti/ekonomija/oduzeta-dozvola-alta-lizingu"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "МВД: арестованы трое сотрудников Alta банки по подозрению в помощи владельцу Давору Макуре — Арестована третья лица — J.P., кассир тезаврерии Alta банки (46 лет); ранее упоминались только Макура и Бундало — Уточнена схема: T.B. отдавала устные приказы J.P. проводить записи платежей без покрытия нали",
-   "ts": 1795727948.3928616,
-   "url": "https://www.danas.rs/vesti/ekonomija/mup-uhapseno-troje-u-alta-banci"
-  },
   {
    "text": "Арестованы трое сотрудников Alta банки по подозрению в помощи владельцу Макуре в хищении 45 млрд динаров",
    "ts": 1795736205.0429726,
@@ -534,6 +512,11 @@
    "text": "Банка Поштанска штедионица выплатила 304,82 млн евро вкладчикам ALTA (89,68%) — Конкретные суммы выплат по состоянию на 17.12.2026: 304,82 млн евро и 12,68 млрд динаров — Количество получивших выплату вкладчиков: 24 962 (20 963 физических лиц, 3 999 юридических лиц)",
    "ts": 1797585452.2432766,
    "url": "https://insajder.net/prenosimo/banka-postanska-stedionica-isplaceno-gotovo-90-odsto-osiguranih-depozita-alta-banke-vise-od-304-miliona-evra"
+  },
+  {
+   "text": "NBS отозвала лицензию Alta Leasing на финансовый лизинг",
+   "ts": 1797598119.0979402,
+   "url": "https://www.danas.rs/vesti/ekonomija/oduzeta-dozvola-alta-lizingu"
   }
  ],
  "retry_items": {},
@@ -17037,13 +17020,20 @@
   "https://www.danas.rs/vesti/ekonomija/oduzeta-dozvola-alta-lizingu": {
    "first_seen": "2026-12-18T12:16:48+00:00",
    "kind": "press",
+   "message_id": 397,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-18T12:48:39+00:00",
+   "status": "sent",
+   "tags": [
+    "регулятор",
+    "банки",
+    "активы"
+   ],
    "title": "NBS отозвала лицензию Alta Leasing на финансовый лизинг",
    "title_src": "Oduzeta dozvola Alta lizingu",
-   "updated": "2026-12-18T12:16:48+00:00"
+   "updated": "2026-12-18T12:48:39+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/oglasilo-se-udruzenje-banaka-srbije-u-vezi-sa-uzimanjem-dozvole-alta-banci": {
    "first_seen": "2026-10-31T11:20:40+00:00",
