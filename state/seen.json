@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-18T12:06:37+00:00",
-    "n": 31504,
+    "n": 31505,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-18T14:53:13+00:00",
+   "at": "2026-12-18T14:54:20+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-18",
   "last_run": {
-   "at": "2026-12-18T14:53:43+00:00",
-   "elapsed_s": 29,
+   "at": "2026-12-18T14:54:55+00:00",
+   "elapsed_s": 34,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 31506,
+   "ALTA": 31507,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -8037,6 +8037,16 @@
    "title": "Парламентский комитет по финансам рассмотрит деятельность Alta banke, Poštanske štedionice и Telekoma",
    "title_src": "Skupštinski Odbor za finansije razmatraće i poslovanje Alta banke, Poštanske štedionice i Telekoma",
    "updated": "2026-12-08T15:40:57+00:00"
+  },
+  "https://novaekonomija.rs/vesti-iz-zemlje/skupstinski-odbor-za-finansije-u-ponedeljak-o-alta-banci-i-telekomu-srbija": {
+   "first_seen": "2026-12-18T14:54:55+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://www.danas.rs/vesti/ekonomija/skupstinski-odbor-za-finansije-u-ponedeljak-o-alta-banci-i-telekomu-srbija",
+   "status": "dup",
+   "title": "Skupštinski Odbor za finansije u ponedeljak o Alta banci i Telekomu Srbija",
+   "title_src": "Skupštinski Odbor za finansije u ponedeljak o Alta banci i Telekomu Srbija",
+   "updated": "2026-12-18T14:54:55+00:00"
   },
   "https://novaekonomija.rs/vesti-iz-zemlje/sta-gasenje-alta-banke-znaci-za-klijente-depoziti-tekuci-i-stedni-racuni-do-50-000-evra-bezbedni-kredite-preuzima-aod": {
    "first_seen": "2026-10-31T11:17:01+00:00",
