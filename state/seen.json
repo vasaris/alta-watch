@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-18T12:06:37+00:00",
-    "n": 31512,
+    "n": 31513,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-18T15:08:41+00:00",
+   "at": "2026-12-18T15:10:40+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-18",
   "last_run": {
-   "at": "2026-12-18T15:09:06+00:00",
-   "elapsed_s": 25,
+   "at": "2026-12-18T15:11:12+00:00",
+   "elapsed_s": 31,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -305,13 +305,13 @@
   "sources": {
    "alta": 0,
    "aod": 60,
-   "nbs": 0
+   "nbs": 37
   },
   "src_fail": {
-   "ALTA": 31514,
+   "ALTA": 31515,
    "AOD новости": 0,
    "AOD объявления": 0,
-   "NBS": 1
+   "NBS": 0
   }
  },
  "pending": {
@@ -40630,6 +40630,14 @@
    "status": "rejected",
    "title": "Нацрт закона о секјуритизацији потраживања",
    "updated": "2026-12-07T07:48:50+00:00"
+  },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21972": {
+   "first_seen": "2026-12-18T15:10:56+00:00",
+   "posted": false,
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Препоруке учесницима на тржишту осигурања и добровољних пензијских фондова",
+   "updated": "2026-12-18T15:10:56+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=22&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
