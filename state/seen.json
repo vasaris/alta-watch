@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-18T18:08:45+00:00",
-    "n": 31617,
+    "n": 31618,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-18T18:41:54+00:00",
+   "at": "2026-12-18T18:42:36+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-18",
   "last_run": {
-   "at": "2026-12-18T18:42:21+00:00",
-   "elapsed_s": 27,
-   "llm_calls": 0,
+   "at": "2026-12-18T18:43:19+00:00",
+   "elapsed_s": 43,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 31619,
+   "ALTA": 31620,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -3109,6 +3109,18 @@
    ],
    "title": "Директор AOD: Хозяйственный суд Белграда откроет банкротство Alta в понедельник, выплаты начнутся через неделю",
    "updated": "2026-10-31T17:39:16+00:00"
+  },
+  "https://insajder.net/prenosimo/drzavni-tuzilac-severne-makedonije-vodi-se-predistraga-u-vezi-slucaja-alta-banke-bitolj": {
+   "first_seen": "2026-12-18T18:43:19+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Государственный прокурор Северной Македонии: ведётся предварительное расследование по делу Alta banke Bitolj",
+   "title_src": "Državni tužilac Severne Makedonije: Vodi se predistraga u vezi slučaja Alta banke Bitolj",
+   "updated": "2026-12-18T18:43:19+00:00"
   },
   "https://insajder.net/prenosimo/emir-zildzovic-na-konferenciji-studentske-liste-problemi-u-alta-banci-nisu-nastali-preko-noci-deluje-da-su-brojni-akteri-imali-ulogu-u-prikrivanju": {
    "first_seen": "2026-11-04T14:13:19+00:00",
