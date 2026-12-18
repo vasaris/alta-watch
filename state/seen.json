@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-18T12:06:37+00:00",
-    "n": 31478,
+    "n": 31479,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-18T14:01:29+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-18T14:02:21+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-18",
   "last_run": {
-   "at": "2026-12-18T14:02:04+00:00",
-   "elapsed_s": 34,
+   "at": "2026-12-18T14:04:47+00:00",
+   "elapsed_s": 146,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -304,63 +304,20 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 31480,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 31481,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "18.12.2026 13:31",
-    "first": "Парламентский комитет по финансам рассмотрит отчёты NBS об ALTA в заседании 21 декабря 2026 года",
-    "important": false,
-    "kind": "press",
-    "outlet": "N1",
-    "tags": [
-     "регулятор",
-     "суд"
-    ],
-    "title": "Парламентский комитет рассмотрит отчёт NBS о банкротстве ALTA в понедельник",
-    "title_src": "Izveštaj NBS o Alta banci pred Odborom za finansije u ponedeljak",
-    "ts": 1797600778.494863,
-    "url": "https://n1info.rs/biznis/izvestaj-nbs-o-alta-banci-pred-odborom-za-finansije-u-ponedeljak"
-   },
-   {
-    "date": "18.12.2026 13:40",
-    "first": "Град Нови Сад вернул конкретно 5,2 млрд динаров из ALTA банке",
-    "important": false,
-    "kind": "press",
-    "outlet": "Insajder",
-    "tags": [
-     "выплаты",
-     "активы",
-     "требования",
-     "клиенты"
-    ],
-    "title": "Град Нови Сад вернул 5,2 млрд динаров из ALTA, часть средств коммунальных предприятий осталась в банке",
-    "title_src": "Mićin: Novi Sad povratio 5,2 milijarde dinara iz Alta banke, ostao deo sredstava komunalnih preduzeća",
-    "ts": 1797602086.2739773,
-    "url": "https://insajder.net/prenosimo/micin-novi-sad-povratio-52-milijarde-dinara-iz-alta-banke-ostao-deo-sredstava-komunalnih-preduzeca"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "Арестованы трое сотрудников Alta банки по подозрению в помощи владельцу Макуре в хищении 45 млрд динаров",
-   "ts": 1795736205.0429726,
-   "url": "https://insajder.net/prenosimo/uhapseno-jos-troje-odgovronih-u-alta-banci-zbog-sumnje-da-su-pomagali-vlasniku-davoru-macuri"
-  },
-  {
-   "text": "Почему отклонено реструктурирование Alta банки: критика решения NBS",
-   "ts": 1795736205.0430083,
-   "url": "https://radar.nova.rs/ekonomija/zasto-je-odbaceno-restrukturiranje-macurine-banke"
-  },
   {
    "text": "Апелляционный суд Белграда арестовал директора Alta Group; кассиру запретили покидать дом — Апелляционный суд определил арест директору Alta Group Т.Б. на срок до 30 дней (27.11.2026) — Кассиру J.P. определена мера запрета покидать жилище с электронным надзором вместо ареста",
    "ts": 1795767406.792949,
@@ -550,6 +507,16 @@
    "text": "NBS отозвала лицензию Alta Leasing на финансовый лизинг",
    "ts": 1797598119.0979402,
    "url": "https://www.danas.rs/vesti/ekonomija/oduzeta-dozvola-alta-lizingu"
+  },
+  {
+   "text": "Парламентский комитет рассмотрит отчёт NBS о банкротстве ALTA в понедельник",
+   "ts": 1797602686.3183062,
+   "url": "https://n1info.rs/biznis/izvestaj-nbs-o-alta-banci-pred-odborom-za-finansije-u-ponedeljak"
+  },
+  {
+   "text": "Град Нови Сад вернул 5,2 млрд динаров из ALTA, часть средств коммунальных предприятий осталась в банке",
+   "ts": 1797602686.3183403,
+   "url": "https://insajder.net/prenosimo/micin-novi-sad-povratio-52-milijarde-dinara-iz-alta-banke-ostao-deo-sredstava-komunalnih-preduzeca"
   }
  ],
  "retry_items": {},
@@ -3318,13 +3285,21 @@
   "https://insajder.net/prenosimo/micin-novi-sad-povratio-52-milijarde-dinara-iz-alta-banke-ostao-deo-sredstava-komunalnih-preduzeca": {
    "first_seen": "2026-12-18T13:54:46+00:00",
    "kind": "press",
+   "message_id": 398,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-18T14:04:46+00:00",
+   "status": "sent",
+   "tags": [
+    "выплаты",
+    "активы",
+    "требования",
+    "клиенты"
+   ],
    "title": "Град Нови Сад вернул 5,2 млрд динаров из ALTA, часть средств коммунальных предприятий осталась в банке",
    "title_src": "Mićin: Novi Sad povratio 5,2 milijarde dinara iz Alta banke, ostao deo sredstava komunalnih preduzeća",
-   "updated": "2026-12-18T13:54:46+00:00"
+   "updated": "2026-12-18T14:04:46+00:00"
   },
   "https://insajder.net/prenosimo/narodna-banka-severne-makedonije-nije-bilo-vecih-transfera-u-i-iz-srbije-preko-alta-banke-bitolj": {
    "first_seen": "2026-11-05T15:09:08+00:00",
@@ -4547,13 +4522,19 @@
   "https://n1info.rs/biznis/izvestaj-nbs-o-alta-banci-pred-odborom-za-finansije-u-ponedeljak": {
    "first_seen": "2026-12-18T13:32:58+00:00",
    "kind": "press",
+   "message_id": 398,
    "novelty": 4,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-18T14:04:46+00:00",
+   "status": "sent",
+   "tags": [
+    "регулятор",
+    "суд"
+   ],
    "title": "Парламентский комитет рассмотрит отчёт NBS о банкротстве ALTA в понедельник",
    "title_src": "Izveštaj NBS o Alta banci pred Odborom za finansije u ponedeljak",
-   "updated": "2026-12-18T13:32:58+00:00"
+   "updated": "2026-12-18T14:04:46+00:00"
   },
   "https://n1info.rs/biznis/kako-je-stecaj-alta-banke-napravio-problem-korisnicima-njihovih-kartica-": {
    "first_seen": "2026-11-28T07:35:03+00:00",
