@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-18T12:06:37+00:00",
-    "n": 31481,
+    "n": 31482,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-18T14:06:20+00:00",
+   "at": "2026-12-18T14:08:19+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-18",
   "last_run": {
-   "at": "2026-12-18T14:06:54+00:00",
-   "elapsed_s": 34,
+   "at": "2026-12-18T14:08:42+00:00",
+   "elapsed_s": 23,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 31483,
+   "ALTA": 31484,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -2352,6 +2352,16 @@
    "title": "Iz budžeta Opštine Bačka Topola u Alta banci ostalo 190 miliona dinara kroz prekonoćni depozit",
    "title_src": "Iz budžeta Opštine Bačka Topola u Alta banci ostalo 190 miliona dinara kroz prekonoćni depozit",
    "updated": "2026-11-27T14:00:34+00:00"
+  },
+  "https://forbes.n1info.rs/vesti/izvestaj-nbs-o-alta-banci-pred-skupstinskim-odborom-za-finansije-u-ponedeljak": {
+   "first_seen": "2026-12-18T14:08:42+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://n1info.rs/biznis/izvestaj-nbs-o-alta-banci-pred-odborom-za-finansije-u-ponedeljak",
+   "status": "dup",
+   "title": "Izveštaj NBS o Alta banci pred skupštinskim odborom za finansije u ponedeljak",
+   "title_src": "Izveštaj NBS o Alta banci pred skupštinskim odborom za finansije u ponedeljak",
+   "updated": "2026-12-18T14:08:42+00:00"
   },
   "https://forbes.n1info.rs/vesti/krik-uhapseni-brat-davora-macure-i-direktorka-firme-alta-pay-group": {
    "first_seen": "2026-11-25T15:12:38+00:00",
