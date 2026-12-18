@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-18T06:06:05+00:00",
-    "n": 31337,
+    "n": 31338,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-18T09:14:20+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-18T09:16:56+00:00",
+   "dated": 288,
+   "files": 288,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-18",
   "last_run": {
-   "at": "2026-12-18T09:16:37+00:00",
-   "elapsed_s": 137,
-   "llm_calls": 0,
+   "at": "2026-12-18T09:17:33+00:00",
+   "elapsed_s": 37,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 60,
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 31339,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 31340,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -318,11 +318,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "Арестован брат владельца Alta Дубравко Макура; подозрение в хищении свыше 45 млрд динаров из сейфа банка — Арест Дубравко Макуры (брата владельца) 26.11.2026 — новое лицо в деле о хищении — Уточнена роль Татьяны Бундало (директор Alta group) — устные приказы о фиктивных платежах без денежного покрыт",
-   "ts": 1795727444.3114507,
-   "url": "https://nova.rs/vesti/hronika/oglasio-se-mup-o-hapsenju-dubravka-macure-brata-vlasnika-alta-banke-sumnjici-se-da-je-iz-trezora-iznosio-novac-steta-veca-od-45-milijardi-dinara"
-  },
   {
    "text": "МВД: арестованы трое сотрудников Alta банки по подозрению в помощи владельцу Давору Макуре — Арестована третья лица — J.P., кассир тезаврерии Alta банки (46 лет); ранее упоминались только Макура и Бундало — Уточнена схема: T.B. отдавала устные приказы J.P. проводить записи платежей без покрытия нали",
    "ts": 1795727948.3928616,
@@ -517,6 +512,11 @@
    "text": "АОД: повторное уведомление о процедуре требований по Alta Leasing — Alta Leasing d.o.o. Beograd — финансовая лизинговая компания (не банк), не принимает депозиты; открывается ликвидация. — Решение суда об открытии банкротства: 20.11.2026 (Привредный суд Белграда, пос. бр. 7. Л 2/2026); отзыв лицензи",
    "ts": 1797344326.020882,
    "url": "https://www.aod.rs/clan/vest/vest_forma/167"
+  },
+  {
+   "text": "Банка Поштанска штедионица выплатила 304,82 млн евро вкладчикам ALTA (89,68%) — Конкретные суммы выплат по состоянию на 17.12.2026: 304,82 млн евро и 12,68 млрд динаров — Количество получивших выплату вкладчиков: 24 962 (20 963 физических лиц, 3 999 юридических лиц)",
+   "ts": 1797585452.2432766,
+   "url": "https://insajder.net/prenosimo/banka-postanska-stedionica-isplaceno-gotovo-90-odsto-osiguranih-depozita-alta-banke-vise-od-304-miliona-evra"
   }
  ],
  "retry_items": {},
@@ -2831,6 +2831,26 @@
    "title": "Поштанская штедионица: в пятницу выплачены все записанные клиенты, сегодня — только субботние сроки",
    "title_src": "BPŠ: U petak isplaćeni svi zakazani klijenti Alta banke u stečaju, danas nastavak isključivo za termine zakazane za subotu",
    "updated": "2026-11-14T08:10:38+00:00"
+  },
+  "https://insajder.net/prenosimo/banka-postanska-stedionica-isplaceno-gotovo-90-odsto-osiguranih-depozita-alta-banke-vise-od-304-miliona-evra": {
+   "first_seen": "2026-12-18T09:17:32+00:00",
+   "hash": "",
+   "kind": "press",
+   "message_id": 396,
+   "novelty": 10,
+   "posted": true,
+   "relevance": 9,
+   "sent_at": "2026-12-18T09:17:32+00:00",
+   "status": "sent",
+   "tags": [
+    "выплаты",
+    "клиенты",
+    "регулятор",
+    "сроки"
+   ],
+   "title": "Банка Поштанска штедионица выплатила 304,82 млн евро вкладчикам ALTA (89,68%)",
+   "title_src": "Banka Poštanska štedionica: Isplaćeno gotovo 90 odsto osiguranih depozita Alta banke, više od 304 miliona evra",
+   "updated": "2026-12-18T09:17:32+00:00"
   },
   "https://insajder.net/prenosimo/banka-postanska-stedionica-isplaceno-vise-od-sedam-odsto-sredstava-klijentima-alta-banke": {
    "first_seen": "2026-11-14T19:33:30+00:00",
