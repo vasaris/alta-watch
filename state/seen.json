@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-18T12:06:37+00:00",
-    "n": 31456,
+    "n": 31457,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-18T13:16:20+00:00",
+   "at": "2026-12-18T13:18:17+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-18",
   "last_run": {
-   "at": "2026-12-18T13:16:55+00:00",
-   "elapsed_s": 34,
-   "llm_calls": 0,
+   "at": "2026-12-18T13:18:56+00:00",
+   "elapsed_s": 39,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 31458,
+   "ALTA": 31459,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -17354,6 +17354,17 @@
    "status": "rejected",
    "title": "Sindikati traže zaštitu plata radnika i uloga građana u ALTA banci",
    "updated": "2026-10-31T17:06:48+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/skupstinski-odbor-za-finansije-u-ponedeljak-o-alta-banci-i-telekomu-srbija": {
+   "first_seen": "2026-12-18T13:18:56+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "relevance": 3,
+   "status": "dup",
+   "title": "Парламентский комитет по финансам рассмотрит отчёты NBS об ALTA банке 21 декабря",
+   "title_src": "Skupštinski Odbor za finansije u ponedeljak o Alta banci i Telekomu Srbija",
+   "updated": "2026-12-18T13:18:56+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/slaveski-narodna-banka-severne-makedonije-uspesno-resila-slucaj-sa-alta-bankom-bitolj": {
    "first_seen": "2026-12-16T18:14:48+00:00",
