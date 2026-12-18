@@ -269,31 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-18T18:08:45+00:00",
-    "n": 31602,
+    "n": 31603,
     "since": "2026-11-04T14:42:29+00:00"
-   },
-   "источник AOD новости": {
-    "last_sent": "2026-12-18T18:11:28+00:00",
-    "n": 1,
-    "since": "2026-12-18T18:09:45+00:00"
-   },
-   "источник AOD объявления": {
-    "last_sent": "2026-12-18T18:11:28+00:00",
-    "n": 1,
-    "since": "2026-12-18T18:09:45+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-18T18:09:45+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-18T18:12:29+00:00",
+   "dated": 288,
+   "files": 288,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-18",
   "last_run": {
-   "at": "2026-12-18T18:12:09+00:00",
-   "elapsed_s": 144,
-   "llm_calls": 0,
+   "at": "2026-12-18T18:13:08+00:00",
+   "elapsed_s": 39,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -314,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 60,
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 31604,
-   "AOD новости": 3,
-   "AOD объявления": 3,
+   "ALTA": 31605,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -1929,6 +1919,18 @@
    "title": "Регулятор Северной Македонии: Alta banka Bitolj успешно продана, вклады защищены",
    "title_src": "Slaveski: Narodna banka S. Makedonije je uspešno rešila slučaj sa Alta bankom Bitolj",
    "updated": "2026-12-16T17:47:00+00:00"
+  },
+  "https://beta.rs/content/257978-drzavni-tuzilac-s-makedonije-vodi-se-predistraga-u-vezi-slucaja-alta-banke-bitolj": {
+   "first_seen": "2026-12-18T18:13:08+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Государственный прокурор Северной Македонии: ведётся предварительное расследование по делу Alta banke Bitolj",
+   "title_src": "Državni tužilac S. Makedonije: Vodi se predistraga u vezi slučaja Alta banke Bitolj",
+   "updated": "2026-12-18T18:13:08+00:00"
   },
   "https://bizlife.rs/18-banaka-milijarde-na-racunima-ovako-izgleda-domace-bankarsko-trziste": {
    "first_seen": "2026-11-03T09:33:07+00:00",
