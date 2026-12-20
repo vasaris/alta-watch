@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-20T12:18:07+00:00",
-    "n": 32965,
+    "n": 32966,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-20T15:42:20+00:00",
+   "at": "2026-12-20T15:44:16+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-20",
   "last_run": {
-   "at": "2026-12-20T15:42:50+00:00",
-   "elapsed_s": 30,
+   "at": "2026-12-20T15:44:43+00:00",
+   "elapsed_s": 26,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -308,38 +308,16 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 32967,
+   "ALTA": 32968,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "20.12.2026 14:56",
-    "first": "Парламентский комитет по финансам официально рассмотрит отчёт NBS об ALTA банке на заседании 21.12.2026",
-    "important": false,
-    "kind": "press",
-    "outlet": "Insajder",
-    "tags": [
-     "регулятор",
-     "суд",
-     "банки"
-    ],
-    "title": "Парламентский комитет по финансам рассмотрит отчёт NBS об ALTA банке",
-    "title_src": "Odbor za finansije sutra o izveštaju NBS o Alta banci, Administrativni odbor o ostavci Zorana Đajića",
-    "ts": 1797779571.6796722,
-    "url": "https://insajder.net/prenosimo/skupstinski-odbor-za-finansije-sutra-o-izvestaju-nbs-o-alta-banci"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "Апелляционный суд Белграда арестовал директора Alta Group; кассиру запретили покидать дом — Апелляционный суд определил арест директору Alta Group Т.Б. на срок до 30 дней (27.11.2026) — Кассиру J.P. определена мера запрета покидать жилище с электронным надзором вместо ареста",
-   "ts": 1795767406.792949,
-   "url": "https://nova.rs/vesti/hronika/visi-sud-u-beogradu-odredio-pritvor-direktorki-alta-grup"
-  },
   {
    "text": "В Alta банке застряло 190 млн динаров муниципального бюджета Бачка-Топола на ночном депозите",
    "ts": 1795773162.7872872,
@@ -534,6 +512,11 @@
    "text": "Град Нови Сад вернул 5,2 млрд динаров из ALTA, часть средств коммунальных предприятий осталась в банке",
    "ts": 1797602686.3183403,
    "url": "https://insajder.net/prenosimo/micin-novi-sad-povratio-52-milijarde-dinara-iz-alta-banke-ostao-deo-sredstava-komunalnih-preduzeca"
+  },
+  {
+   "text": "Парламентский комитет по финансам рассмотрит отчёт NBS об ALTA банке",
+   "ts": 1797781481.843047,
+   "url": "https://insajder.net/prenosimo/skupstinski-odbor-za-finansije-sutra-o-izvestaju-nbs-o-alta-banci"
   }
  ],
  "retry_items": {},
@@ -3774,13 +3757,20 @@
   "https://insajder.net/prenosimo/skupstinski-odbor-za-finansije-sutra-o-izvestaju-nbs-o-alta-banci": {
    "first_seen": "2026-12-20T15:12:51+00:00",
    "kind": "press",
+   "message_id": 399,
    "novelty": 6,
-   "posted": false,
+   "posted": true,
    "relevance": 5,
-   "status": "pending",
+   "sent_at": "2026-12-20T15:44:41+00:00",
+   "status": "sent",
+   "tags": [
+    "регулятор",
+    "суд",
+    "банки"
+   ],
    "title": "Парламентский комитет по финансам рассмотрит отчёт NBS об ALTA банке",
    "title_src": "Odbor za finansije sutra o izveštaju NBS o Alta banci, Administrativni odbor o ostavci Zorana Đajića",
-   "updated": "2026-12-20T15:12:51+00:00"
+   "updated": "2026-12-20T15:44:41+00:00"
   },
   "https://insajder.net/prenosimo/soskic-ogranicena-mogucnost-naplate-depozita-iz-licne-imovine-vlasnika-alta-banke": {
    "first_seen": "2026-11-05T16:13:52+00:00",
