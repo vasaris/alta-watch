@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-20T12:18:07+00:00",
-    "n": 32949,
+    "n": 32950,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-20T15:10:23+00:00",
+   "at": "2026-12-20T15:12:18+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-20",
   "last_run": {
-   "at": "2026-12-20T15:10:50+00:00",
-   "elapsed_s": 27,
-   "llm_calls": 0,
+   "at": "2026-12-20T15:12:51+00:00",
+   "elapsed_s": 33,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,14 +308,31 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 32951,
+   "ALTA": 32952,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": []
+  "press": [
+   {
+    "date": "20.12.2026 14:56",
+    "first": "Парламентский комитет по финансам официально рассмотрит отчёт NBS об ALTA банке на заседании 21.12.2026",
+    "important": false,
+    "kind": "press",
+    "outlet": "Insajder",
+    "tags": [
+     "регулятор",
+     "суд",
+     "банки"
+    ],
+    "title": "Парламентский комитет по финансам рассмотрит отчёт NBS об ALTA банке",
+    "title_src": "Odbor za finansije sutra o izveštaju NBS o Alta banci, Administrativni odbor o ostavci Zorana Đajića",
+    "ts": 1797779571.6796722,
+    "url": "https://insajder.net/prenosimo/skupstinski-odbor-za-finansije-sutra-o-izvestaju-nbs-o-alta-banci"
+   }
+  ]
  },
  "recent": [
   {
@@ -3753,6 +3770,17 @@
    "status": "rejected",
    "title": "Sindikati \"Sloga\": Nakon gašenja Alta banke zaštititi plate njenih službenika i uloge građana",
    "updated": "2026-10-31T17:18:42+00:00"
+  },
+  "https://insajder.net/prenosimo/skupstinski-odbor-za-finansije-sutra-o-izvestaju-nbs-o-alta-banci": {
+   "first_seen": "2026-12-20T15:12:51+00:00",
+   "kind": "press",
+   "novelty": 6,
+   "posted": false,
+   "relevance": 5,
+   "status": "pending",
+   "title": "Парламентский комитет по финансам рассмотрит отчёт NBS об ALTA банке",
+   "title_src": "Odbor za finansije sutra o izveštaju NBS o Alta banci, Administrativni odbor o ostavci Zorana Đajića",
+   "updated": "2026-12-20T15:12:51+00:00"
   },
   "https://insajder.net/prenosimo/soskic-ogranicena-mogucnost-naplate-depozita-iz-licne-imovine-vlasnika-alta-banke": {
    "first_seen": "2026-11-05T16:13:52+00:00",
