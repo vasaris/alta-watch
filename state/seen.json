@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T18:27:58+00:00",
-    "n": 33772,
+    "n": 33773,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T18:58:19+00:00",
+   "at": "2026-12-21T19:00:36+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-21T18:58:46+00:00",
-   "elapsed_s": 27,
-   "llm_calls": 0,
+   "at": "2026-12-21T19:01:16+00:00",
+   "elapsed_s": 40,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33774,
+   "ALTA": 33775,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -6494,6 +6494,18 @@
    "posted": false,
    "seeded": true,
    "status": "seeded"
+  },
+  "https://nova.rs/vesti/biznis/ko-je-sinisa-micevic-biznismen-je-uhapsen-sa-milosem-vucevicem": {
+   "first_seen": "2026-12-21T19:01:16+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 2,
+   "status": "rejected",
+   "title": "Арестован бизнесмен из Нового Сада, связанный с кредитом в Alta banci",
+   "title_src": "Ko je Siniša Mićević, biznismen iz Novog Sada koji je uhapšen sa Milošem Vučevićem: Član uprave Jugoslovenskog rečnog brodarstva, podigao kredit kod Alta banke",
+   "updated": "2026-12-21T19:01:16+00:00"
   },
   "https://nova.rs/vesti/biznis/ko-su-viceguverneri-koji-tvrde-da-o-sluaju-alte-nista-nisu-znali": {
    "first_seen": "2026-11-04T17:30:47+00:00",
