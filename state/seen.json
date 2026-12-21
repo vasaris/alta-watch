@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T06:22:34+00:00",
-    "n": 33550,
+    "n": 33551,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T11:34:46+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-21T11:36:19+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-21T11:35:16+00:00",
-   "elapsed_s": 29,
-   "llm_calls": 0,
+   "at": "2026-12-21T11:38:39+00:00",
+   "elapsed_s": 139,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33552,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 33553,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -7918,6 +7918,18 @@
    "title": "Требования профсоюза «Opstanak» к министрам здравоохранения и труда",
    "title_src": "Kako je guvernerka govorila pre samo mesec dana: „Nijedna banka, bilo mala ili velika, nije pošteđena nadzora“",
    "updated": "2026-11-02T14:56:45+00:00"
+  },
+  "https://novaekonomija.rs/vesti-iz-zemlje/kako-je-rastao-pritisak-na-postansku-stedionicu-pred-danasnje-slusanje-narodne-banke-u-skupstini-srbije": {
+   "first_seen": "2026-12-21T11:38:39+00:00",
+   "kind": "press",
+   "novelty": 0,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 0,
+   "status": "rejected",
+   "title": "Министр Сербии о газоснабжении из России",
+   "title_src": "Kako je rastao pritisak na Poštansku štedionicu: Pred današnje slušanje Narodne banke u Skupštini Srbije",
+   "updated": "2026-12-21T11:38:39+00:00"
   },
   "https://novaekonomija.rs/vesti-iz-zemlje/ko-je-davor-macura-kome-je-nbs-upravo-zatvorila-alta-banku-biznismen-blizak-sns-u-cija-se-imperija-urusava": {
    "first_seen": "2026-10-31T11:17:01+00:00",
