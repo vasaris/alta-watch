@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T00:20:40+00:00",
-    "n": 33387,
+    "n": 33388,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T06:10:39+00:00",
+   "at": "2026-12-21T06:12:41+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-20",
   "last_run": {
-   "at": "2026-12-21T06:10:56+00:00",
-   "elapsed_s": 16,
-   "llm_calls": 0,
+   "at": "2026-12-21T06:13:13+00:00",
+   "elapsed_s": 32,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -305,13 +305,13 @@
   "sources": {
    "alta": 0,
    "aod": 60,
-   "nbs": 0
+   "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33389,
+   "ALTA": 33390,
    "AOD новости": 0,
    "AOD объявления": 0,
-   "NBS": 1
+   "NBS": 0
   }
  },
  "pending": {
@@ -7420,6 +7420,17 @@
    "title": "Pirotu 400 miliona dinara ostalo u Alta banci: Gradonačelnik najavljuje moguću tužbu i protiv NBS",
    "title_src": "Pirotu 400 miliona dinara ostalo u Alta banci: Gradonačelnik najavljuje moguću tužbu i protiv NBS",
    "updated": "2026-11-13T12:14:35+00:00"
+  },
+  "https://nova.rs/vesti/politika/skupstinski-odbor-za-finansije-danas-o-alta-banci-i-telekomu-srbija": {
+   "first_seen": "2026-12-21T06:13:13+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "relevance": 5,
+   "status": "dup",
+   "title": "Парламентский комитет по финансам рассмотрит отчёты NBS об ALTA банке",
+   "title_src": "Skupštinski Odbor za finansije danas o Alta banci i Telekomu Srbija",
+   "updated": "2026-12-21T06:13:13+00:00"
   },
   "https://nova.rs/vesti/politika/srdjan-milivojevic-u-slucaju-alta-banke-ispitati-ulogu-jorgovanke-tabakovic-sinise-malog-tanje-vukic-i-zvonka-veselinovica": {
    "first_seen": "2026-11-02T15:04:57+00:00",
