@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T12:25:59+00:00",
-    "n": 33678,
+    "n": 33679,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T15:52:16+00:00",
+   "at": "2026-12-21T15:54:36+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-21T15:52:41+00:00",
-   "elapsed_s": 24,
+   "at": "2026-12-21T15:55:07+00:00",
+   "elapsed_s": 30,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -308,39 +308,16 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33680,
+   "ALTA": 33681,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "21.12.2026 15:23",
-    "first": "Дата обнаружения проблема: 28 октября 2026 (невыполненные платежи, отсутствие наличности в сейфе).",
-    "important": false,
-    "kind": "press",
-    "outlet": "Forbes Srbija",
-    "tags": [
-     "регулятор",
-     "суд",
-     "активы",
-     "сроки"
-    ],
-    "title": "Таbaković: NBS до 28 октября не имела информации о проблемах в Alta banci",
-    "title_src": "Tabaković: NBS do 28. oktobra nije imala informacije da postoji problem u Alta banci",
-    "ts": 1797866698.688376,
-    "url": "https://forbes.n1info.rs/vesti/tabakovic-nbs-do-28-oktobra-nije-imala-informacije-da-postoji-problem-u-alta-banci"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "В Alta банке застряло 190 млн динаров муниципального бюджета Бачка-Топола на ночном депозите",
-   "ts": 1795773162.7872872,
-   "url": "https://n1info.rs/biznis/iz-budzeta-opstine-backa-topola-u-alta-banci-ostalo-190-miliona-dinara-kroz-prekonocni-depozit"
-  },
   {
    "text": "AOD нанимает аудитора для проверки финансового состояния Alta банки",
    "ts": 1795773162.7873256,
@@ -535,6 +512,11 @@
    "text": "Парламентский комитет по финансам рассмотрит отчёт NBS об ALTA банке",
    "ts": 1797781481.843047,
    "url": "https://insajder.net/prenosimo/skupstinski-odbor-za-finansije-sutra-o-izvestaju-nbs-o-alta-banci"
+  },
+  {
+   "text": "Таbaković: NBS до 28 октября не имела информации о проблемах в Alta banci",
+   "ts": 1797868505.776994,
+   "url": "https://forbes.n1info.rs/vesti/tabakovic-nbs-do-28-oktobra-nije-imala-informacije-da-postoji-problem-u-alta-banci"
   }
  ],
  "retry_items": {},
@@ -2614,13 +2596,21 @@
   "https://forbes.n1info.rs/vesti/tabakovic-nbs-do-28-oktobra-nije-imala-informacije-da-postoji-problem-u-alta-banci": {
    "first_seen": "2026-12-21T15:24:58+00:00",
    "kind": "press",
+   "message_id": 400,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-21T15:55:05+00:00",
+   "status": "sent",
+   "tags": [
+    "регулятор",
+    "суд",
+    "активы",
+    "сроки"
+   ],
    "title": "Таbaković: NBS до 28 октября не имела информации о проблемах в Alta banci",
    "title_src": "Tabaković: NBS do 28. oktobra nije imala informacije da postoji problem u Alta banci",
-   "updated": "2026-12-21T15:24:58+00:00"
+   "updated": "2026-12-21T15:55:05+00:00"
   },
   "https://forbes.n1info.rs/vesti/tok-27-oktobra-upucen-zahtev-za-proveru-poslovanja-alta-banke-prijava-nbs-stigla-danas": {
    "attempts": 25,
