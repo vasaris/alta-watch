@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T12:25:59+00:00",
-    "n": 33663,
+    "n": 33664,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T15:22:24+00:00",
+   "at": "2026-12-21T15:24:16+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-21T15:22:59+00:00",
-   "elapsed_s": 34,
-   "llm_calls": 0,
+   "at": "2026-12-21T15:24:58+00:00",
+   "elapsed_s": 41,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,14 +308,32 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33665,
+   "ALTA": 33666,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": []
+  "press": [
+   {
+    "date": "21.12.2026 15:23",
+    "first": "Дата обнаружения проблема: 28 октября 2026 (невыполненные платежи, отсутствие наличности в сейфе).",
+    "important": false,
+    "kind": "press",
+    "outlet": "Forbes Srbija",
+    "tags": [
+     "регулятор",
+     "суд",
+     "активы",
+     "сроки"
+    ],
+    "title": "Таbaković: NBS до 28 октября не имела информации о проблемах в Alta banci",
+    "title_src": "Tabaković: NBS do 28. oktobra nije imala informacije da postoji problem u Alta banci",
+    "ts": 1797866698.688376,
+    "url": "https://forbes.n1info.rs/vesti/tabakovic-nbs-do-28-oktobra-nije-imala-informacije-da-postoji-problem-u-alta-banci"
+   }
+  ]
  },
  "recent": [
   {
@@ -2592,6 +2610,17 @@
    "title": "Skupštinski Odbor za finansije razmatraće i poslovanje Alta banke, Poštanske štedionice i Telekoma",
    "title_src": "Skupštinski Odbor za finansije razmatraće i poslovanje Alta banke, Poštanske štedionice i Telekoma",
    "updated": "2026-12-08T16:40:31+00:00"
+  },
+  "https://forbes.n1info.rs/vesti/tabakovic-nbs-do-28-oktobra-nije-imala-informacije-da-postoji-problem-u-alta-banci": {
+   "first_seen": "2026-12-21T15:24:58+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "relevance": 6,
+   "status": "pending",
+   "title": "Таbaković: NBS до 28 октября не имела информации о проблемах в Alta banci",
+   "title_src": "Tabaković: NBS do 28. oktobra nije imala informacije da postoji problem u Alta banci",
+   "updated": "2026-12-21T15:24:58+00:00"
   },
   "https://forbes.n1info.rs/vesti/tok-27-oktobra-upucen-zahtev-za-proveru-poslovanja-alta-banke-prijava-nbs-stigla-danas": {
    "attempts": 25,
