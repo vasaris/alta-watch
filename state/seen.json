@@ -269,19 +269,19 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T06:22:34+00:00",
-    "n": 33451,
+    "n": 33452,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T08:16:25+00:00",
+   "at": "2026-12-21T08:18:19+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-21T08:16:52+00:00",
+   "at": "2026-12-21T08:18:45+00:00",
    "elapsed_s": 26,
    "llm_calls": 0,
    "llm_down": null,
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33453,
+   "ALTA": 33454,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -40770,6 +40770,14 @@
    "status": "rejected",
    "title": "Препоруке учесницима на тржишту осигурања и добровољних пензијских фондова",
    "updated": "2026-12-18T15:10:56+00:00"
+  },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21974": {
+   "first_seen": "2026-12-21T08:18:34+00:00",
+   "posted": false,
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "IPS НБС систем – нови рекорд броја плаћања",
+   "updated": "2026-12-21T08:18:34+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=22&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
