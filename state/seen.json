@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T06:22:34+00:00",
-    "n": 33440,
+    "n": 33441,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T07:54:53+00:00",
+   "at": "2026-12-21T07:56:19+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-20",
   "last_run": {
-   "at": "2026-12-21T07:55:13+00:00",
-   "elapsed_s": 20,
-   "llm_calls": 0,
+   "at": "2026-12-21T07:57:00+00:00",
+   "elapsed_s": 40,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33442,
+   "ALTA": 33443,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -4647,6 +4647,17 @@
    "title": "Alta banka в контексте истории банкротств в Сербии: пять активных процедур, рекордсмены — Beogradska banka и Jugobanka",
    "title_src": "Koje su sve banke ostale bez dozvole za rad u Srbiji: Beogradska banka i Jugobanka u stečaju već 25 godina",
    "updated": "2026-12-13T18:01:19+00:00"
+  },
+  "https://n1info.rs/biznis/kome-je-najvise-porastao-profit-u-2025-u-vrhu-liste-wmg-grupa-alta-grupa-cetvrta": {
+   "first_seen": "2026-12-21T07:57:00+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "relevance": 2,
+   "status": "dup",
+   "title": "Alta grupa заняла 4-е место по росту прибыли в 2025 году — данные APR",
+   "title_src": "Kome je najviše porastao profit u 2025: U vrhu liste WMG grupa, Alta grupa četvrta",
+   "updated": "2026-12-21T07:57:00+00:00"
   },
   "https://n1info.rs/biznis/kompanije-od-danas-ponovo-mogu-da-isplacuju-plate-preko-racuna-u-alta-banci-bitolj": {
    "first_seen": "2026-11-11T16:55:37+00:00",
