@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T12:25:59+00:00",
-    "n": 33668,
+    "n": 33669,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T15:32:19+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-21T15:34:21+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-21T15:32:46+00:00",
-   "elapsed_s": 27,
-   "llm_calls": 0,
+   "at": "2026-12-21T15:36:50+00:00",
+   "elapsed_s": 149,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33670,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 33671,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -8176,6 +8176,16 @@
    "title": "Туризм в Сербии: статистика октября 2026",
    "title_src": "Radar: Rok za objekte Ekspa pomeren na 23. decembar, radnika na gradilištu manje za petinu",
    "updated": "2026-12-05T10:58:38+00:00"
+  },
+  "https://novaekonomija.rs/vesti-iz-zemlje/savet-guvernera-nbs-ne-razmatra-razresenje-guvernerke-jorgovanke-tabakovic": {
+   "first_seen": "2026-12-21T15:36:50+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://www.danas.rs/vesti/ekonomija/savet-guvernera-nbs-ne-razmatra-razresenje-jorgovanke-tabakovic",
+   "status": "dup",
+   "title": "Savet guvernera NBS ne razmatra razrešenje guvernerke Jorgovanke Tabaković",
+   "title_src": "Savet guvernera NBS ne razmatra razrešenje guvernerke Jorgovanke Tabaković",
+   "updated": "2026-12-21T15:36:50+00:00"
   },
   "https://novaekonomija.rs/vesti-iz-zemlje/skupstinski-odbor-za-finansije-razmatrace-i-poslovanje-alta-banke-postanske-stedionice-i-telekoma": {
    "first_seen": "2026-12-08T15:40:57+00:00",
@@ -17589,6 +17599,17 @@
    "title": "Владелец ALTA Давор Макура допрашивается в прокуратуре по организованной преступности",
    "title_src": "Saslušanje Davora Macure zakazano za danas u 19 časova",
    "updated": "2026-11-03T14:24:50+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/savet-guvernera-nbs-ne-razmatra-razresenje-jorgovanke-tabakovic": {
+   "first_seen": "2026-12-21T15:36:50+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "relevance": 3,
+   "status": "dup",
+   "title": "Совет управляющих NBS не рассматривает отставку Таbaković; объявлена внутренняя проверка Alta банка",
+   "title_src": "Savet guvernera NBS ne razmatra razrešenje Jorgovanke Tabaković",
+   "updated": "2026-12-21T15:36:50+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/sdsm-vlasnik-alta-banke-davor-macura-u-severnoj-makeodniji-poseduje-i-osiguravajucu-kucu": {
    "first_seen": "2026-11-04T08:59:13+00:00",
