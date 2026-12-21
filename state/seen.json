@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T12:25:59+00:00",
-    "n": 33625,
+    "n": 33626,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T14:06:18+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-21T14:08:18+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-21T14:06:43+00:00",
-   "elapsed_s": 25,
-   "llm_calls": 0,
+   "at": "2026-12-21T14:10:43+00:00",
+   "elapsed_s": 144,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33627,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 33628,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -3602,6 +3602,17 @@
    "title": "Прокуратура: арестована третья лица в деле о хищении из Alta; уточнены обвинения",
    "title_src": "Oglasio se TOK: Pored brata Davora Macure i direktorke Alta grupe uhapšena još jedna osoba, poznato šta im se stavlja na teret",
    "updated": "2026-11-26T12:07:08+00:00"
+  },
+  "https://insajder.net/prenosimo/pocela-sednica-skupstinskog-odbora-za-finansije-o-alta-banci-prisustvuje-i-guvernerka-nbs": {
+   "first_seen": "2026-12-21T14:10:43+00:00",
+   "kind": "press",
+   "novelty": 3,
+   "posted": false,
+   "relevance": 5,
+   "status": "dup",
+   "title": "Парламентский комитет по финансам рассмотрит отчёт NBS об ALTA банке",
+   "title_src": "Počela sednica Skupštinskog Odbora za finansije o Alta banci, prisustvuje i guvernerka NBS",
+   "updated": "2026-12-21T14:10:43+00:00"
   },
   "https://insajder.net/prenosimo/poreska-uprava-objavila-obavestenje-za-obveznike-koji-su-u-alta-banci-imali-racune": {
    "first_seen": "2026-11-20T18:05:32+00:00",
