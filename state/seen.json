@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T12:25:59+00:00",
-    "n": 33627,
+    "n": 33628,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T14:10:59+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-21T14:12:18+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-21T14:11:38+00:00",
-   "elapsed_s": 38,
-   "llm_calls": 0,
+   "at": "2026-12-21T14:14:40+00:00",
+   "elapsed_s": 142,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33629,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 33630,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -17202,6 +17202,17 @@
    "title": "Четвёртая попытка продажи Alta banke Bitolj не удалась; осталось две аукции",
    "title_src": "Neuspeo i četvrti pokušaj prodaje Alta banke Bitolj, ostaju još dva",
    "updated": "2026-12-03T14:40:59+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/niko-nije-drzao-povez-na-ocima-jorgovanka-tabakovic-tvrdi-da-do-28-oktobra-nista-u-alta-banci-nije-ukazivalo-na-probleme": {
+   "first_seen": "2026-12-21T14:14:40+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "relevance": 5,
+   "status": "dup",
+   "title": "Таба­кович: до 28 октября NBS не имела признаков проблем в ALTA банке",
+   "title_src": "„Niko nije držao povez na očima“: Jorgovanka Tabaković tvrdi da do 28. oktobra ništa u Alta banci nije ukazivalo na probleme",
+   "updated": "2026-12-21T14:14:40+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/nova-rs-uhapsen-davor-macura-vlasnik-alta-banke": {
    "first_seen": "2026-11-02T10:33:08+00:00",
