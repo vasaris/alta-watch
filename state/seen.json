@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T06:22:34+00:00",
-    "n": 33486,
+    "n": 33487,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T09:26:16+00:00",
+   "at": "2026-12-21T09:28:18+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-21T09:26:42+00:00",
-   "elapsed_s": 25,
-   "llm_calls": 0,
+   "at": "2026-12-21T09:28:56+00:00",
+   "elapsed_s": 38,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33488,
+   "ALTA": 33489,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -16827,6 +16827,17 @@
    "title": "Экс-губернатор НБС Шошкич: крах Alta банка можно было предотвратить своевременной реакцией регулятора",
    "title_src": "„Studentska lista je vrlo jasna – kurs će biti fiksan“: Dejan Šoškić i o prodaji NIS, Alta banci…",
    "updated": "2026-11-09T20:01:16+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/lsv-zatrazila-smenu-guvernerke-nbs-i-rukovodstva-agencije-za-osiguranje-depozita": {
+   "first_seen": "2026-12-21T09:28:56+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "relevance": 3,
+   "status": "dup",
+   "title": "LSV требует отставки главы NBS и руководства AOD из-за кризиса Alta банка",
+   "title_src": "LSV zatražila smenu guvernerke NBS i rukovodstva Agencije za osiguranje depozita",
+   "updated": "2026-12-21T09:28:56+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/makedonija-prodaje-bitoljsku-alta-banku": {
    "first_seen": "2026-11-06T19:35:55+00:00",
