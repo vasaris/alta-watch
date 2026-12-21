@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T12:25:59+00:00",
-    "n": 33609,
+    "n": 33610,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T13:34:27+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-21T13:36:21+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-21T13:34:45+00:00",
-   "elapsed_s": 17,
-   "llm_calls": 0,
+   "at": "2026-12-21T13:38:40+00:00",
+   "elapsed_s": 138,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -304,14 +304,14 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
-   "nbs": 0
+   "aod": 0,
+   "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33611,
-   "AOD новости": 0,
-   "AOD объявления": 0,
-   "NBS": 1
+   "ALTA": 33612,
+   "AOD новости": 1,
+   "AOD объявления": 1,
+   "NBS": 0
   }
  },
  "pending": {
@@ -1931,6 +1931,17 @@
    "title": "Государственный прокурор Северной Македонии: ведётся предварительное расследование по делу Alta banke Bitolj",
    "title_src": "Državni tužilac S. Makedonije: Vodi se predistraga u vezi slučaja Alta banke Bitolj",
    "updated": "2026-12-18T18:13:08+00:00"
+  },
+  "https://beta.rs/content/258090-sednica-odbora-za-finansije-na-dnevnom-redu-izvestaj-o-alta-banci": {
+   "first_seen": "2026-12-21T13:38:40+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "relevance": 3,
+   "status": "dup",
+   "title": "Парламентский комитет по финансам рассмотрит отчёт NBS об ALTA банке",
+   "title_src": "Sednica Odbora za finansije: Na dnevnom redu izveštaj o Alta banci",
+   "updated": "2026-12-21T13:38:40+00:00"
   },
   "https://bizlife.rs/18-banaka-milijarde-na-racunima-ovako-izgleda-domace-bankarsko-trziste": {
    "first_seen": "2026-11-03T09:33:07+00:00",
