@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-21T12:25:59+00:00",
-    "n": 33689,
+    "n": 33690,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-21T16:14:16+00:00",
+   "at": "2026-12-21T16:16:21+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-21T16:14:48+00:00",
-   "elapsed_s": 32,
+   "at": "2026-12-21T16:16:50+00:00",
+   "elapsed_s": 29,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 33691,
+   "ALTA": 33692,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -12113,6 +12113,16 @@
    "title": "Парламент обсудит ALTA банк: заседания комитетов и консультации",
    "title_src": "Sutra brojni sastanci u Skupštini: Rasprave o Alta banci, ostavci Đajića, Čupić na konsultacijama",
    "updated": "2026-12-20T20:22:51+00:00"
+  },
+  "https://www.021.rs/info/srbija/465455/pocela-sednica-skupstinskog-odbora-za-finansije-o-alta-banci-prisustvuje-i-guvernerka-nbs": {
+   "first_seen": "2026-12-21T16:16:50+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://insajder.net/prenosimo/pocela-sednica-skupstinskog-odbora-za-finansije-o-alta-banci-prisustvuje-i-guvernerka-nbs",
+   "status": "dup",
+   "title": "Počela sednica Skupštinskog Odbora za finansije o Alta banci, prisustvuje i guvernerka NBS",
+   "title_src": "Počela sednica Skupštinskog Odbora za finansije o Alta banci, prisustvuje i guvernerka NBS",
+   "updated": "2026-12-21T16:16:50+00:00"
   },
   "https://www.021.rs/info/vojvodina/460943/pocinje-isplata-osiguranih-depozita-alta-banke-nesiguran-ostatak-novca-rusa-iz-subotice": {
    "first_seen": "2026-11-10T14:53:13+00:00",
