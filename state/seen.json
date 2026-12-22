@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-22T12:30:03+00:00",
-    "n": 34319,
+    "n": 34320,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-22T13:14:20+00:00",
+   "at": "2026-12-22T13:16:15+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-22",
   "last_run": {
-   "at": "2026-12-22T13:14:48+00:00",
+   "at": "2026-12-22T13:16:43+00:00",
    "elapsed_s": 27,
-   "llm_calls": 0,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 34321,
+   "ALTA": 34322,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -11722,6 +11722,17 @@
    "title": "Выручка от продажи Alta banke Bitolj поступит в Сербию",
    "title_src": "Novac od prodaje Alta banke Bitolj biće uplaćen Srbiji",
    "updated": "2026-12-22T06:51:10+00:00"
+  },
+  "https://www.021.rs/info/biznis-i-ekonomija/465547/soskic-nismo-zadovoljni-odgovorima-tabakovic-istrajacemo-u-utvrdjivanju-odgovornosti-nbs-u-slucaju-alta-banke": {
+   "first_seen": "2026-12-22T13:16:43+00:00",
+   "kind": "press",
+   "novelty": 3,
+   "posted": false,
+   "relevance": 5,
+   "status": "dup",
+   "title": "Парламентский комитет недоволен ответами главы NBS по Alta banka, требует расследования",
+   "title_src": "Šoškić: Nismo zadovoljni odgovorima Tabaković, istrajaćemo u utvrđivanju odgovornosti NBS u slučaju Alta banke",
+   "updated": "2026-12-22T13:16:43+00:00"
   },
   "https://www.021.rs/info/region-i-svet/461036/kompanije-od-danas-ponovo-mogu-da-isplacuju-plate-preko-racuna-u-alta-banci-bitolj": {
    "first_seen": "2026-11-11T16:39:34+00:00",
