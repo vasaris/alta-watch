@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-22T06:30:03+00:00",
-    "n": 34150,
+    "n": 34151,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-22T07:32:54+00:00",
+   "at": "2026-12-22T07:34:19+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-22T07:33:19+00:00",
-   "elapsed_s": 24,
-   "llm_calls": 0,
+   "at": "2026-12-22T07:34:58+00:00",
+   "elapsed_s": 38,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 34152,
+   "ALTA": 34153,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -3388,6 +3388,18 @@
    "title": "Народный банк Северной Македонии: крупных переводов между Alta Bitolj и Сербией/Россией не было",
    "title_src": "Narodna banka Severne Makedonije: Nije bilo većih transfera u i iz Srbije preko Alta banke Bitolj",
    "updated": "2026-11-05T15:09:08+00:00"
+  },
+  "https://insajder.net/prenosimo/narodna-banka-severne-makedonije-novac-od-prodaje-alta-banke-bitolj-prebacice-srbiji": {
+   "first_seen": "2026-12-22T07:34:58+00:00",
+   "kind": "press",
+   "novelty": 9,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 7,
+   "status": "rejected",
+   "title": "Центробанк Северной Македонии переведёт выручку от продажи Alta banke Bitolj в AOD Сербии",
+   "title_src": "Narodna banka Severne Makedonije novac od prodaje Alta banke Bitolj prebaciće Srbiji",
+   "updated": "2026-12-22T07:34:58+00:00"
   },
   "https://insajder.net/prenosimo/narodna-banka-severne-makedonije-pratimo-sve-okolnosti-koje-mogu-uticati-na-rad-alta-banke-bitolj": {
    "first_seen": "2026-10-31T20:11:10+00:00",
