@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-22T06:30:03+00:00",
-    "n": 34128,
+    "n": 34129,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-22T06:48:16+00:00",
+   "at": "2026-12-22T06:50:29+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-22T06:48:55+00:00",
-   "elapsed_s": 39,
+   "at": "2026-12-22T06:51:10+00:00",
+   "elapsed_s": 40,
    "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 34130,
+   "ALTA": 34131,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -11623,6 +11623,18 @@
    "title": "Председатель Совета управляющих NBS: нет оснований для отстранения Йоргованки Табаковић",
    "title_src": "Predsednik Saveta guvernera NBS: Nema razloga za razrešenje Jorgovanke Tabaković",
    "updated": "2026-12-22T06:04:46+00:00"
+  },
+  "https://www.021.rs/info/biznis-i-ekonomija/465502/novac-od-prodaje-alta-banke-bitolj-bice-uplacen-srbiji": {
+   "first_seen": "2026-12-22T06:51:10+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "Выручка от продажи Alta banke Bitolj поступит в Сербию",
+   "title_src": "Novac od prodaje Alta banke Bitolj biće uplaćen Srbiji",
+   "updated": "2026-12-22T06:51:10+00:00"
   },
   "https://www.021.rs/info/region-i-svet/461036/kompanije-od-danas-ponovo-mogu-da-isplacuju-plate-preko-racuna-u-alta-banci-bitolj": {
    "first_seen": "2026-11-11T16:39:34+00:00",
