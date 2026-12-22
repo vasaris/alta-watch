@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-22T12:30:03+00:00",
-    "n": 34327,
+    "n": 34328,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-22T13:30:41+00:00",
+   "at": "2026-12-22T13:32:20+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-22",
   "last_run": {
-   "at": "2026-12-22T13:31:17+00:00",
-   "elapsed_s": 35,
+   "at": "2026-12-22T13:32:53+00:00",
+   "elapsed_s": 32,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 34329,
+   "ALTA": 34330,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -17973,6 +17973,16 @@
    "title": "Шошкич: если банк откроет сейф и покажет деньги — бегите из этого банка",
    "title_src": "Šoškić: Kada vam banka otvori sef i pokaže novac, bežite iz te banke",
    "updated": "2026-11-05T15:46:35+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/soskic-istrajacemo-u-utvrdjivanju-odgovornosti-nbs-u-slucaju-alta-banka": {
+   "first_seen": "2026-12-22T13:32:53+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://beta.rs/content/258143-dejan-soskic-istrajacemo-u-utvrdivanju-odgovornosti-nbs-u-slucaju-alta-banka",
+   "status": "dup",
+   "title": "Šoškić: Istrajaćemo u utvrđivanju odgovornosti NBS u slučaju Alta banka",
+   "title_src": "Šoškić: Istrajaćemo u utvrđivanju odgovornosti NBS u slučaju Alta banka",
+   "updated": "2026-12-22T13:32:53+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/sta-ce-biti-sa-ideom-rodom-i-merkatorom-nakon-oduzimanja-dozvole-alta-banci": {
    "first_seen": "2026-11-02T16:41:00+00:00",
