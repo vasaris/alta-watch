@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-22T18:32:34+00:00",
-    "n": 34477,
+    "n": 34478,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-22T18:38:19+00:00",
+   "at": "2026-12-22T18:40:26+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-22",
   "last_run": {
-   "at": "2026-12-22T18:38:50+00:00",
-   "elapsed_s": 31,
-   "llm_calls": 0,
+   "at": "2026-12-22T18:41:09+00:00",
+   "elapsed_s": 42,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 34479,
+   "ALTA": 34480,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -4112,6 +4112,18 @@
    "title": "Град Пирот требует возврата 3,3 млн евро, депонированных в Alta банке; критикует NBS за отсутствие предупреждений",
    "title_src": "\"Nismo imali upozorenja od NBS da je banka ugrožena\": Grad Pirot potražuje novac od Alta banke u stečaju",
    "updated": "2026-11-05T13:48:52+00:00"
+  },
+  "https://insajder.net/teme/ognjen-radonjic-da-li-je-davor-macura-bio-na-sastanku-sa-guvernerkom-nbs-dan-pre-oduzimanja-dozvole-alta-banci-video": {
+   "first_seen": "2026-12-22T18:41:09+00:00",
+   "kind": "press",
+   "novelty": 6,
+   "posted": false,
+   "reason": "непроверенные утверждения",
+   "relevance": 5,
+   "status": "signal",
+   "title": "Экономист Радоньич: вопросы к прокуратуре о влиянии на решение NBS об отзыве лицензии Alta",
+   "title_src": "Ognjen Radonjić: Da li je Davor Macura bio na sastanku sa guvernerkom NBS dan pre oduzimanja dozvole Alta banci? (VIDEO)",
+   "updated": "2026-12-22T18:41:09+00:00"
   },
   "https://insajder.net/teme/po-kojim-su-kriterijumima-javna-preduzeca-i-gradske-uprave-donosile-odluku-o-saradnji-sa-alta-bankom-video": {
    "first_seen": "2026-12-19T12:05:36+00:00",
@@ -58445,12 +58457,6 @@
  "signals": [
   {
    "reason": "непроверенные утверждения",
-   "title": "Хозяйственный суд Белграда объявил Alta banku банкротом",
-   "ts": "2026-11-03T11:08:16+00:00",
-   "url": "https://t.me/volna_srbjia/3318"
-  },
-  {
-   "reason": "непроверенные утверждения",
    "title": "Оппозиция Нови-Сада: в Alta заблокировано ~6 млрд динаров городских средств",
    "ts": "2026-11-03T19:50:36+00:00",
    "url": "https://t.me/Serbia/107500"
@@ -58742,6 +58748,12 @@
    "title": "Владелец Alta banka Давор Мацура в списке задержанных по подозрению в злоупотреблении полномочиями",
    "ts": "2026-12-22T17:00:40+00:00",
    "url": "https://t.me/Serbia/109439"
+  },
+  {
+   "reason": "непроверенные утверждения",
+   "title": "Экономист Радоньич: вопросы к прокуратуре о влиянии на решение NBS об отзыве лицензии Alta",
+   "ts": "2026-12-22T18:40:26+00:00",
+   "url": "https://insajder.net/teme/ognjen-radonjic-da-li-je-davor-macura-bio-na-sastanku-sa-guvernerkom-nbs-dan-pre-oduzimanja-dozvole-alta-banci-video"
   }
  ]
 }
