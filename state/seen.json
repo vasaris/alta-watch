@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-22T06:30:03+00:00",
-    "n": 34199,
+    "n": 34200,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-22T09:10:24+00:00",
+   "at": "2026-12-22T09:12:20+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-22",
   "last_run": {
-   "at": "2026-12-22T09:10:47+00:00",
-   "elapsed_s": 23,
+   "at": "2026-12-22T09:12:50+00:00",
+   "elapsed_s": 29,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 34201,
+   "ALTA": 34202,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -17197,6 +17197,16 @@
    "title": "Народный банк Северной Македонии: с понедельника откроется экспозитура Alta банки в Прилепе",
    "title_src": "Narodna banka S. Makedonije: Od ponedeljka će raditi i ekspozitura Alta banke u Prilepu",
    "updated": "2026-11-13T11:49:20+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/narodna-banka-severne-makedonije-ce-novac-od-prodaje-alta-banke-bitolj-uplatiti-srbiji": {
+   "first_seen": "2026-12-22T09:12:50+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://novaekonomija.rs/vesti-iz-zemlje/narodna-banka-severne-makedonije-ce-novac-od-prodaje-alta-banke-bitolj-uplatiti-srbiji",
+   "status": "dup",
+   "title": "Narodna banka Severne Makedonije će novac od prodaje Alta banke Bitolj uplatiti Srbiji",
+   "title_src": "Narodna banka Severne Makedonije će novac od prodaje Alta banke Bitolj uplatiti Srbiji",
+   "updated": "2026-12-22T09:12:50+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/narodna-banka-severne-makedonije-navodi-o-transferima-novca-iz-srbije-su-neproverene-tvrdnje": {
    "first_seen": "2026-10-31T11:20:40+00:00",
