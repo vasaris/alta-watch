@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-22T12:30:03+00:00",
-    "n": 34400,
+    "n": 34401,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-22T16:00:51+00:00",
+   "at": "2026-12-22T16:02:44+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-22",
   "last_run": {
-   "at": "2026-12-22T16:01:32+00:00",
-   "elapsed_s": 40,
+   "at": "2026-12-22T16:03:18+00:00",
+   "elapsed_s": 34,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -308,39 +308,16 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 34402,
+   "ALTA": 34403,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "22.12.2026 15:28",
-    "first": "Шошкич обвиняет NBS в потенциальном злоупотреблении статусом секретности и направил жалобы в Министерство юстиции и другие органы.",
-    "important": false,
-    "kind": "press",
-    "outlet": "N1",
-    "tags": [
-     "регулятор",
-     "суд",
-     "требования",
-     "активы"
-    ],
-    "title": "Парламентский комитет критикует ответы NBS по Alta banci: скрытие данных и системные пропуски",
-    "title_src": "Šoškić: Odgovori NBS u vezi sa propašću Alta banke jako loši - postoji niz propusta ne samo od strane guvernera",
-    "ts": 1797953477.730738,
-    "url": "https://n1info.rs/biznis/soskic-odgovori-nbs-u-vezi-sa-propascu-alta-banke-jako-losi-postoji-niz-propusta-ne-samo-od-strane-guvernera"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "AOD объявляет конкурс на независимый аудит финансового состояния Alta банки",
-   "ts": 1795773162.7873383,
-   "url": "https://beta.rs/content/256687-agencija-za-osiguranje-depozita-trazi-revizora-za-proveru-finansijskog-stanja-alta-banke"
-  },
   {
    "text": "Банка Поштанска штедионица выплатила вкладчикам Alta 63,2% застрахованных депозитов — Конкретные суммы выплат по состоянию на 26.11.2026 20:00: 214,96 млн евро (63,21% от застрахованных депозитов) — Разбивка по валютам: 139,421 млн евро (62,45%) и 8,886 млрд динаров (64,68%)",
    "ts": 1795773295.7771654,
@@ -535,6 +512,11 @@
    "text": "Парламентский комитет требует расследования ответственности NBS за Alta banka",
    "ts": 1797947096.7267914,
    "url": "https://nova.rs/vesti/biznis/soskic-istrajacemo-u-utvrdjivanju-odgovornosti-nbs-u-slucaju-alta-banka"
+  },
+  {
+   "text": "Парламентский комитет критикует ответы NBS по Alta banci: скрытие данных и системные пропуски",
+   "ts": 1797955396.609459,
+   "url": "https://n1info.rs/biznis/soskic-odgovori-nbs-u-vezi-sa-propascu-alta-banke-jako-losi-postoji-niz-propusta-ne-samo-od-strane-guvernera"
   }
  ],
  "retry_items": {},
@@ -5317,13 +5299,21 @@
   "https://n1info.rs/biznis/soskic-odgovori-nbs-u-vezi-sa-propascu-alta-banke-jako-losi-postoji-niz-propusta-ne-samo-od-strane-guvernera": {
    "first_seen": "2026-12-22T15:31:17+00:00",
    "kind": "press",
+   "message_id": 402,
    "novelty": 5,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-22T16:03:16+00:00",
+   "status": "sent",
+   "tags": [
+    "регулятор",
+    "суд",
+    "требования",
+    "активы"
+   ],
    "title": "Парламентский комитет критикует ответы NBS по Alta banci: скрытие данных и системные пропуски",
    "title_src": "Šoškić: Odgovori NBS u vezi sa propašću Alta banke jako loši - postoji niz propusta ne samo od strane guvernera",
-   "updated": "2026-12-22T15:31:17+00:00"
+   "updated": "2026-12-22T16:03:16+00:00"
   },
   "https://n1info.rs/biznis/soskic-skupstinski-odbor-za-finansije-razmatrace-i-poslovanje-alta-banke-postanske-stedionice-i-telekoma": {
    "first_seen": "2026-12-08T15:48:39+00:00",
