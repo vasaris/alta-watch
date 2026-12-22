@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-22T12:30:03+00:00",
-    "n": 34384,
+    "n": 34385,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-22T15:28:19+00:00",
+   "at": "2026-12-22T15:30:33+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-22",
   "last_run": {
-   "at": "2026-12-22T15:28:45+00:00",
-   "elapsed_s": 26,
-   "llm_calls": 0,
+   "at": "2026-12-22T15:31:17+00:00",
+   "elapsed_s": 44,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,14 +308,32 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 34386,
+   "ALTA": 34387,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": []
+  "press": [
+   {
+    "date": "22.12.2026 15:28",
+    "first": "Шошкич обвиняет NBS в потенциальном злоупотреблении статусом секретности и направил жалобы в Министерство юстиции и другие органы.",
+    "important": false,
+    "kind": "press",
+    "outlet": "N1",
+    "tags": [
+     "регулятор",
+     "суд",
+     "требования",
+     "активы"
+    ],
+    "title": "Парламентский комитет критикует ответы NBS по Alta banci: скрытие данных и системные пропуски",
+    "title_src": "Šoškić: Odgovori NBS u vezi sa propašću Alta banke jako loši - postoji niz propusta ne samo od strane guvernera",
+    "ts": 1797953477.730738,
+    "url": "https://n1info.rs/biznis/soskic-odgovori-nbs-u-vezi-sa-propascu-alta-banke-jako-losi-postoji-niz-propusta-ne-samo-od-strane-guvernera"
+   }
+  ]
  },
  "recent": [
   {
@@ -5295,6 +5313,17 @@
    "title": "Шошкич: ситуация в Почтовой сбербассе не сравнима с крахом Alta; меры по ликвидности уже действуют",
    "title_src": "Šoškić o Poštanskoj štedionici: Mere za očuvanje likvidnosti već na snazi, situacija nije uporediva sa krahom Alta banke",
    "updated": "2026-11-05T15:47:27+00:00"
+  },
+  "https://n1info.rs/biznis/soskic-odgovori-nbs-u-vezi-sa-propascu-alta-banke-jako-losi-postoji-niz-propusta-ne-samo-od-strane-guvernera": {
+   "first_seen": "2026-12-22T15:31:17+00:00",
+   "kind": "press",
+   "novelty": 5,
+   "posted": false,
+   "relevance": 6,
+   "status": "pending",
+   "title": "Парламентский комитет критикует ответы NBS по Alta banci: скрытие данных и системные пропуски",
+   "title_src": "Šoškić: Odgovori NBS u vezi sa propašću Alta banke jako loši - postoji niz propusta ne samo od strane guvernera",
+   "updated": "2026-12-22T15:31:17+00:00"
   },
   "https://n1info.rs/biznis/soskic-skupstinski-odbor-za-finansije-razmatrace-i-poslovanje-alta-banke-postanske-stedionice-i-telekoma": {
    "first_seen": "2026-12-08T15:48:39+00:00",
