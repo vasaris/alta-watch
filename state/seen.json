@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-22T12:30:03+00:00",
-    "n": 34323,
+    "n": 34324,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-22T13:23:08+00:00",
+   "at": "2026-12-22T13:24:35+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-22",
   "last_run": {
-   "at": "2026-12-22T13:23:45+00:00",
-   "elapsed_s": 37,
+   "at": "2026-12-22T13:25:05+00:00",
+   "elapsed_s": 29,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 34325,
+   "ALTA": 34326,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -3875,6 +3875,16 @@
    "title": "Парламентский комитет по финансам рассмотрит отчёт NBS об ALTA банке",
    "title_src": "Odbor za finansije sutra o izveštaju NBS o Alta banci, Administrativni odbor o ostavci Zorana Đajića",
    "updated": "2026-12-20T15:44:41+00:00"
+  },
+  "https://insajder.net/prenosimo/soskic-istrajacemo-u-utvrdivanju-odgovornosti-nbs-u-slucaju-alta-banka": {
+   "first_seen": "2026-12-22T13:25:05+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://beta.rs/content/258143-dejan-soskic-istrajacemo-u-utvrdivanju-odgovornosti-nbs-u-slucaju-alta-banka",
+   "status": "dup",
+   "title": "Šoškić: Istrajaćemo u utvrđivanju odgovornosti NBS u slučaju Alta banka",
+   "title_src": "Šoškić: Istrajaćemo u utvrđivanju odgovornosti NBS u slučaju Alta banka",
+   "updated": "2026-12-22T13:25:05+00:00"
   },
   "https://insajder.net/prenosimo/soskic-ogranicena-mogucnost-naplate-depozita-iz-licne-imovine-vlasnika-alta-banke": {
    "first_seen": "2026-11-05T16:13:52+00:00",
