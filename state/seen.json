@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-22T12:30:03+00:00",
-    "n": 34389,
+    "n": 34390,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-22T15:38:18+00:00",
+   "at": "2026-12-22T15:40:44+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-22",
   "last_run": {
-   "at": "2026-12-22T15:38:50+00:00",
-   "elapsed_s": 31,
+   "at": "2026-12-22T15:41:05+00:00",
+   "elapsed_s": 21,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 34391,
+   "ALTA": 34392,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -7098,6 +7098,16 @@
    "title": "Šoškić: Ne bi se desila Alta banka da je NBS postupala profesionalno i samostalno u odnosu na političku vlast",
    "title_src": "Šoškić: Ne bi se desila Alta banka da je NBS postupala profesionalno i samostalno u odnosu na političku vlast",
    "updated": "2026-11-09T08:03:07+00:00"
+  },
+  "https://nova.rs/vesti/biznis/soskic-odgovori-nbs-u-vezi-sa-propascu-alta-banke-jako-losi-postoji-niz-propusta-ne-samo-od-strane-guvernera": {
+   "first_seen": "2026-12-22T15:41:05+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://n1info.rs/biznis/soskic-odgovori-nbs-u-vezi-sa-propascu-alta-banke-jako-losi-postoji-niz-propusta-ne-samo-od-strane-guvernera",
+   "status": "dup",
+   "title": "Šoškić: Odgovori NBS u vezi sa propašću Alta banke jako loši, postoji niz propusta ne samo od strane guvernera",
+   "title_src": "Šoškić: Odgovori NBS u vezi sa propašću Alta banke jako loši, postoji niz propusta ne samo od strane guvernera",
+   "updated": "2026-12-22T15:41:05+00:00"
   },
   "https://nova.rs/vesti/biznis/sta-je-nbs-znala-o-trezoru-alta-banke": {
    "first_seen": "2026-11-04T10:01:40+00:00",
