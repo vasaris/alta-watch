@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-22T00:30:02+00:00",
-    "n": 34105,
+    "n": 34106,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-22T06:02:41+00:00",
+   "at": "2026-12-22T06:04:20+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-21",
   "last_run": {
-   "at": "2026-12-22T06:03:10+00:00",
-   "elapsed_s": 28,
-   "llm_calls": 0,
+   "at": "2026-12-22T06:04:46+00:00",
+   "elapsed_s": 26,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 34107,
+   "ALTA": 34108,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -11576,6 +11576,17 @@
    "title": "Парламентский комитет рассмотрит отчёт о банкротстве ALTA в понедельник",
    "title_src": "Skupštinski odbor u ponedeljak o poslovanju Alta banke i zaduženosti Telekoma",
    "updated": "2026-12-18T16:51:03+00:00"
+  },
+  "https://www.021.rs/info/biznis-i-ekonomija/465490/predsednik-saveta-guvernera-nbs-nema-razloga-za-razresenje-jorgovanke-tabakovic": {
+   "first_seen": "2026-12-22T06:04:46+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "relevance": 2,
+   "status": "dup",
+   "title": "Председатель Совета управляющих NBS: нет оснований для отстранения Йоргованки Табаковић",
+   "title_src": "Predsednik Saveta guvernera NBS: Nema razloga za razrešenje Jorgovanke Tabaković",
+   "updated": "2026-12-22T06:04:46+00:00"
   },
   "https://www.021.rs/info/region-i-svet/461036/kompanije-od-danas-ponovo-mogu-da-isplacuju-plate-preko-racuna-u-alta-banci-bitolj": {
    "first_seen": "2026-11-11T16:39:34+00:00",
