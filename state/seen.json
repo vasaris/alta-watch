@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-22T12:30:03+00:00",
-    "n": 34316,
+    "n": 34317,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-22T13:08:21+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-22T13:10:23+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-22",
   "last_run": {
-   "at": "2026-12-22T13:08:48+00:00",
-   "elapsed_s": 27,
-   "llm_calls": 0,
+   "at": "2026-12-22T13:12:56+00:00",
+   "elapsed_s": 152,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -304,18 +304,35 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 37
   },
   "src_fail": {
-   "ALTA": 34318,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 34319,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
  "pending": {
-  "press": []
+  "press": [
+   {
+    "date": "22.12.2026 13:10",
+    "first": "Парламентский Комитет по финансам требует расследования ответственности NBS за недостаточный надзор за Alta bankou",
+    "important": false,
+    "kind": "press",
+    "outlet": "Nova.rs",
+    "tags": [
+     "регулятор",
+     "суд",
+     "активы"
+    ],
+    "title": "Парламентский комитет требует расследования ответственности NBS за Alta banka",
+    "title_src": "Šoškić: Istrajaćemo u utvrđivanju odgovornosti NBS u slučaju Alta banka",
+    "ts": 1797945176.063005,
+    "url": "https://nova.rs/vesti/biznis/soskic-istrajacemo-u-utvrdjivanju-odgovornosti-nbs-u-slucaju-alta-banka"
+   }
+  ]
  },
  "recent": [
   {
@@ -7021,6 +7038,17 @@
    "status": "rejected",
    "title": "Sindikati: Nakon gašenja Alta banke zaštititi plate njenih službenika i uloge građana",
    "updated": "2026-10-31T17:12:43+00:00"
+  },
+  "https://nova.rs/vesti/biznis/soskic-istrajacemo-u-utvrdjivanju-odgovornosti-nbs-u-slucaju-alta-banka": {
+   "first_seen": "2026-12-22T13:12:56+00:00",
+   "kind": "press",
+   "novelty": 6,
+   "posted": false,
+   "relevance": 5,
+   "status": "pending",
+   "title": "Парламентский комитет требует расследования ответственности NBS за Alta banka",
+   "title_src": "Šoškić: Istrajaćemo u utvrđivanju odgovornosti NBS u slučaju Alta banka",
+   "updated": "2026-12-22T13:12:56+00:00"
   },
   "https://nova.rs/vesti/biznis/soskic-ne-bi-se-desila-alta-banka-da-je-nbs-postupala-profesionalno-i-samostalno-u-odnosu-na-politicku-vlast": {
    "first_seen": "2026-11-09T08:03:07+00:00",
