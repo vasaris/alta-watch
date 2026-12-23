@@ -269,20 +269,30 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-23T12:34:46+00:00",
-    "n": 35079,
+    "n": 35080,
     "since": "2026-11-04T14:42:29+00:00"
+   },
+   "источник AOD новости": {
+    "last_sent": "2026-12-23T14:55:32+00:00",
+    "n": 1,
+    "since": "2026-12-23T14:53:48+00:00"
+   },
+   "источник AOD объявления": {
+    "last_sent": "2026-12-23T14:55:33+00:00",
+    "n": 1,
+    "since": "2026-12-23T14:53:48+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-23T14:51:08+00:00",
+   "at": "2026-12-23T14:53:48+00:00",
    "dated": 0,
    "files": 0,
    "pages_ok": 0
   },
   "daily_report_date": "2026-12-23",
   "last_run": {
-   "at": "2026-12-23T14:53:33+00:00",
-   "elapsed_s": 144,
+   "at": "2026-12-23T14:56:24+00:00",
+   "elapsed_s": 155,
    "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
@@ -308,9 +318,9 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 35081,
-   "AOD новости": 2,
-   "AOD объявления": 2,
+   "ALTA": 35082,
+   "AOD новости": 3,
+   "AOD объявления": 3,
    "NBS": 0
   }
  },
@@ -3525,6 +3535,17 @@
    "title": "NBS обязал обменники срочно сменить банка после отзыва лицензии Alta",
    "title_src": "NBS: Menjači koji su imali ugovor sa Alta bankom da preduzmu odgovarajuće mere",
    "updated": "2026-11-02T12:14:45+00:00"
+  },
+  "https://insajder.net/prenosimo/nbs-o-slucaju-alta-banke-cinjenice-su-jedino-merilo-odgovornosti": {
+   "first_seen": "2026-12-23T14:56:24+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "relevance": 6,
+   "status": "dup",
+   "title": "NBS: решения об Alta принимались на основе закона и фактов, уголовные дела поданы",
+   "title_src": "NBS o slučaju Alta banke: Činjenice su jedino merilo odgovornosti",
+   "updated": "2026-12-23T14:56:24+00:00"
   },
   "https://insajder.net/prenosimo/nbs-obavestila-menjace-sa-ugovorima-sa-alta-bankom-o-nacinu-daljeg-postupanja": {
    "first_seen": "2026-11-06T14:23:27+00:00",
