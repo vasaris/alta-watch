@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-23T12:34:46+00:00",
-    "n": 35061,
+    "n": 35062,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-23T14:14:26+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-23T14:16:21+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-23",
   "last_run": {
-   "at": "2026-12-23T14:14:46+00:00",
-   "elapsed_s": 20,
-   "llm_calls": 0,
+   "at": "2026-12-23T14:19:03+00:00",
+   "elapsed_s": 162,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -304,25 +304,20 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
-   "nbs": 0
+   "aod": 0,
+   "nbs": 38
   },
   "src_fail": {
-   "ALTA": 35063,
-   "AOD новости": 0,
-   "AOD объявления": 0,
-   "NBS": 1
+   "ALTA": 35064,
+   "AOD новости": 1,
+   "AOD объявления": 1,
+   "NBS": 0
   }
  },
  "pending": {
   "press": []
  },
  "recent": [
-  {
-   "text": "Банка Поштанска штедионица выплатила вкладчикам Alta 63,2% застрахованных депозитов — Конкретные суммы выплат по состоянию на 26.11.2026 20:00: 214,96 млн евро (63,21% от застрахованных депозитов) — Разбивка по валютам: 139,421 млн евро (62,45%) и 8,886 млрд динаров (64,68%)",
-   "ts": 1795773295.7771654,
-   "url": "https://insajder.net/prenosimo/banka-postanska-stedionica-deponentima-alta-banke-u-stecaju-isplaceno-632-odsto-osiguranih-depozita"
-  },
   {
    "text": "Radar: 18 вопросов к Народному банку Сербии о надзоре за Alta банкой",
    "ts": 1795822603.6743796,
@@ -517,6 +512,11 @@
    "text": "Парламентский комитет критикует ответы NBS по Alta banci: скрытие данных и системные пропуски",
    "ts": 1797955396.609459,
    "url": "https://n1info.rs/biznis/soskic-odgovori-nbs-u-vezi-sa-propascu-alta-banke-jako-losi-postoji-niz-propusta-ne-samo-od-strane-guvernera"
+  },
+  {
+   "text": "NBS: решения об Alta принимались на основе закона и фактов, уголовные дела поданы — NBS подчёркивает независимость своих решений об отзыве лицензии Alta banka, принятых исключительно на основе закона, фактов и экспертных оценок в целях защиты интересов граждан, депозитариев и стабильности системы. —",
+   "ts": 1798035522.1914406,
+   "url": "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21979"
   }
  ],
  "retry_items": {},
@@ -41216,6 +41216,33 @@
    "status": "rejected",
    "title": "IPS НБС систем – нови рекорд броја плаћања",
    "updated": "2026-12-21T08:18:34+00:00"
+  },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21979": {
+   "first_seen": "2026-12-23T14:18:42+00:00",
+   "hash": "ab3ef13f85bc05f1",
+   "kind": "news",
+   "message_id": 403,
+   "novelty": 1,
+   "paras": [
+    "a17083d684",
+    "fdcdc0197f",
+    "631be693de",
+    "6877ed2da9",
+    "0aa4a37d33",
+    "484cd72742",
+    "81898d7364"
+   ],
+   "posted": true,
+   "relevance": 3,
+   "sent_at": "2026-12-23T14:18:42+00:00",
+   "status": "sent",
+   "tags": [
+    "регулятор",
+    "суд",
+    "банки"
+   ],
+   "title": "Чињенице су једино мерило одговорности, а њих утврђују независне институције",
+   "updated": "2026-12-23T14:18:42+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=22&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
