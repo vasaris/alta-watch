@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-24T00:36:54+00:00",
-    "n": 35545,
+    "n": 35546,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-24T06:32:39+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-24T06:34:19+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-23",
   "last_run": {
-   "at": "2026-12-24T06:33:28+00:00",
-   "elapsed_s": 49,
+   "at": "2026-12-24T06:36:40+00:00",
+   "elapsed_s": 141,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -290,7 +290,7 @@
   },
   "press": {
    "021": "ok:10",
-   "beta": "network_error",
+   "beta": "ok:10",
    "bizlife": "ok:10",
    "danas": "ok:50",
    "forbes": "ok:50",
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 35547,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 35548,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
