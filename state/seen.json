@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-25T06:42:05+00:00",
-    "n": 36324,
+    "n": 36325,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-25T08:38:16+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-25T08:40:27+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-25",
   "last_run": {
-   "at": "2026-12-25T08:38:42+00:00",
-   "elapsed_s": 25,
+   "at": "2026-12-25T08:42:59+00:00",
+   "elapsed_s": 151,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -304,43 +304,20 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 36326,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 36327,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "25.12.2026 08:07",
-    "first": "Иск T&M Group solutions к Alta группе на сумму 1,254 млрд динаров (свыше 10 млн евро) с требованием пробить правовую личность и возложить ответственность на акционеров.",
-    "important": false,
-    "kind": "press",
-    "outlet": "Nova.rs",
-    "tags": [
-     "требования",
-     "суд",
-     "активы",
-     "регулятор"
-    ],
-    "title": "Фирма Данета Шияна подала иск к Alta группе на сумму свыше 10 млн евро",
-    "title_src": "SAZNAJEMO Firma Daneta Šijana, koja je masovno dobijala poslove od države, tužila Davora Macuru i Alta grupu: U banci joj zarobljeno više od 10 miliona evra",
-    "ts": 1798186131.2481651,
-    "url": "https://nova.rs/vesti/biznis/firma-daneta-sijana-tuzila-davora-macuru-i-alta-grupu"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "Поштанская сбербанк выплатил 229 млн евро вкладчикам Alta банки в банкротстве — Выплачено 229 млн евро вкладчикам Alta банки через Банку Поштанска штедионица",
-   "ts": 1795865562.7268035,
-   "url": "https://www.021.rs/info/biznis-i-ekonomija/462827/postanska-stedionica-isplatila-229-miliona-evra-deponentima-alta-banke-u-stecaju"
-  },
   {
    "text": "АОД: процедура получения содержимого сейфов Alta банки с 30 ноября 2026 — Начало приёма заявок на получение содержимого сейфов: 30.11.2026 — Способы подачи заявки: электронная почта sefovi@altabanka.rs и телефон (09:00–15:00, рабочие дни)",
    "ts": 1795894040.8821635,
@@ -535,6 +512,11 @@
    "text": "Клиенты Intesa Invest пострадали от вложений в Alta банку через инвестфонды",
    "ts": 1798183139.4334886,
    "url": "https://n1info.rs/biznis/vreme-kako-su-klijenti-intese-postali-zrtve-alta-banke"
+  },
+  {
+   "text": "Фирма Данета Шияна подала иск к Alta группе на сумму свыше 10 млн евро",
+   "ts": 1798188177.9638596,
+   "url": "https://nova.rs/vesti/biznis/firma-daneta-sijana-tuzila-davora-macuru-i-alta-grupu"
   }
  ],
  "retry_items": {},
@@ -6574,13 +6556,21 @@
   "https://nova.rs/vesti/biznis/firma-daneta-sijana-tuzila-davora-macuru-i-alta-grupu": {
    "first_seen": "2026-12-25T08:08:51+00:00",
    "kind": "press",
+   "message_id": 406,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-25T08:42:57+00:00",
+   "status": "sent",
+   "tags": [
+    "требования",
+    "суд",
+    "активы",
+    "регулятор"
+   ],
    "title": "Фирма Данета Шияна подала иск к Alta группе на сумму свыше 10 млн евро",
    "title_src": "SAZNAJEMO Firma Daneta Šijana, koja je masovno dobijala poslove od države, tužila Davora Macuru i Alta grupu: U banci joj zarobljeno više od 10 miliona evra",
-   "updated": "2026-12-25T08:08:51+00:00"
+   "updated": "2026-12-25T08:42:57+00:00"
   },
   "https://nova.rs/vesti/biznis/firma-macurinog-brata-kupila-vilu-na-dedinju-kreditom-alta-banke-od-tri-miliona-evra": {
    "first_seen": "2026-11-13T12:01:32+00:00",
