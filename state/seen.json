@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-25T06:42:05+00:00",
-    "n": 36388,
+    "n": 36389,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-25T10:46:53+00:00",
+   "at": "2026-12-25T10:48:27+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-25",
   "last_run": {
-   "at": "2026-12-25T10:47:09+00:00",
-   "elapsed_s": 16,
+   "at": "2026-12-25T10:48:58+00:00",
+   "elapsed_s": 31,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -305,13 +305,13 @@
   "sources": {
    "alta": 0,
    "aod": 60,
-   "nbs": 0
+   "nbs": 39
   },
   "src_fail": {
-   "ALTA": 36390,
+   "ALTA": 36391,
    "AOD новости": 0,
    "AOD объявления": 0,
-   "NBS": 2
+   "NBS": 0
   }
  },
  "pending": {
@@ -41348,6 +41348,14 @@
    ],
    "title": "Чињенице су једино мерило одговорности, а њих утврђују независне институције",
    "updated": "2026-12-23T14:18:42+00:00"
+  },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21983": {
+   "first_seen": "2026-12-25T10:48:46+00:00",
+   "posted": false,
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Информација о сајбер претњама повезаним са злоупотребом алата ARTEX",
+   "updated": "2026-12-25T10:48:46+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=22&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
