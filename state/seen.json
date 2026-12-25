@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-25T12:44:06+00:00",
-    "n": 36551,
+    "n": 36552,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-25T16:16:22+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-25T16:18:17+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-25",
   "last_run": {
-   "at": "2026-12-25T16:16:48+00:00",
-   "elapsed_s": 26,
-   "llm_calls": 0,
+   "at": "2026-12-25T16:20:44+00:00",
+   "elapsed_s": 146,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 36553,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 36554,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -6858,6 +6858,17 @@
    "title": "NBS уточнила процедуру платежей по кредитам Alta банка и Alta Group; предупреждение о мошенничестве",
    "title_src": "NBS obavestila građane kako da izmiruju kredite Alta banke i upozorila na moguće prevare",
    "updated": "2026-11-06T18:56:49+00:00"
+  },
+  "https://nova.rs/vesti/biznis/niz-afera-guvernerke-jorgovanke-tabakovic-presuda-za-mobing-nije-jedina-neprijavljen-stan-na-vracaru-urgiranje-otkaza-udomljavanje-porodice-i-na-kraju-alta": {
+   "first_seen": "2026-12-25T16:20:44+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "relevance": 3,
+   "status": "dup",
+   "title": "Губернатор НБС Табаковић осуждена за моббинг; упоминание связи с делом Alta банки",
+   "title_src": "Niz afera guvernerke Jorgovanke Tabaković, presuda za mobing nije jedina: Neprijavljen stan na Vračaru, urgiranje otkaza, udomljavanje porodice... i na kraju Alta",
+   "updated": "2026-12-25T16:20:44+00:00"
   },
   "https://nova.rs/vesti/biznis/objavljen-broj-racuna-za-izmirenje-kredita-uzetih-kod-alta-banke": {
    "first_seen": "2026-11-06T10:12:50+00:00",
