@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-25T06:42:05+00:00",
-    "n": 36283,
+    "n": 36284,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-25T07:16:20+00:00",
+   "at": "2026-12-25T07:18:33+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-24",
   "last_run": {
-   "at": "2026-12-25T07:16:42+00:00",
-   "elapsed_s": 22,
+   "at": "2026-12-25T07:19:00+00:00",
+   "elapsed_s": 27,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -308,39 +308,16 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 36285,
+   "ALTA": 36286,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "25.12.2026 06:44",
-    "first": "Два инвестфонда Intesa Invest (Keš Evro и динарский) имели вложения в Alta банку",
-    "important": false,
-    "kind": "press",
-    "outlet": "N1",
-    "tags": [
-     "клиенты",
-     "активы",
-     "банки",
-     "требования"
-    ],
-    "title": "Клиенты Intesa Invest пострадали от вложений в Alta банку через инвестфонды",
-    "title_src": "Vreme: Kako su klijenti Intese postali žrtve Alta banke",
-    "ts": 1798181220.0597572,
-    "url": "https://n1info.rs/biznis/vreme-kako-su-klijenti-intese-postali-zrtve-alta-banke"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "Проблемы вкладчиков Alta с возвратом денег за товары: торговцы требуют вернуть средства на заблокированные счета",
-   "ts": 1795853170.9008517,
-   "url": "https://n1info.rs/biznis/kako-je-stecaj-alta-banke-napravio-problem-korisnicima-njihovih-kartica-"
-  },
   {
    "text": "Поштанская сбербанк выплатил 229 млн евро вкладчикам Alta банки в банкротстве — Выплачено 229 млн евро вкладчикам Alta банки через Банку Поштанска штедионица",
    "ts": 1795865562.7268035,
@@ -535,6 +512,11 @@
    "text": "Поштанска штедионица выплатила 92,57% застрахованных депозитов Alta банки — Конкретные цифры выплат на 23.12.2026: 314,62 млн евро (92,57% доступных средств) — Количество выплаченных вкладчиков: 26 288 (21 892 физических лица, 4 396 юридических лиц)",
    "ts": 1798108007.5831242,
    "url": "https://www.rts.rs/vesti/ekonomija/6113664/banka-postanska-stedionica-alta-banka.html"
+  },
+  {
+   "text": "Клиенты Intesa Invest пострадали от вложений в Alta банку через инвестфонды",
+   "ts": 1798183139.4334886,
+   "url": "https://n1info.rs/biznis/vreme-kako-su-klijenti-intese-postali-zrtve-alta-banke"
   }
  ],
  "retry_items": {},
@@ -5505,13 +5487,21 @@
   "https://n1info.rs/biznis/vreme-kako-su-klijenti-intese-postali-zrtve-alta-banke": {
    "first_seen": "2026-12-25T06:47:00+00:00",
    "kind": "press",
+   "message_id": 405,
    "novelty": 5,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-25T07:18:59+00:00",
+   "status": "sent",
+   "tags": [
+    "клиенты",
+    "активы",
+    "банки",
+    "требования"
+   ],
    "title": "Клиенты Intesa Invest пострадали от вложений в Alta банку через инвестфонды",
    "title_src": "Vreme: Kako su klijenti Intese postali žrtve Alta banke",
-   "updated": "2026-12-25T06:47:00+00:00"
+   "updated": "2026-12-25T07:18:59+00:00"
   },
   "https://n1info.rs/biznis/zavrsena-promena-vlasnistva-nad-alta-bankom-bitolj-od-ponedeljka-redovno-radi": {
    "first_seen": "2026-12-10T15:18:52+00:00",
