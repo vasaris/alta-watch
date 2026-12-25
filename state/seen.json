@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-25T06:42:05+00:00",
-    "n": 36360,
+    "n": 36361,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-25T09:50:23+00:00",
+   "at": "2026-12-25T09:52:32+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-25",
   "last_run": {
-   "at": "2026-12-25T09:50:55+00:00",
-   "elapsed_s": 32,
-   "llm_calls": 0,
+   "at": "2026-12-25T09:53:10+00:00",
+   "elapsed_s": 38,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 36362,
+   "ALTA": 36363,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -6136,6 +6136,18 @@
    "title": "Владелец Alta банки Дaвор Мачура подал иск в суд на отмену решения NBS об отзыве лицензии",
    "title_src": "Nedeljnik: Davor Macura tužio NBS, traži poništaj rešenja o oduzimanju dozvole Alta banci",
    "updated": "2026-12-10T09:44:46+00:00"
+  },
+  "https://n1info.rs/vesti/nova-firma-daneta-sijana-tuzila-davora-macuru-i-alta-grupu-za-vise-od-10-miliona-evra": {
+   "first_seen": "2026-12-25T09:53:10+00:00",
+   "kind": "press",
+   "novelty": 5,
+   "posted": false,
+   "reason": "непроверенные утверждения",
+   "relevance": 6,
+   "status": "signal",
+   "title": "Фирма Данета Шияна подала иск к Alta группе на 10+ млн евро за «пробой правовой личности»",
+   "title_src": "Nova: Firma Daneta Šijana tužila Davora Macuru i Alta grupu za više od 10 miliona evra",
+   "updated": "2026-12-25T09:53:10+00:00"
   },
   "https://n1info.rs/vesti/novars-uhapsen-vlasnik-alte-banke-davor-macura": {
    "first_seen": "2026-11-02T11:04:36+00:00",
@@ -58607,12 +58619,6 @@
  "signals": [
   {
    "reason": "непроверенные утверждения",
-   "title": "Оппозиция Нови-Сада: в Alta заблокировано ~6 млрд динаров городских средств",
-   "ts": "2026-11-03T19:50:36+00:00",
-   "url": "https://t.me/Serbia/107500"
-  },
-  {
-   "reason": "непроверенные утверждения",
    "title": "Давор Макура, Alta banka и «пропавшие» деньги: возможен ли вывоз миллионов в криптовалюте из страны?",
    "ts": "2026-11-04T10:32:18+00:00",
    "url": "https://www.021.rs/info/biznis-i-ekonomija/460284/davor-macura-alta-banka-i-nestali-novac-da-li-je-moguce-iz-zemlje-izneti-milione-u-kriptovaluti"
@@ -58904,6 +58910,12 @@
    "title": "Экономист Радоньич: вопросы к прокуратуре о влиянии на решение NBS об отзыве лицензии Alta",
    "ts": "2026-12-22T18:40:26+00:00",
    "url": "https://insajder.net/teme/ognjen-radonjic-da-li-je-davor-macura-bio-na-sastanku-sa-guvernerkom-nbs-dan-pre-oduzimanja-dozvole-alta-banci-video"
+  },
+  {
+   "reason": "непроверенные утверждения",
+   "title": "Фирма Данета Шияна подала иск к Alta группе на 10+ млн евро за «пробой правовой личности»",
+   "ts": "2026-12-25T09:52:32+00:00",
+   "url": "https://n1info.rs/vesti/nova-firma-daneta-sijana-tuzila-davora-macuru-i-alta-grupu-za-vise-od-10-miliona-evra"
   }
  ]
 }
