@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-26T06:46:29+00:00",
-    "n": 37061,
+    "n": 37062,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-26T09:24:18+00:00",
+   "at": "2026-12-26T09:26:18+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-26",
   "last_run": {
-   "at": "2026-12-26T09:24:50+00:00",
-   "elapsed_s": 31,
-   "llm_calls": 0,
+   "at": "2026-12-26T09:26:45+00:00",
+   "elapsed_s": 27,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 37063,
+   "ALTA": 37064,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -17386,6 +17386,18 @@
    "title": "Экс-губернатор НБС Шошкич: крах Alta банка можно было предотвратить своевременной реакцией регулятора",
    "title_src": "„Studentska lista je vrlo jasna – kurs će biti fiksan“: Dejan Šoškić i o prodaji NIS, Alta banci…",
    "updated": "2026-11-09T20:01:16+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/lsv-sporna-prodaja-akcija-alta-banke-u-bitolju-mora-zavrsiti-pred-sudom": {
+   "first_seen": "2026-12-26T09:26:45+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "reason": "subject:alta_bitola",
+   "relevance": 6,
+   "status": "rejected",
+   "title": "LSV требует судебного разбирательства по продаже акций Alta банка в Битоле",
+   "title_src": "LSV: Sporna prodaja akcija Alta banke u Bitolju mora završiti pred sudom",
+   "updated": "2026-12-26T09:26:45+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/lsv-zatrazila-smenu-guvernerke-nbs-i-rukovodstva-agencije-za-osiguranje-depozita": {
    "first_seen": "2026-12-21T09:28:56+00:00",
