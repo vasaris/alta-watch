@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-27T12:50:37+00:00",
-    "n": 37893,
+    "n": 37894,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-27T13:08:18+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-27T13:10:53+00:00",
+   "dated": 288,
+   "files": 288,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-27",
   "last_run": {
-   "at": "2026-12-27T13:10:34+00:00",
-   "elapsed_s": 136,
-   "llm_calls": 0,
+   "at": "2026-12-27T13:11:45+00:00",
+   "elapsed_s": 52,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 60,
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 37895,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 37896,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -318,11 +318,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "АОД: процедура получения содержимого сейфов Alta банки с 30 ноября 2026 — Начало приёма заявок на получение содержимого сейфов: 30.11.2026 — Способы подачи заявки: электронная почта sefovi@altabanka.rs и телефон (09:00–15:00, рабочие дни)",
-   "ts": 1795894040.8821635,
-   "url": "https://www.aod.rs/clan/vest/vest_forma/161"
-  },
   {
    "text": "АОД: с 30 ноября вкладчики Alta банки могут подать заявки на получение содержимого личных сейфов — Начало приёма заявок на получение содержимого сейфов: 30 ноября 2026 года. — Контакты для подачи заявок: электронная почта sefovi@altabanka.rs и телефон 011/2205-690.",
    "ts": 1795971070.3781817,
@@ -517,6 +512,11 @@
    "text": "Фирма Данета Шияна подала иск к Alta группе на сумму свыше 10 млн евро",
    "ts": 1798188177.9638596,
    "url": "https://nova.rs/vesti/biznis/firma-daneta-sijana-tuzila-davora-macuru-i-alta-grupu"
+  },
+  {
+   "text": "Поштанска штедионица выплатила вкладчикам ALTA 318,79 млн евро (93,79% застрахованных депозитов) — Конкретные суммы выплат по состоянию на 26.12.2026: 318,79 млн евро и 13,18 млрд динаров — Количество получивших выплаты: 26 887 вкладчиков",
+   "ts": 1798377103.5413473,
+   "url": "https://insajder.net/prenosimo/postanska-stedionica-isplatila-klijentima-alta-banke-31879-miliona-evra-9379-osiguranih-depozita"
   }
  ],
  "retry_items": {},
@@ -3747,6 +3747,26 @@
    "title": "Поштанска штедионица выплатила 76,49% застрахованных средств Alta — 260,08 млн евро",
    "title_src": "Poštanska štedionica: Isplaćeno više od tri četvrtine osiguranih sredstava Alta banke- 260,08 miliona evra",
    "updated": "2026-12-03T09:52:56+00:00"
+  },
+  "https://insajder.net/prenosimo/postanska-stedionica-isplatila-klijentima-alta-banke-31879-miliona-evra-9379-osiguranih-depozita": {
+   "first_seen": "2026-12-27T13:11:43+00:00",
+   "hash": "",
+   "kind": "press",
+   "message_id": 407,
+   "novelty": 10,
+   "posted": true,
+   "relevance": 9,
+   "sent_at": "2026-12-27T13:11:43+00:00",
+   "status": "sent",
+   "tags": [
+    "выплаты",
+    "клиенты",
+    "регулятор",
+    "сроки"
+   ],
+   "title": "Поштанска штедионица выплатила вкладчикам ALTA 318,79 млн евро (93,79% застрахованных депозитов)",
+   "title_src": "Poštanska štedionica isplatila klijentima Alta banke 318,79 miliona evra - 93,79% osiguranih depozita",
+   "updated": "2026-12-27T13:11:43+00:00"
   },
   "https://insajder.net/prenosimo/povecava-se-limit-za-podizanje-novca-u-alta-banci-bitolj-i-otvaraju-salteri-u-tetovu-i-strumici": {
    "first_seen": "2026-11-08T12:41:41+00:00",
