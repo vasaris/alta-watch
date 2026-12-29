@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-29T06:58:34+00:00",
-    "n": 39254,
+    "n": 39255,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-29T10:59:31+00:00",
+   "at": "2026-12-29T11:00:40+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-29",
   "last_run": {
-   "at": "2026-12-29T10:59:58+00:00",
-   "elapsed_s": 26,
-   "llm_calls": 0,
+   "at": "2026-12-29T11:01:10+00:00",
+   "elapsed_s": 30,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -308,64 +308,16 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 39256,
+   "ALTA": 39257,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "29.12.2026 10:29",
-    "first": "Дата допроса управляющей NBS: 12 января 2027 года в JTOK",
-    "important": false,
-    "kind": "press",
-    "outlet": "Nova.rs",
-    "tags": [
-     "суд",
-     "регулятор",
-     "активы"
-    ],
-    "title": "Управляющая NBS Табаковић будет допрошена 12 января по делу Alta banka",
-    "title_src": "Guvernerka Jorgovanka Tabaković svedoči u slučaju \"Alta banka\": Biće ispitana 12. januara u JTOK",
-    "ts": 1798540268.4281414,
-    "url": "https://nova.rs/vesti/hronika/guvernerka-jorgovanka-tabakovic-svedoci-u-slucaju-alta-banka-bice-ispitana-12-januara-u-jtok"
-   },
-   {
-    "date": "29.12.2026 10:43",
-    "first": "Дата допроса Табаковић: 12 января 2027 года в JTOK.",
-    "important": false,
-    "kind": "press",
-    "outlet": "N1",
-    "tags": [
-     "суд",
-     "регулятор",
-     "активы"
-    ],
-    "title": "Управляющая NBS Табаковић будет допрошена по делу Alta banka",
-    "title_src": "Jorgovanka Tabaković biće ispitana u TOK u slučaju \"Alta banke\"",
-    "ts": 1798541087.9694157,
-    "url": "https://n1info.rs/vesti/jorgovanka-tabakovic-bice-ispitana-u-tok-u-slucaju-alta-banke"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "АОД: с 30 ноября вкладчики Alta банки могут подать заявки на получение содержимого личных сейфов — Начало приёма заявок на получение содержимого сейфов: 30 ноября 2026 года. — Контакты для подачи заявок: электронная почта sefovi@altabanka.rs и телефон 011/2205-690.",
-   "ts": 1795971070.3781817,
-   "url": "https://insajder.net/prenosimo/agencija-za-osiguranje-depozita-od-sutra-prijava-klijenata-alta-banke-za-preuzimanje-sadrzaja-sefova"
-  },
-  {
-   "text": "С 30 ноября вкладчики Alta банки могут подать заявки на получение содержимого личных сейфов — Начало приёма заявок на получение содержимого сейфов: 30 ноября 2026 года. — Контакты для подачи заявок: электронная почта [email protected], телефон 011/2205-690 (рабочие дни, 9–15 часов).",
-   "ts": 1796028641.8912206,
-   "url": "https://n1info.rs/vesti/klijenti-alta-banke-od-danas-mogu-da-se-prijave-za-preuzimanje-zakupljenih-sefova"
-  },
-  {
-   "text": "С 30 ноября вкладчики Alta банки могут подать заявки на получение содержимого личных сейфов — Начало приёма заявок: 30 ноября 2026 года. — Способы подачи заявок: электронная почта [email protected], телефон 011/2205-690 (рабочие дни 9–15 часов).",
-   "ts": 1796028918.518259,
-   "url": "https://nova.rs/vesti/biznis/od-danas-prijava-klijenata-alta-banke-za-preuzimanje-zakupljenih-sefova"
-  },
   {
    "text": "Муниципалитет Бачка Топола отложил капитальные проекты из-за 190 млн динаров, застрявших в Alta banci",
    "ts": 1796131977.5100837,
@@ -550,6 +502,21 @@
    "text": "Поштанска штедионица выплатила вкладчикам ALTA 318,79 млн евро (93,79% застрахованных депозитов) — Конкретные суммы выплат по состоянию на 26.12.2026: 318,79 млн евро и 13,18 млрд динаров — Количество получивших выплаты: 26 887 вкладчиков",
    "ts": 1798377103.5413473,
    "url": "https://insajder.net/prenosimo/postanska-stedionica-isplatila-klijentima-alta-banke-31879-miliona-evra-9379-osiguranih-depozita"
+  },
+  {
+   "text": "Управляющая NBS Табаковић будет допрошена 12 января по делу Alta banka",
+   "ts": 1798542069.174106,
+   "url": "https://nova.rs/vesti/hronika/guvernerka-jorgovanka-tabakovic-svedoci-u-slucaju-alta-banka-bice-ispitana-12-januara-u-jtok"
+  },
+  {
+   "text": "Управляющая NBS Табаковић будет допрошена по делу Alta banka",
+   "ts": 1798542069.174143,
+   "url": "https://n1info.rs/vesti/jorgovanka-tabakovic-bice-ispitana-u-tok-u-slucaju-alta-banke"
+  },
+  {
+   "text": "Парламентский комитет инициирует проверку Совета управляющих НБС по делу Alta banka",
+   "ts": 1798542069.1741564,
+   "url": "https://www.rts.rs/vesti/ekonomija/6117300/odbor-za-finansije-savet-guvernera-nbs-postupak-razlozi-za-razresenje.html"
   }
  ],
  "retry_items": {},
@@ -6055,13 +6022,20 @@
   "https://n1info.rs/vesti/jorgovanka-tabakovic-bice-ispitana-u-tok-u-slucaju-alta-banke": {
    "first_seen": "2026-12-29T10:44:47+00:00",
    "kind": "press",
+   "message_id": 408,
    "novelty": 8,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-29T11:01:09+00:00",
+   "status": "sent",
+   "tags": [
+    "суд",
+    "регулятор",
+    "активы"
+   ],
    "title": "Управляющая NBS Табаковић будет допрошена по делу Alta banka",
    "title_src": "Jorgovanka Tabaković biće ispitana u TOK u slučaju \"Alta banke\"",
-   "updated": "2026-12-29T10:44:47+00:00"
+   "updated": "2026-12-29T11:01:09+00:00"
   },
   "https://n1info.rs/vesti/klijenti-alta-banke-od-danas-mogu-da-se-prijave-za-preuzimanje-zakupljenih-sefova": {
    "first_seen": "2026-11-30T08:50:41+00:00",
@@ -7488,13 +7462,20 @@
   "https://nova.rs/vesti/hronika/guvernerka-jorgovanka-tabakovic-svedoci-u-slucaju-alta-banka-bice-ispitana-12-januara-u-jtok": {
    "first_seen": "2026-12-29T10:31:08+00:00",
    "kind": "press",
+   "message_id": 408,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 5,
-   "status": "pending",
+   "sent_at": "2026-12-29T11:01:09+00:00",
+   "status": "sent",
+   "tags": [
+    "суд",
+    "регулятор",
+    "активы"
+   ],
    "title": "Управляющая NBS Табаковић будет допрошена 12 января по делу Alta banka",
    "title_src": "Guvernerka Jorgovanka Tabaković svedoči u slučaju \"Alta banka\": Biće ispitana 12. januara u JTOK",
-   "updated": "2026-12-29T10:31:08+00:00"
+   "updated": "2026-12-29T11:01:09+00:00"
   },
   "https://nova.rs/vesti/hronika/macura-saslusan-pred-jtok-negirao-krivicu-tuzilastvo-trazi-pritvor": {
    "first_seen": "2026-11-03T23:58:47+00:00",
@@ -58826,6 +58807,24 @@
    "title": "Поштанска штедионица выплатила 92,57% застрахованных депозитов Alta банки",
    "title_src": "Поштанска штедионица исплатила око 93 одсто осигураних депозита Алта банке",
    "updated": "2026-12-24T10:26:47+00:00"
+  },
+  "https://www.rts.rs/vesti/ekonomija/6117300/odbor-za-finansije-savet-guvernera-nbs-postupak-razlozi-za-razresenje.html": {
+   "first_seen": "2026-12-29T11:01:08+00:00",
+   "kind": "press",
+   "message_id": 408,
+   "novelty": 7,
+   "posted": true,
+   "relevance": 6,
+   "sent_at": "2026-12-29T11:01:09+00:00",
+   "status": "sent",
+   "tags": [
+    "регулятор",
+    "суд",
+    "банки"
+   ],
+   "title": "Парламентский комитет инициирует проверку Совета управляющих НБС по делу Alta banka",
+   "title_src": "Одбор за финансије: Испитати постоје ли разлози за разрешење Савета гувернера НБС",
+   "updated": "2026-12-29T11:01:09+00:00"
   },
   "https://www.rts.rs/vesti/region/6074056/makedonija-srbija-alta-banka-guverner.html": {
    "first_seen": "2026-11-01T18:13:27+00:00",
