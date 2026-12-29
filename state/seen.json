@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-29T06:58:34+00:00",
-    "n": 39272,
+    "n": 39273,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-29T11:34:20+00:00",
+   "at": "2026-12-29T11:36:19+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-29",
   "last_run": {
-   "at": "2026-12-29T11:34:46+00:00",
-   "elapsed_s": 26,
-   "llm_calls": 0,
+   "at": "2026-12-29T11:36:48+00:00",
+   "elapsed_s": 29,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,14 +308,31 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 39274,
+   "ALTA": 39275,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": []
+  "press": [
+   {
+    "date": "29.12.2026 11:35",
+    "first": "Дата допроса Табаковић: 12 января (конкретная дата в JTOK)",
+    "important": false,
+    "kind": "press",
+    "outlet": "Beta",
+    "tags": [
+     "суд",
+     "регулятор",
+     "активы"
+    ],
+    "title": "Управляющая НБС Табаковић будет допрошена 12 января по делу Alta banka",
+    "title_src": "Jorgovanka Tabaković svedoči u JTOK-u 12. januara u slučaju Alta banka",
+    "ts": 1798544208.3339224,
+    "url": "https://beta.rs/content/258498-jorgovanka-tabakovic-svedoci-u-jtok-u-12-januara-u-slucaju-alta-banka"
+   }
+  ]
  },
  "recent": [
   {
@@ -1964,6 +1981,17 @@
    "title": "Dejan Šoškić: Istrajaćemo u utvrđivanju odgovornosti NBS u slučaju Alta banka",
    "title_src": "Dejan Šoškić: Istrajaćemo u utvrđivanju odgovornosti NBS u slučaju Alta banka",
    "updated": "2026-12-22T13:18:44+00:00"
+  },
+  "https://beta.rs/content/258498-jorgovanka-tabakovic-svedoci-u-jtok-u-12-januara-u-slucaju-alta-banka": {
+   "first_seen": "2026-12-29T11:36:48+00:00",
+   "kind": "press",
+   "novelty": 7,
+   "posted": false,
+   "relevance": 6,
+   "status": "pending",
+   "title": "Управляющая НБС Табаковић будет допрошена 12 января по делу Alta banka",
+   "title_src": "Jorgovanka Tabaković svedoči u JTOK-u 12. januara u slučaju Alta banka",
+   "updated": "2026-12-29T11:36:48+00:00"
   },
   "https://bizlife.rs/18-banaka-milijarde-na-racunima-ovako-izgleda-domace-bankarsko-trziste": {
    "first_seen": "2026-11-03T09:33:07+00:00",
