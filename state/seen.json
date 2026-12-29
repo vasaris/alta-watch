@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-29T13:00:49+00:00",
-    "n": 39440,
+    "n": 39441,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-29T17:14:18+00:00",
+   "at": "2026-12-29T17:16:20+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-29",
   "last_run": {
-   "at": "2026-12-29T17:14:42+00:00",
-   "elapsed_s": 24,
-   "llm_calls": 0,
+   "at": "2026-12-29T17:16:57+00:00",
+   "elapsed_s": 37,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 39
   },
   "src_fail": {
-   "ALTA": 39442,
+   "ALTA": 39443,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -331,6 +331,22 @@
     "title_src": "Savet guvernera o Alta banci: Naložena izrada i vanredne revizije svih postupanja NBS",
     "ts": 1798563061.0462098,
     "url": "https://insajder.net/prenosimo/savet-guvernera-o-alta-banci-nalozena-izrada-i-vanredne-revizije-svih-postupanja-nbs"
+   },
+   {
+    "date": "29.12.2026 17:16",
+    "first": "Табаковић и Стаменковић будут допрошены как свидетели (ранее сообщалось только о допросе Табаковић 12 января)",
+    "important": false,
+    "kind": "press",
+    "outlet": "Danas",
+    "tags": [
+     "суд",
+     "регулятор",
+     "активы"
+    ],
+    "title": "Табаковић и Стаменковић будут допрошены как свидетели по делу Alta banka",
+    "title_src": "JTOK: Jorgovanka Tabaković i Darko Stamenković biće ispitani kao svedoci u slučaju Alta banke",
+    "ts": 1798564617.6864011,
+    "url": "https://www.danas.rs/vesti/drustvo/jtok-jorgovanka-tabakovic-i-darko-stamenkovic-bice-ispitani-kao-svedoci-u-slucaju-alta-banke"
    }
   ]
  },
@@ -16738,6 +16754,17 @@
    "title": "Эпидемия алчности: психологический анализ коррупции в Сербии",
    "title_src": "Skandal Alta banke, direktor RHMZ..: Epidemija pohlepe završava se hapšenjima",
    "updated": "2026-11-14T15:04:58+00:00"
+  },
+  "https://www.danas.rs/vesti/drustvo/jtok-jorgovanka-tabakovic-i-darko-stamenkovic-bice-ispitani-kao-svedoci-u-slucaju-alta-banke": {
+   "first_seen": "2026-12-29T17:16:57+00:00",
+   "kind": "press",
+   "novelty": 5,
+   "posted": false,
+   "relevance": 6,
+   "status": "pending",
+   "title": "Табаковић и Стаменковић будут допрошены как свидетели по делу Alta banka",
+   "title_src": "JTOK: Jorgovanka Tabaković i Darko Stamenković biće ispitani kao svedoci u slučaju Alta banke",
+   "updated": "2026-12-29T17:16:57+00:00"
   },
   "https://www.danas.rs/vesti/drustvo/pritvor-za-direktorku-privrednog-drustva-alta-grup": {
    "first_seen": "2026-11-27T08:58:48+00:00",
