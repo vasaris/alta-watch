@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-29T13:00:49+00:00",
-    "n": 39443,
+    "n": 39444,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-29T17:20:27+00:00",
+   "at": "2026-12-29T17:22:19+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-29",
   "last_run": {
-   "at": "2026-12-29T17:20:48+00:00",
-   "elapsed_s": 20,
+   "at": "2026-12-29T17:22:55+00:00",
+   "elapsed_s": 35,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -308,59 +308,16 @@
    "nbs": 39
   },
   "src_fail": {
-   "ALTA": 39445,
+   "ALTA": 39446,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "29.12.2026 16:47",
-    "first": "Совет гувернеров НБС приказал внеплановую ревизию всех процедур действий НБС по Alta banka",
-    "important": false,
-    "kind": "press",
-    "outlet": "Insajder",
-    "tags": [
-     "регулятор",
-     "суд",
-     "банки"
-    ],
-    "title": "Совет гувернеров НБС приказал внеплановую ревизию процедур по Alta; результаты в середине января",
-    "title_src": "Savet guvernera o Alta banci: Naložena izrada i vanredne revizije svih postupanja NBS",
-    "ts": 1798563061.0462098,
-    "url": "https://insajder.net/prenosimo/savet-guvernera-o-alta-banci-nalozena-izrada-i-vanredne-revizije-svih-postupanja-nbs"
-   },
-   {
-    "date": "29.12.2026 17:16",
-    "first": "Табаковић и Стаменковић будут допрошены как свидетели (ранее сообщалось только о допросе Табаковић 12 января)",
-    "important": false,
-    "kind": "press",
-    "outlet": "Danas",
-    "tags": [
-     "суд",
-     "регулятор",
-     "активы"
-    ],
-    "title": "Табаковић и Стаменковић будут допрошены как свидетели по делу Alta banka",
-    "title_src": "JTOK: Jorgovanka Tabaković i Darko Stamenković biće ispitani kao svedoci u slučaju Alta banke",
-    "ts": 1798564617.6864011,
-    "url": "https://www.danas.rs/vesti/drustvo/jtok-jorgovanka-tabakovic-i-darko-stamenkovic-bice-ispitani-kao-svedoci-u-slucaju-alta-banke"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "Российские граждане не могут открыть счета в других банках после закрытия Alta — Российские граждане-вкладчики Alta не могут открыть счета в других сербских банках — Инициативная группа вкладчиков обратилась к NBS с требованием обязать банки принимать заявления на открытие счетов для иностранцев",
-   "ts": 1796244306.7424352,
-   "url": "https://www.021.rs/info/biznis-i-ekonomija/463312/ruski-drzavljani-koji-su-imali-racune-u-alta-banci-ne-mogu-da-ih-otvore-u-drugim-bankama-traze-reakciju-nbs"
-  },
-  {
-   "text": "Поштанска штедионица выплатила 76,49% застрахованных средств Alta — 260,08 млн евро — Конкретная сумма выплачено: 260,08 млн евро (76,49% от всех застрахованных средств Alta) — Количество получивших выплату: 19 915 клиентов",
-   "ts": 1796291576.3450792,
-   "url": "https://insajder.net/prenosimo/postanska-stedionica-isplaceno-vise-od-tri-cetvrtine-osiguranih-sredstava-alta-banke-26008-miliona-evra"
-  },
   {
    "text": "Informatika не раскрывает сумму замороженных средств в Alta; жилищным общинам выплачено 216 млн",
    "ts": 1796314152.0255113,
@@ -550,6 +507,16 @@
    "text": "NBS защищает независимость совета управляющих от парламентского расследования по делу Alta — 29.12.2026 NBS опубликовала официальное возражение на инициативу парламентского комитета по разрешению членов Совета гувернеров NBS — NBS указывает, что разрешение функционеров возможно только при доказанном",
    "ts": 1798563044.2784436,
    "url": "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21993"
+  },
+  {
+   "text": "Совет гувернеров НБС приказал внеплановую ревизию процедур по Alta; результаты в середине января",
+   "ts": 1798564973.8589375,
+   "url": "https://insajder.net/prenosimo/savet-guvernera-o-alta-banci-nalozena-izrada-i-vanredne-revizije-svih-postupanja-nbs"
+  },
+  {
+   "text": "Табаковић и Стаменковић будут допрошены как свидетели по делу Alta banka",
+   "ts": 1798564973.8589764,
+   "url": "https://www.danas.rs/vesti/drustvo/jtok-jorgovanka-tabakovic-i-darko-stamenkovic-bice-ispitani-kao-svedoci-u-slucaju-alta-banke"
   }
  ],
  "retry_items": {},
@@ -3912,13 +3879,20 @@
   "https://insajder.net/prenosimo/savet-guvernera-o-alta-banci-nalozena-izrada-i-vanredne-revizije-svih-postupanja-nbs": {
    "first_seen": "2026-12-29T16:51:01+00:00",
    "kind": "press",
+   "message_id": 411,
    "novelty": 6,
-   "posted": false,
+   "posted": true,
    "relevance": 5,
-   "status": "pending",
+   "sent_at": "2026-12-29T17:22:53+00:00",
+   "status": "sent",
+   "tags": [
+    "регулятор",
+    "суд",
+    "банки"
+   ],
    "title": "Совет гувернеров НБС приказал внеплановую ревизию процедур по Alta; результаты в середине января",
    "title_src": "Savet guvernera o Alta banci: Naložena izrada i vanredne revizije svih postupanja NBS",
-   "updated": "2026-12-29T16:51:01+00:00"
+   "updated": "2026-12-29T17:22:53+00:00"
   },
   "https://insajder.net/prenosimo/sdsm-trazi-od-narodne-banke-severne-makedonije-da-uvede-prinudnu-upravu-u-alta-banku-bitolj": {
    "attempts": 73,
@@ -16758,13 +16732,20 @@
   "https://www.danas.rs/vesti/drustvo/jtok-jorgovanka-tabakovic-i-darko-stamenkovic-bice-ispitani-kao-svedoci-u-slucaju-alta-banke": {
    "first_seen": "2026-12-29T17:16:57+00:00",
    "kind": "press",
+   "message_id": 411,
    "novelty": 5,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-29T17:22:53+00:00",
+   "status": "sent",
+   "tags": [
+    "суд",
+    "регулятор",
+    "активы"
+   ],
    "title": "Табаковић и Стаменковић будут допрошены как свидетели по делу Alta banka",
    "title_src": "JTOK: Jorgovanka Tabaković i Darko Stamenković biće ispitani kao svedoci u slučaju Alta banke",
-   "updated": "2026-12-29T17:16:57+00:00"
+   "updated": "2026-12-29T17:22:53+00:00"
   },
   "https://www.danas.rs/vesti/drustvo/pritvor-za-direktorku-privrednog-drustva-alta-grup": {
    "first_seen": "2026-11-27T08:58:48+00:00",
