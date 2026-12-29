@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-29T13:00:49+00:00",
-    "n": 39427,
+    "n": 39428,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-29T16:46:22+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-29T16:49:13+00:00",
+   "dated": 288,
+   "files": 288,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-29",
   "last_run": {
-   "at": "2026-12-29T16:48:35+00:00",
-   "elapsed_s": 132,
-   "llm_calls": 0,
+   "at": "2026-12-29T16:49:52+00:00",
+   "elapsed_s": 39,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
-   "nbs": 38
+   "aod": 60,
+   "nbs": 39
   },
   "src_fail": {
-   "ALTA": 39429,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 39430,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -41634,6 +41634,15 @@
    "status": "rejected",
    "title": "Извештај о резултатима рада у области заштите корисника финансијских услуга за првих шест месеци 2026. године",
    "updated": "2026-12-28T15:34:32+00:00"
+  },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21993": {
+   "attempts": 1,
+   "first_seen": "2026-12-29T16:49:41+00:00",
+   "posted": false,
+   "reason": "send",
+   "status": "retry",
+   "title": "Саопштење поводом покретања поступка разрешења чланова Савета гувернера",
+   "updated": "2026-12-29T16:49:41+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=22&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
