@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-29T06:58:34+00:00",
-    "n": 39246,
+    "n": 39247,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-29T10:42:31+00:00",
+   "at": "2026-12-29T10:44:20+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-29",
   "last_run": {
-   "at": "2026-12-29T10:42:56+00:00",
-   "elapsed_s": 24,
-   "llm_calls": 0,
+   "at": "2026-12-29T10:44:48+00:00",
+   "elapsed_s": 27,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 39248,
+   "ALTA": 39249,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -331,6 +331,22 @@
     "title_src": "Guvernerka Jorgovanka Tabaković svedoči u slučaju \"Alta banka\": Biće ispitana 12. januara u JTOK",
     "ts": 1798540268.4281414,
     "url": "https://nova.rs/vesti/hronika/guvernerka-jorgovanka-tabakovic-svedoci-u-slucaju-alta-banka-bice-ispitana-12-januara-u-jtok"
+   },
+   {
+    "date": "29.12.2026 10:43",
+    "first": "Дата допроса Табаковић: 12 января 2027 года в JTOK.",
+    "important": false,
+    "kind": "press",
+    "outlet": "N1",
+    "tags": [
+     "суд",
+     "регулятор",
+     "активы"
+    ],
+    "title": "Управляющая NBS Табаковић будет допрошена по делу Alta banka",
+    "title_src": "Jorgovanka Tabaković biće ispitana u TOK u slučaju \"Alta banke\"",
+    "ts": 1798541087.9694157,
+    "url": "https://n1info.rs/vesti/jorgovanka-tabakovic-bice-ispitana-u-tok-u-slucaju-alta-banke"
    }
   ]
  },
@@ -6035,6 +6051,17 @@
    "title": "Адвокат Тодорович: аресты в Alta — «восьмой, девятый, десятый эшелон» правящей партии",
    "title_src": "Advokat Todorović: Svedočimo hiperprodukciji hapšenja - ali sve je to 10. ešalon SNS-a",
    "updated": "2026-11-26T12:38:55+00:00"
+  },
+  "https://n1info.rs/vesti/jorgovanka-tabakovic-bice-ispitana-u-tok-u-slucaju-alta-banke": {
+   "first_seen": "2026-12-29T10:44:47+00:00",
+   "kind": "press",
+   "novelty": 8,
+   "posted": false,
+   "relevance": 6,
+   "status": "pending",
+   "title": "Управляющая NBS Табаковић будет допрошена по делу Alta banka",
+   "title_src": "Jorgovanka Tabaković biće ispitana u TOK u slučaju \"Alta banke\"",
+   "updated": "2026-12-29T10:44:47+00:00"
   },
   "https://n1info.rs/vesti/klijenti-alta-banke-od-danas-mogu-da-se-prijave-za-preuzimanje-zakupljenih-sefova": {
    "first_seen": "2026-11-30T08:50:41+00:00",
