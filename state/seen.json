@@ -269,20 +269,30 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-29T06:58:34+00:00",
-    "n": 39217,
+    "n": 39218,
     "since": "2026-11-04T14:42:29+00:00"
+   },
+   "источник AOD новости": {
+    "last_sent": "2026-12-29T09:47:30+00:00",
+    "n": 1,
+    "since": "2026-12-29T09:45:46+00:00"
+   },
+   "источник AOD объявления": {
+    "last_sent": "2026-12-29T09:47:30+00:00",
+    "n": 1,
+    "since": "2026-12-29T09:45:46+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-29T09:43:16+00:00",
+   "at": "2026-12-29T09:45:46+00:00",
    "dated": 0,
    "files": 0,
    "pages_ok": 0
   },
   "daily_report_date": "2026-12-29",
   "last_run": {
-   "at": "2026-12-29T09:45:31+00:00",
-   "elapsed_s": 135,
+   "at": "2026-12-29T09:48:03+00:00",
+   "elapsed_s": 136,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -308,9 +318,9 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 39219,
-   "AOD новости": 2,
-   "AOD объявления": 2,
+   "ALTA": 39220,
+   "AOD новости": 3,
+   "AOD объявления": 3,
    "NBS": 0
   }
  },
@@ -8463,6 +8473,16 @@
    "title": "Savet guvernera NBS ne razmatra razrešenje guvernerke Jorgovanke Tabaković",
    "title_src": "Savet guvernera NBS ne razmatra razrešenje guvernerke Jorgovanke Tabaković",
    "updated": "2026-12-21T15:36:50+00:00"
+  },
+  "https://novaekonomija.rs/vesti-iz-zemlje/skupstinski-odbor-za-finansije-danas-razmatra-razloge-za-smenu-saveta-guvernera-nbs": {
+   "first_seen": "2026-12-29T09:48:03+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://www.021.rs/info/srbija/466280/skupstinski-odbor-za-finansije-danas-razmatra-razloge-za-smenu-saveta-guvernera-nbs",
+   "status": "dup",
+   "title": "Skupštinski Odbor za finansije danas razmatra razloge za smenu Saveta guvernera NBS",
+   "title_src": "Skupštinski Odbor za finansije danas razmatra razloge za smenu Saveta guvernera NBS",
+   "updated": "2026-12-29T09:48:03+00:00"
   },
   "https://novaekonomija.rs/vesti-iz-zemlje/skupstinski-odbor-za-finansije-razmatrace-i-poslovanje-alta-banke-postanske-stedionice-i-telekoma": {
    "first_seen": "2026-12-08T15:40:57+00:00",
