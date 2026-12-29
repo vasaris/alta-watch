@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-29T06:58:34+00:00",
-    "n": 39287,
+    "n": 39288,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-29T12:04:33+00:00",
+   "at": "2026-12-29T12:06:43+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-29",
   "last_run": {
-   "at": "2026-12-29T12:04:59+00:00",
-   "elapsed_s": 25,
+   "at": "2026-12-29T12:07:12+00:00",
+   "elapsed_s": 28,
    "llm_calls": 0,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -308,59 +308,16 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 39289,
+   "ALTA": 39290,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
   }
  },
  "pending": {
-  "press": [
-   {
-    "date": "29.12.2026 11:35",
-    "first": "Дата допроса Табаковић: 12 января (конкретная дата в JTOK)",
-    "important": false,
-    "kind": "press",
-    "outlet": "Beta",
-    "tags": [
-     "суд",
-     "регулятор",
-     "активы"
-    ],
-    "title": "Управляющая НБС Табаковић будет допрошена 12 января по делу Alta banka",
-    "title_src": "Jorgovanka Tabaković svedoči u JTOK-u 12. januara u slučaju Alta banka",
-    "ts": 1798544208.3339224,
-    "url": "https://beta.rs/content/258498-jorgovanka-tabakovic-svedoci-u-jtok-u-12-januara-u-slucaju-alta-banka"
-   },
-   {
-    "date": "29.12.2026 11:25",
-    "first": "Комитет по финансам инициирует проверку Совета управляющих НБС (новое событие, отличное от ранее опубликованного о допросе Табаковић)",
-    "important": false,
-    "kind": "press",
-    "outlet": "Insajder",
-    "tags": [
-     "регулятор",
-     "суд",
-     "банки"
-    ],
-    "title": "Парламентский комитет инициирует проверку Совета управляющих НБС по делу Alta banka",
-    "title_src": "Odbor za finansije ispituje da li postoje razlozi za razrešenje Saveta guvernera NBS zbog slučaja Alta banke",
-    "ts": 1798544687.5961676,
-    "url": "https://insajder.net/prenosimo/odbor-za-finansije-ispituje-da-li-postoje-razlozi-za-razresenje-saveta-guvernera-nbs-zbog-slucaja-alta-banke"
-   }
-  ]
+  "press": []
  },
  "recent": [
-  {
-   "text": "Муниципалитет Бачка Топола отложил капитальные проекты из-за 190 млн динаров, застрявших в Alta banci",
-   "ts": 1796131977.5100837,
-   "url": "https://insajder.net/prenosimo/rasprava-o-budzetu-backe-topole-kapitalna-ulaganja-odlozena-zbog-novca-zarobljenog-u-alta-banci"
-  },
-  {
-   "text": "Суд продлил арест руководителя Alta banke на 30 дней по делу о хищении 45 млрд динаров",
-   "ts": 1796146891.0499666,
-   "url": "https://nova.rs/vesti/hronika/davoru-macuri-produzen-pritvor-za-jos-30-dana-zbog-istrage-u-alta-banci"
-  },
   {
    "text": "Иностранные вкладчики Alta просят NBS помочь открыть счета в других банках — Инициативная группа вкладчиков собрала более 100 подписей и обратилась к NBS 02.12.2026. — Требование: обязать банки принимать заявления на открытие счетов, выносить письменные решения в установленный срок, опубликовать чет",
    "ts": 1796239268.8679047,
@@ -550,6 +507,16 @@
    "text": "Парламентский комитет инициирует проверку Совета управляющих НБС по делу Alta banka",
    "ts": 1798542069.1741564,
    "url": "https://www.rts.rs/vesti/ekonomija/6117300/odbor-za-finansije-savet-guvernera-nbs-postupak-razlozi-za-razresenje.html"
+  },
+  {
+   "text": "Управляющая НБС Табаковић будет допрошена 12 января по делу Alta banka",
+   "ts": 1798546030.8547492,
+   "url": "https://beta.rs/content/258498-jorgovanka-tabakovic-svedoci-u-jtok-u-12-januara-u-slucaju-alta-banka"
+  },
+  {
+   "text": "Парламентский комитет инициирует проверку Совета управляющих НБС по делу Alta banka",
+   "ts": 1798546030.8547835,
+   "url": "https://insajder.net/prenosimo/odbor-za-finansije-ispituje-da-li-postoje-razlozi-za-razresenje-saveta-guvernera-nbs-zbog-slucaja-alta-banke"
   }
  ],
  "retry_items": {},
@@ -2001,13 +1968,20 @@
   "https://beta.rs/content/258498-jorgovanka-tabakovic-svedoci-u-jtok-u-12-januara-u-slucaju-alta-banka": {
    "first_seen": "2026-12-29T11:36:48+00:00",
    "kind": "press",
+   "message_id": 409,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-29T12:07:10+00:00",
+   "status": "sent",
+   "tags": [
+    "суд",
+    "регулятор",
+    "активы"
+   ],
    "title": "Управляющая НБС Табаковић будет допрошена 12 января по делу Alta banka",
    "title_src": "Jorgovanka Tabaković svedoči u JTOK-u 12. januara u slučaju Alta banka",
-   "updated": "2026-12-29T11:36:48+00:00"
+   "updated": "2026-12-29T12:07:10+00:00"
   },
   "https://bizlife.rs/18-banaka-milijarde-na-racunima-ovako-izgleda-domace-bankarsko-trziste": {
    "first_seen": "2026-11-03T09:33:07+00:00",
@@ -3706,13 +3680,20 @@
   "https://insajder.net/prenosimo/odbor-za-finansije-ispituje-da-li-postoje-razlozi-za-razresenje-saveta-guvernera-nbs-zbog-slucaja-alta-banke": {
    "first_seen": "2026-12-29T11:44:47+00:00",
    "kind": "press",
+   "message_id": 409,
    "novelty": 7,
-   "posted": false,
+   "posted": true,
    "relevance": 6,
-   "status": "pending",
+   "sent_at": "2026-12-29T12:07:10+00:00",
+   "status": "sent",
+   "tags": [
+    "регулятор",
+    "суд",
+    "банки"
+   ],
    "title": "Парламентский комитет инициирует проверку Совета управляющих НБС по делу Alta banka",
    "title_src": "Odbor za finansije ispituje da li postoje razlozi za razrešenje Saveta guvernera NBS zbog slučaja Alta banke",
-   "updated": "2026-12-29T11:44:47+00:00"
+   "updated": "2026-12-29T12:07:10+00:00"
   },
   "https://insajder.net/prenosimo/oglasio-se-tok-pored-brata-davora-macure-i-direktorke-alta-grupe-uhapsena-jos-jedna-osoba-poznato-sta-im-se-stavlja-na-teret": {
    "first_seen": "2026-11-26T12:07:08+00:00",
