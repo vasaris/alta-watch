@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-29T13:00:49+00:00",
-    "n": 39441,
+    "n": 39442,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-29T17:16:20+00:00",
+   "at": "2026-12-29T17:18:20+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-29",
   "last_run": {
-   "at": "2026-12-29T17:16:57+00:00",
-   "elapsed_s": 37,
-   "llm_calls": 1,
+   "at": "2026-12-29T17:18:48+00:00",
+   "elapsed_s": 28,
+   "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 39
   },
   "src_fail": {
-   "ALTA": 39443,
+   "ALTA": 39444,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -17520,6 +17520,16 @@
    "title": "Экономисты: NBS потеряла независимость; ответственность Табаковић за крах Alta",
    "title_src": "„Alta je primer da je NBS izgubila nezavisnost u odnosu na vlast“: Kolika je odgovornost Jorgovanke Tabaković u propasti banke?",
    "updated": "2026-11-03T17:27:13+00:00"
+  },
+  "https://www.danas.rs/vesti/ekonomija/jtok-jorgovanka-tabakovic-i-darko-stamenkovic-bice-ispitani-kao-svedoci-u-slucaju-alta-banke": {
+   "first_seen": "2026-12-29T17:18:48+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://www.danas.rs/vesti/drustvo/jtok-jorgovanka-tabakovic-i-darko-stamenkovic-bice-ispitani-kao-svedoci-u-slucaju-alta-banke",
+   "status": "dup",
+   "title": "JTOK: Jorgovanka Tabaković i Darko Stamenković biće ispitani kao svedoci u slučaju Alta banke",
+   "title_src": "JTOK: Jorgovanka Tabaković i Darko Stamenković biće ispitani kao svedoci u slučaju Alta banke",
+   "updated": "2026-12-29T17:18:48+00:00"
   },
   "https://www.danas.rs/vesti/ekonomija/klijenti-alta-banka-bitolj-bankarstvo": {
    "first_seen": "2026-11-10T17:42:35+00:00",
