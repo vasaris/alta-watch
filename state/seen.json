@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-30T19:06:33+00:00",
-    "n": 40232,
+    "n": 40233,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-30T19:42:21+00:00",
+   "at": "2026-12-30T19:44:23+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-30",
   "last_run": {
-   "at": "2026-12-30T19:42:47+00:00",
-   "elapsed_s": 26,
-   "llm_calls": 0,
+   "at": "2026-12-30T19:44:55+00:00",
+   "elapsed_s": 32,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 39
   },
   "src_fail": {
-   "ALTA": 40234,
+   "ALTA": 40235,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -4136,6 +4136,18 @@
    "title": "Анализ Insajdera: какие государственные и общественные предприятия имели счета в Alta и сколько денег заблокировано",
    "title_src": "Analiza Insajdera: Koja državna i javna preduzeća imaju račune u Alta banci i da li im je deo novca zarobljen",
    "updated": "2026-11-03T16:36:52+00:00"
+  },
+  "https://insajder.net/teme/direktor-eps-a-za-insajder-o-zahtevu-za-najvece-poskupljenje-struje-alta-banci-uvoznicima-uglja-video": {
+   "first_seen": "2026-12-30T19:44:55+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "reason": "subject:other",
+   "relevance": 2,
+   "status": "rejected",
+   "title": "Директор ЭПС о повышении цены электроэнергии и убытках Alta банка",
+   "title_src": "Direktor EPS-a za Insajder o zahtevu za najveće poskupljenje struje, Alta banci, uvoznicima uglja… (VIDEO)",
+   "updated": "2026-12-30T19:44:55+00:00"
   },
   "https://insajder.net/teme/dubravku-macuri-zabranjeno-raspolaganje-imovinom-poslovni-prostor-od-300-kvadrata-na-vracaru-zgrada-od-925-kvadrata-u-zelezniku-i-stambeno-poslovni-objekat-u-zemunu": {
    "first_seen": "2026-11-25T20:03:03+00:00",
