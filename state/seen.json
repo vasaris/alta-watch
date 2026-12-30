@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-30T07:04:41+00:00",
-    "n": 39967,
+    "n": 39968,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-30T10:48:19+00:00",
-   "dated": 0,
-   "files": 0,
-   "pages_ok": 0
+   "at": "2026-12-30T10:51:15+00:00",
+   "dated": 288,
+   "files": 288,
+   "pages_ok": 2
   },
   "daily_report_date": "2026-12-30",
   "last_run": {
-   "at": "2026-12-30T10:50:47+00:00",
-   "elapsed_s": 147,
-   "llm_calls": 1,
+   "at": "2026-12-30T10:51:40+00:00",
+   "elapsed_s": 24,
+   "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 0,
+   "aod": 60,
    "nbs": 39
   },
   "src_fail": {
-   "ALTA": 39969,
-   "AOD новости": 1,
-   "AOD объявления": 1,
+   "ALTA": 39970,
+   "AOD новости": 0,
+   "AOD объявления": 0,
    "NBS": 0
   }
  },
@@ -4986,6 +4986,16 @@
     "регулятор"
    ],
    "title": "NBS o oduzimanju dozvole za rad Alta banci: Štediše će moći da podignu depozite do 50.000 evra"
+  },
+  "https://n1info.rs/biznis/nbs-bankarski-sektor-ostao-stabilan-i-nakon-oduzimanja-dozvole-za-rad-alta-banci-devizne-rezerve-smanjene-za-24-milijarde-evra": {
+   "first_seen": "2026-12-30T10:51:40+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://n1info.rs/nbs-bankarski-sektor-ostao-stabilan-i-nakon-oduzimanja-dozvole-za-rad-alta-banci-devizne-rezerve-smanjene-za-24-milijarde-evra",
+   "status": "dup",
+   "title": "NBS: Bankarski sektor ostao stabilan i nakon oduzimanja dozvole za rad Alta banci, devizne rezerve smanjene za 2,4 milij",
+   "title_src": "NBS: Bankarski sektor ostao stabilan i nakon oduzimanja dozvole za rad Alta banci, devizne rezerve smanjene za 2,4 milijarde evra",
+   "updated": "2026-12-30T10:51:40+00:00"
   },
   "https://n1info.rs/biznis/nbs-informacije-o-ostvarivanju-prava-klijenti-alta-banke-mogu-da-dobiju-od-agencije-za-osiguranje-depozita": {
    "first_seen": "2026-11-02T17:08:08+00:00",
