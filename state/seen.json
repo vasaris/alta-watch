@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-30T13:05:59+00:00",
-    "n": 40112,
+    "n": 40113,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-30T15:39:02+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-30T15:40:26+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-30",
   "last_run": {
-   "at": "2026-12-30T15:39:23+00:00",
-   "elapsed_s": 21,
+   "at": "2026-12-30T15:42:47+00:00",
+   "elapsed_s": 141,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 39
   },
   "src_fail": {
-   "ALTA": 40114,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 40115,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -1982,6 +1982,16 @@
    "title": "Управляющая НБС Табаковић будет допрошена 12 января по делу Alta banka",
    "title_src": "Jorgovanka Tabaković svedoči u JTOK-u 12. januara u slučaju Alta banka",
    "updated": "2026-12-29T12:07:10+00:00"
+  },
+  "https://beta.rs/content/258577-kreni-promeni-u-alta-banci-ostalo-584-miliona-dinara-novosadskih-javnih-preduzeca": {
+   "first_seen": "2026-12-30T15:42:47+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://nova.rs/vesti/biznis/kreni-promeni-584-miliona-dinara-novosadskih-javnih-preduzeca-ostalo-zarobljeno-u-alta-banci",
+   "status": "dup",
+   "title": "Kreni-Promeni: U Alta banci ostalo 584 miliona dinara novosadskih javnih preduzeća",
+   "title_src": "Kreni-Promeni: U Alta banci ostalo 584 miliona dinara novosadskih javnih preduzeća",
+   "updated": "2026-12-30T15:42:47+00:00"
   },
   "https://bizlife.rs/18-banaka-milijarde-na-racunima-ovako-izgleda-domace-bankarsko-trziste": {
    "first_seen": "2026-11-03T09:33:07+00:00",
@@ -4874,6 +4884,16 @@
    "title": "Северная Македония: компании могут возобновить выплату зарплат через Alta банку Битоль",
    "title_src": "Kompanije od danas ponovo mogu da isplaćuju plate preko računa u Alta banci Bitolj",
    "updated": "2026-11-11T16:55:37+00:00"
+  },
+  "https://n1info.rs/biznis/kreni-promeni-u-alta-banci-ostalo-584-miliona-dinara-novosadskih-javnih-preduzeca": {
+   "first_seen": "2026-12-30T15:42:47+00:00",
+   "kind": "press",
+   "posted": false,
+   "reason": "near_dup:https://nova.rs/vesti/biznis/kreni-promeni-584-miliona-dinara-novosadskih-javnih-preduzeca-ostalo-zarobljeno-u-alta-banci",
+   "status": "dup",
+   "title": "Kreni-Promeni: U Alta banci ostalo 584 miliona dinara novosadskih javnih preduzeća",
+   "title_src": "Kreni-Promeni: U Alta banci ostalo 584 miliona dinara novosadskih javnih preduzeća",
+   "updated": "2026-12-30T15:42:47+00:00"
   },
   "https://n1info.rs/biznis/krik-objavio-delove-dokumenta-tuzilastva-o-alta-banci-tabakovic-svedok-vecina-novca-nije-ni-usla-u-banku": {
    "first_seen": "2026-11-04T18:16:52+00:00",
