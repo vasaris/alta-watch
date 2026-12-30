@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-30T13:05:59+00:00",
-    "n": 40088,
+    "n": 40089,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-30T14:50:23+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-30T14:52:18+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-30",
   "last_run": {
-   "at": "2026-12-30T14:50:49+00:00",
-   "elapsed_s": 26,
-   "llm_calls": 0,
+   "at": "2026-12-30T14:54:41+00:00",
+   "elapsed_s": 143,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 39
   },
   "src_fail": {
-   "ALTA": 40090,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 40091,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -318,11 +318,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "Парламентский комитет рассмотрит ответственность NBS и гувернёра Табаковић за дело Alta banka",
-   "ts": 1796412780.8211608,
-   "url": "https://www.rts.rs/vesti/ekonomija/6099640/nbs-alta-banka-odbor.html"
-  },
   {
    "text": "Банка Поштанска штедионица выплатила свыше 80% застрахованных депозитов Alta банка — Конкретные суммы выплат: 1 469 876 065,42 динара и 175 275 700,37 евро на 6 декабря — Процент выплат: 83,48% в динарах, 78,51% в евро",
    "ts": 1796557643.7455747,
@@ -517,6 +512,11 @@
    "text": "NBS: итоги 2026 года — стабильность банковского сектора после отзыва лицензии Alta — NBS опубликовала годовой отчёт о результатах работы в 2026 году; банковский сектор сохранил стабильность несмотря на отзыв лицензии у Alta banka — Девизные резервы составляют 26,6 млрд евро, золотые резервы достигли",
    "ts": 1798624866.8860958,
    "url": "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21995"
+  },
+  {
+   "text": "584 млн динаров новосадских муниципальных предприятий заморожены в Alta banci — Конкретные суммы, заморожены на счетах новосадских муниципальных предприятий: JKP «Informatika» — 372 млн динаров, JKP «Vodovod i kanalizacija» — 107 млн динаров, JKP «Novosadska toplana» — 1 млн динаров, остальные — 212",
+   "ts": 1798642480.3705845,
+   "url": "https://nova.rs/vesti/biznis/kreni-promeni-584-miliona-dinara-novosadskih-javnih-preduzeca-ostalo-zarobljeno-u-alta-banci"
   }
  ],
  "retry_items": {},
@@ -6855,6 +6855,26 @@
    "title": "Kori Udovički o Alta banci: Ovo se ne bi desilo da je neko pošteno radio, NBS morala da pojača nadzor",
    "title_src": "Kori Udovički o Alta banci: Ovo se ne bi desilo da je neko pošteno radio, NBS morala da pojača nadzor",
    "updated": "2026-11-01T08:50:47+00:00"
+  },
+  "https://nova.rs/vesti/biznis/kreni-promeni-584-miliona-dinara-novosadskih-javnih-preduzeca-ostalo-zarobljeno-u-alta-banci": {
+   "first_seen": "2026-12-30T14:54:40+00:00",
+   "hash": "",
+   "kind": "press",
+   "message_id": 413,
+   "novelty": 8,
+   "posted": true,
+   "relevance": 7,
+   "sent_at": "2026-12-30T14:54:40+00:00",
+   "status": "sent",
+   "tags": [
+    "активы",
+    "клиенты",
+    "выплаты",
+    "требования"
+   ],
+   "title": "584 млн динаров новосадских муниципальных предприятий заморожены в Alta banci",
+   "title_src": "Kreni-Promeni: 584 miliona dinara novosadskih javnih preduzeća ostalo zarobljeno u Alta banci",
+   "updated": "2026-12-30T14:54:40+00:00"
   },
   "https://nova.rs/vesti/biznis/krivicna-prijava-koju-je-ivan-ninic-podneo-protiv-davora-macure": {
    "first_seen": "2026-11-02T17:17:53+00:00",
