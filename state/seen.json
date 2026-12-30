@@ -269,20 +269,20 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-30T13:05:59+00:00",
-    "n": 40075,
+    "n": 40076,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-30T14:24:19+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-30T14:26:18+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-30",
   "last_run": {
-   "at": "2026-12-30T14:24:46+00:00",
-   "elapsed_s": 26,
+   "at": "2026-12-30T14:28:42+00:00",
+   "elapsed_s": 144,
    "llm_calls": 0,
    "llm_down": null,
    "msgs": 0,
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
-   "nbs": 38
+   "aod": 0,
+   "nbs": 39
   },
   "src_fail": {
-   "ALTA": 40077,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 40078,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -41776,6 +41776,14 @@
    ],
    "title": "Резултати рада Народне банке Србије у 2026. години – очувана стабилност у условима међународних и домаћих изазова",
    "updated": "2026-12-30T10:01:06+00:00"
+  },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21998": {
+   "first_seen": "2026-12-30T14:28:29+00:00",
+   "posted": false,
+   "reason": "offtopic",
+   "status": "rejected",
+   "title": "Процене економских и спољнотрговинских кретања у 2026. години",
+   "updated": "2026-12-30T14:28:29+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=22&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
