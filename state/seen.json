@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-30T07:04:41+00:00",
-    "n": 39966,
+    "n": 39967,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-30T10:47:22+00:00",
-   "dated": 288,
-   "files": 288,
-   "pages_ok": 2
+   "at": "2026-12-30T10:48:19+00:00",
+   "dated": 0,
+   "files": 0,
+   "pages_ok": 0
   },
   "daily_report_date": "2026-12-30",
   "last_run": {
-   "at": "2026-12-30T10:47:47+00:00",
-   "elapsed_s": 25,
-   "llm_calls": 0,
+   "at": "2026-12-30T10:50:47+00:00",
+   "elapsed_s": 147,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -304,13 +304,13 @@
   },
   "sources": {
    "alta": 0,
-   "aod": 60,
+   "aod": 0,
    "nbs": 39
   },
   "src_fail": {
-   "ALTA": 39968,
-   "AOD новости": 0,
-   "AOD объявления": 0,
+   "ALTA": 39969,
+   "AOD новости": 1,
+   "AOD объявления": 1,
    "NBS": 0
   }
  },
@@ -5651,6 +5651,17 @@
    "title": "НБС отозвал лицензию обменного дилера Alta Group и наложил штраф 250 млн динаров",
    "title_src": "Serbia’s central bank fines authorized exchange dealer Alta Group",
    "updated": "2026-11-09T10:34:28+00:00"
+  },
+  "https://n1info.rs/nbs-bankarski-sektor-ostao-stabilan-i-nakon-oduzimanja-dozvole-za-rad-alta-banci-devizne-rezerve-smanjene-za-24-milijarde-evra": {
+   "first_seen": "2026-12-30T10:50:47+00:00",
+   "kind": "press",
+   "novelty": 2,
+   "posted": false,
+   "relevance": 5,
+   "status": "dup",
+   "title": "НБС: банковский сектор Сербии остался стабилен после отзыва лицензии Alta; валютные резервы снизились на 2,4 млрд евро",
+   "title_src": "NBS: Bankarski sektor ostao stabilan i nakon oduzimanja dozvole za rad Alta banci, devizne rezerve smanjene za 2,4 milijarde evra",
+   "updated": "2026-12-30T10:50:47+00:00"
   },
   "https://n1info.rs/postanska-stedionica-u-petak-isplaceni-svi-zakazani-klijenti-poslednji-dobio-novac-oko-ponoci": {
    "first_seen": "2026-11-14T08:29:04+00:00",
