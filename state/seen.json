@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2026-12-30T07:04:41+00:00",
-    "n": 39942,
+    "n": 39943,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2026-12-30T09:58:18+00:00",
+   "at": "2026-12-30T10:00:39+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-30",
   "last_run": {
-   "at": "2026-12-30T09:58:41+00:00",
-   "elapsed_s": 22,
-   "llm_calls": 0,
+   "at": "2026-12-30T10:01:27+00:00",
+   "elapsed_s": 48,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -308,7 +308,7 @@
    "nbs": 39
   },
   "src_fail": {
-   "ALTA": 39944,
+   "ALTA": 39945,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -318,11 +318,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "Informatika не раскрывает сумму замороженных средств в Alta; жилищным общинам выплачено 216 млн",
-   "ts": 1796314152.0255113,
-   "url": "https://www.021.rs/novi-sad/vesti/463378/informatika-ne-otkriva-koliko-je-novca-zarobljeno-u-alta-banci-stambenim-zajednicama-isplaceno-216-miliona"
-  },
   {
    "text": "Парламентский комитет рассмотрит ответственность NBS и гувернёра Табаковић за дело Alta banka",
    "ts": 1796412780.8211608,
@@ -517,6 +512,11 @@
    "text": "Табаковић и Стаменковић будут допрошены как свидетели по делу Alta banka",
    "ts": 1798564973.8589764,
    "url": "https://www.danas.rs/vesti/drustvo/jtok-jorgovanka-tabakovic-i-darko-stamenkovic-bice-ispitani-kao-svedoci-u-slucaju-alta-banke"
+  },
+  {
+   "text": "NBS: итоги 2026 года — стабильность банковского сектора после отзыва лицензии Alta — NBS опубликовала годовой отчёт о результатах работы в 2026 году; банковский сектор сохранил стабильность несмотря на отзыв лицензии у Alta banka — Девизные резервы составляют 26,6 млрд евро, золотые резервы достигли",
+   "ts": 1798624866.8860958,
+   "url": "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21995"
   }
  ],
  "retry_items": {},
@@ -41724,6 +41724,37 @@
    ],
    "title": "Саопштење поводом покретања поступка разрешења чланова Савета гувернера",
    "updated": "2026-12-29T16:50:44+00:00"
+  },
+  "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=21995": {
+   "first_seen": "2026-12-30T10:01:06+00:00",
+   "hash": "7e69846d5d961bf2",
+   "kind": "news",
+   "message_id": 412,
+   "novelty": 1,
+   "paras": [
+    "a17083d684",
+    "8da9269ed6",
+    "c7b6e79db7",
+    "24f347a263",
+    "9f8a488f82",
+    "4b911da076",
+    "43792c487f",
+    "dca2cdbd04",
+    "02c1fbe8e8",
+    "8a14298c50",
+    "dfd0f29f8b",
+    "c018861068"
+   ],
+   "posted": true,
+   "relevance": 2,
+   "sent_at": "2026-12-30T10:01:06+00:00",
+   "status": "sent",
+   "tags": [
+    "регулятор",
+    "банки"
+   ],
+   "title": "Резултати рада Народне банке Србије у 2026. години – очувана стабилност у условима међународних и домаћих изазова",
+   "updated": "2026-12-30T10:01:06+00:00"
   },
   "https://www.nbs.rs/sr_RS/scripts/showcontent/index.html?id=22&konverzija=no": {
    "first_seen": "2026-11-07T20:35:58+00:00",
