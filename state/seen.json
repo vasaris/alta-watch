@@ -269,21 +269,21 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2027-01-01T01:15:08+00:00",
-    "n": 41276,
+    "n": 41277,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2027-01-01T06:30:27+00:00",
+   "at": "2027-01-01T06:32:15+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2026-12-31",
   "last_run": {
-   "at": "2027-01-01T06:30:50+00:00",
-   "elapsed_s": 22,
-   "llm_calls": 0,
+   "at": "2027-01-01T06:32:47+00:00",
+   "elapsed_s": 32,
+   "llm_calls": 1,
    "llm_down": null,
    "msgs": 0,
    "version": "2.1"
@@ -308,7 +308,7 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 41278,
+   "ALTA": 41279,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -4972,6 +4972,17 @@
    "title": "Профессор: убытки Alta банке перейдут на бюджеты муниципалитетов и государства",
    "title_src": "Mališa Đukić: Stečaj Alta banke preliće se pre ili kasnije na državni budžet i javni dug",
    "updated": "2026-11-06T08:46:42+00:00"
+  },
+  "https://n1info.rs/biznis/najvazniji-ekonomski-dogadjaji-u-srbiji-u-2026-godini": {
+   "first_seen": "2027-01-01T06:32:47+00:00",
+   "kind": "press",
+   "novelty": 1,
+   "posted": false,
+   "relevance": 3,
+   "status": "dup",
+   "title": "Alta banka в списке главных экономических событий Сербии 2026 года",
+   "title_src": "Najvažniji ekonomski događaji u Srbiji u 2026. godini: Stečaj Alta banke, NIS i dalje pod sankcijama SAD...",
+   "updated": "2027-01-01T06:32:47+00:00"
   },
   "https://n1info.rs/biznis/narodna-banka-s-makedonije-novac-od-prodaje-alta-banke-bitolj-uplatiti-srbiji": {
    "first_seen": "2026-12-22T06:48:55+00:00",
