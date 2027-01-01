@@ -269,23 +269,23 @@
   "alerts": {
    "источник ALTA": {
     "last_sent": "2027-01-01T13:16:43+00:00",
-    "n": 41493,
+    "n": 41494,
     "since": "2026-11-04T14:42:29+00:00"
    }
   },
   "aod_notices": {
-   "at": "2027-01-01T13:44:12+00:00",
+   "at": "2027-01-01T13:46:13+00:00",
    "dated": 288,
    "files": 288,
    "pages_ok": 2
   },
   "daily_report_date": "2027-01-01",
   "last_run": {
-   "at": "2027-01-01T13:44:34+00:00",
-   "elapsed_s": 21,
-   "llm_calls": 0,
+   "at": "2027-01-01T13:46:47+00:00",
+   "elapsed_s": 33,
+   "llm_calls": 1,
    "llm_down": null,
-   "msgs": 0,
+   "msgs": 1,
    "version": "2.1"
   },
   "press": {
@@ -308,7 +308,7 @@
    "nbs": 38
   },
   "src_fail": {
-   "ALTA": 41495,
+   "ALTA": 41496,
    "AOD новости": 0,
    "AOD объявления": 0,
    "NBS": 0
@@ -318,11 +318,6 @@
   "press": []
  },
  "recent": [
-  {
-   "text": "Банка Поштанска штедионица выплатила свыше 80% застрахованных депозитов Alta банка — Конкретные суммы выплат: 1 469 876 065,42 динара и 175 275 700,37 евро на 6 декабря — Процент выплат: 83,48% в динарах, 78,51% в евро",
-   "ts": 1796557643.7455747,
-   "url": "https://insajder.net/prenosimo/banka-postanska-stedionica-isplatila-vise-od-80-odsto-osiguranih-depozita-alta-banke"
-  },
   {
    "text": "Fitch подтвердил позитивный прогноз кредитного рейтинга Сербии; упоминание Alta банка в контексте стабильности сектора — Рейтинговое агентство Fitch сохранило кредитный рейтинг Сербии на уровне BB+ с позитивным прогнозом на повышение (20.11.2026) — Fitch отмечает, что несмотря на отзыв лицензии Alta",
    "ts": 1796621249.2247474,
@@ -517,6 +512,11 @@
    "text": "584 млн динаров новосадских муниципальных предприятий заморожены в Alta banci — Конкретные суммы, заморожены на счетах новосадских муниципальных предприятий: JKP «Informatika» — 372 млн динаров, JKP «Vodovod i kanalizacija» — 107 млн динаров, JKP «Novosadska toplana» — 1 млн динаров, остальные — 212",
    "ts": 1798642480.3705845,
    "url": "https://nova.rs/vesti/biznis/kreni-promeni-584-miliona-dinara-novosadskih-javnih-preduzeca-ostalo-zarobljeno-u-alta-banci"
+  },
+  {
+   "text": "Банка Поштанска штедионица выплатила 95,43% застрахованных вкладов Alta банки к концу 2026 года — Конкретная сумма выплаченных средств: 324,55 млн евро (95,43% от общего объёма) — Количество получивших выплаты: 27 546 вкладчиков (22 758 физических лиц, 4 788 юридических лиц)",
+   "ts": 1798811206.1882162,
+   "url": "https://insajder.net/prenosimo/banka-postanska-stedionica-isplatila-9543-odsto-osiguranih-depozita-alta-banke-tokom-2026-godine"
   }
  ],
  "retry_items": {},
@@ -2984,6 +2984,25 @@
    "title": "Поштанская штедионица выплатила более 7% средств вкладчикам Alta за два дня",
    "title_src": "Banka Poštanska štedionica: Isplaćeno više od sedam odsto sredstava klijentima Alta banke",
    "updated": "2026-11-14T19:33:30+00:00"
+  },
+  "https://insajder.net/prenosimo/banka-postanska-stedionica-isplatila-9543-odsto-osiguranih-depozita-alta-banke-tokom-2026-godine": {
+   "first_seen": "2027-01-01T13:46:46+00:00",
+   "hash": "",
+   "kind": "press",
+   "message_id": 414,
+   "novelty": 10,
+   "posted": true,
+   "relevance": 9,
+   "sent_at": "2027-01-01T13:46:46+00:00",
+   "status": "sent",
+   "tags": [
+    "выплаты",
+    "клиенты",
+    "сроки"
+   ],
+   "title": "Банка Поштанска штедионица выплатила 95,43% застрахованных вкладов Alta банки к концу 2026 года",
+   "title_src": "Banka Poštanska štedionica isplatila 95,43 odsto osiguranih depozita Alta banke tokom 2026. godine",
+   "updated": "2027-01-01T13:46:46+00:00"
   },
   "https://insajder.net/prenosimo/banka-postanska-stedionica-isplatila-vise-od-80-odsto-osiguranih-depozita-alta-banke": {
    "first_seen": "2026-12-06T11:47:23+00:00",
